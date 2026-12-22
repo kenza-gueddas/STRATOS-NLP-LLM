@@ -1,0 +1,47 @@
+model,error_id,status
+transformer,TRF-0017,Confirmed
+transformer,TRF-0031,Confirmed
+transformer,TRF-0042,Confirmed
+transformer,TRF-0046,Confirmed
+transformer,TRF-0054,Confirmed
+transformer,TRF-0060,Confirmed
+transformer,TRF-0073,Confirmed
+transformer,TRF-0084,Annotation gap (likely)
+transformer,TRF-0093,Confirmed
+transformer,TRF-0111,Confirmed
+transformer,TRF-0166,Confirmed
+transformer,TRF-0168,Hypothesis
+transformer,TRF-0174,Confirmed
+transformer,TRF-0177,Confirmed
+transformer,TRF-0203,Confirmed
+transformer,TRF-0227,Confirmed
+transformer,TRF-0252,Confirmed
+transformer,TRF-0255,Confirmed
+transformer,TRF-0261,Confirmed
+transformer,TRF-0277,Confirmed
+transformer,TRF-0411,Confirmed
+transformer,TRF-0444,Confirmed
+transformer,TRF-0445,Confirmed
+transformer,TRF-0448,Confirmed
+transformer,TRF-0476,Confirmed
+transformer,TRF-0480,Confirmed
+transformer,TRF-0497,Confirmed
+transformer,TRF-0506,Confirmed
+transformer,TRF-0538,Confirmed
+transformer,TRF-0563,Confirmed
+transformer,TRF-0569,Confirmed
+transformer,TRF-0605,Confirmed
+transformer,TRF-0606,Confirmed
+transformer,TRF-0614,Confirmed
+transformer,TRF-0633,Confirmed
+transformer,TRF-0651,Confirmed
+transformer,TRF-0653,Confirmed
+transformer,TRF-0667,Hypothesis
+transformer,TRF-0726,Confirmed
+transformer,TRF-0735,Annotation gap (likely)
+transformer,TRF-0744,Confirmed
+transformer,TRF-0787,Confirmed
+transformer,TRF-0788,Confirmed
+transformer,TRF-0812,Annotation issue (likely)
+transformer,TRF-0820,Confirmed
+transformer,TRF-0847,Confirmed

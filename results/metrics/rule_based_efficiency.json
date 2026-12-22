@@ -1,0 +1,16 @@
+{
+  "model": "rule_based",
+  "device": "cpu",
+  "latency_ms_median": 0.13874249998480082,
+  "latency_ms_p95": 0.2127465003923134,
+  "n_sentences": 200,
+  "size_mb": 0.207396,
+  "parameters": null,
+  "training_seconds": 2.066396951675415,
+  "dictionary_terms": 638,
+  "final_fit_seconds": null,
+  "tuning_seconds": 2.066396951675415,
+  "tuning_configurations": 60,
+  "tuning_note": "60-configuration dev grid; the time of the final configuration alone was not measured separately",
+  "training_seconds_note": "legacy field: grid-search total for the baselines, one run for the Transformer; use final_fit_seconds / tuning_seconds"
+}

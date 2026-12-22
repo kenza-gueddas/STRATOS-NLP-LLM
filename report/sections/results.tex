@@ -1,0 +1,168 @@
+\section{Experiments and Results}
+\label{sec:results}
+
+\subsection{Hyper-parameter tuning}
+\label{sec:hp}
+Tuning used only the dev split and was small (CPU budget), \emph{not} exhaustive; the experiment log
+separates completed from incomplete runs. With head learning rate $5\cdot10^{-4}$ and 6 epochs, an encoder
+learning rate of $5\cdot10^{-5}$ reached a tuned dev ACS F1 of 0.373 against 0.345 for $2\cdot10^{-5}$; both runs
+were still improving at their last epoch. A run with head learning rate $2\cdot10^{-3}$ is \emph{incomplete}
+(stopped by a session interruption after epoch 5, dev 0.351; not resumed, not used). The dev-selected thresholds
+are $\tau_e=0.9$ (in practice top-1 label per explicit span) and $\tau_i=0.7$; the baselines used dev grids of 60
+(rules) and 12 (CRF+LR) configurations. Table~\ref{tab:main} separates the final run from the total tuning time,
+which are not comparable across systems. The test split was used only once all configurations were frozen.
+
+\subsection{Main comparison (RQ1, RQ2)}
+Table~\ref{tab:main} and Figure~\ref{fig:main} report test results; the 95\% intervals come from a paired
+sentence-level bootstrap.
+
+\begin{table}[t]
+\centering\small
+\caption{Official test split (816 sentences). Bold: highest point estimate (it is not always statistically supported, see text). n.m.: not measured separately. $^\dagger$2 completed runs + 1 incomplete run. CIs and paired differences in
+\texttt{results/metrics/significance.json}; latency is the median single-sentence CPU latency (2 cores).}
+\label{tab:main}
+\begin{tabular}{lccc}
+\toprule
+Metric & Rule-based & CRF + LogReg & Transformer \\
+\midrule
+Explicit aspect P / R & .694 / .736 & .778 / .723 & \textbf{.787} / \textbf{.835} \\
+Explicit aspect F1 & .715 & .749 & \textbf{.810} \\
+Implicit aspect (category) F1 & .206 & .343 & \textbf{.406} \\
+Implicit sentence detection F1 & \textbf{.637} & .537 & .621 \\
+Gold-aspect sentiment accuracy & .753 & .753 & \textbf{.863} \\
+Gold-aspect sentiment macro-F1 & .601 & .555 & \textbf{.618} \\
+End-to-end aspect-sentiment F1 & .557 & .558 & \textbf{.680} \\
+End-to-end aspect-category-sentiment (ACS) F1 & .242 & .323 & \textbf{.343} \\
+\quad explicit / implicit ACS F1 & .257 / .174 & .324 / .319 & \textbf{.337} / \textbf{.370} \\
+End-to-end sentence accuracy & .185 & .200 & \textbf{.262} \\
+\midrule
+CPU latency (median / p95, ms) & \textbf{0.14} / 0.21 & 19.2 / 23.4 & 39.7 / 52.2 \\
+Size on disk (MB) / learned parameters & \textbf{0.2} / -- & 18.7 / 2.2M & 255.7 / 125.4M \\
+Final-config.\ training time (s) & n.m. & 11 & 1{,}271 \\
+Tuning: configs / total time (s) & 60 / 2 & 12 / 126 & 3$^\dagger$ / 3{,}632 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.84\linewidth]{../results/figures/fig_model_comparison.png}
+\caption{Test scores with 95\% paired-bootstrap confidence intervals.}
+\label{fig:main}
+\end{figure}
+
+The Transformer has the highest point estimate on every quality metric of Table~\ref{tab:main} except one:
+implicit \emph{sentence} detection (does the sentence contain an implicit aspect at all?), where the rule-based
+system scores 0.637 against 0.621. A higher point estimate is not always a supported difference. The
+Transformer's advantage over CRF+LR is \emph{supported} (95\% CI of the
+paired difference excludes 0) for explicit aspect F1 (+0.061 over CRF+LR, CI [0.037, 0.088]), end-to-end
+aspect-sentiment F1 (+0.122, [0.093, 0.153]) and gold-aspect sentiment macro-F1 (+0.063, [0.019, 0.103]).
+It is \emph{not} supported for the strictest metric, ACS F1 (+0.020, [$-0.010$, 0.050]; the CRF+LR model is
+not better in 91\% of resamples) nor for implicit category F1 (+0.063, [$-0.004$, 0.129]). The rule-based system is
+clearly the weakest end to end, but its gold-aspect macro-F1 (0.601) is statistically indistinguishable from the
+Transformer's and \emph{higher} than CRF+LR's, because its lexicon occasionally outputs neutral (neutral F1 0.24 vs.\
+0.14 for CRF+LR and 0.09 for the Transformer). On gold aspects, the Transformer reaches F1 0.92 / 0.84 on
+positive / negative candidates but recovers only 3 of 60 neutral ones: neutral is the dominant sentiment
+failure of every model.
+
+\textbf{Training variance.} Three seeds of the reference configuration give a test ACS F1 of
+$0.351\pm0.008$ (mean $\pm$ s.d.), explicit aspect F1 $0.809\pm0.006$ and aspect-sentiment F1 $0.687\pm0.008$.
+The seed-13 model used everywhere else (0.343) is the weakest of the three, so the comparison above is, if
+anything, conservative. Seed variance is of the same order as the Transformer--CRF gap on ACS F1, which
+confirms that this particular gap should not be over-interpreted.
+
+\textbf{Longer training (supplementary).}\label{sec:longer} Since every 6-epoch run was still improving, the
+reference configuration was retrained once for up to 12 epochs with early stopping on dev (seed 13). It peaked
+at epoch 10 (dev 0.445) and reached on test ACS F1 0.401, aspect-sentiment F1 0.709 and implicit-category F1
+0.503; its ACS gain is +0.058 [0.034, 0.083] over the reference and +0.078 [0.052, 0.106] over CRF+LR, now
+supported. The reference was therefore under-trained, and the unsupported ACS margin above holds for it only.
+With one seed and a run decided after the main results, this is supplementary evidence; every other analysis
+uses the 6-epoch reference.
+
+\textbf{Train--test duplicates (supplementary).} Six test sentences also occur verbatim in training. Re-scoring
+without them (no retraining) changes every main metric of every system by at most 0.009 and leaves the ordering
+unchanged (Transformer ACS F1 0.343 $\rightarrow$ 0.341). Near-duplicates were not checked.
+
+\textbf{RQ2 --- implicit aspects and multiple opinions.} The Transformer has the highest implicit-category F1
+(0.41; supported against the rules, not against the CRF) and its ACS F1 on implicit triples (0.37) is even slightly higher than
+on explicit ones (0.34), because explicit triples additionally require an exact span. Sentences with several
+aspects remain harder: 89\% of multi-aspect test sentences contain at least one Transformer error, vs.\ 71\% of
+the others, and 88\% vs.\ 71\% for the 113 sentences with a contrastive connective (\emph{but}, \emph{however},
+\emph{although}, \dots).
+
+\subsection{Ablation studies}
+Each ablation removes one component and keeps every other setting (seed 13, same learning rates, epochs and
+threshold-selection protocol); the inference-only Ablation 2 re-uses the reference checkpoint
+(Table~\ref{tab:abl}).
+
+\begin{table}[t]
+\centering\small
+\caption{Ablations on the test split ($\Delta$ = change in ACS F1 vs.\ the full model, with its 95\% paired-bootstrap CI).
+Multi-asp.: ACS F1 on the 137 sentences with $>1$ aspect. Spearman: gold vs.\ predicted priority ranking (Section~\ref{sec:biz}).}
+\label{tab:abl}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{lcccccc}
+\toprule
+Configuration & Dev ACS & Test ACS & $\Delta$ [95\% CI] & AS F1 & Multi-asp. & Spearman \\
+\midrule
+Full model & .373 & .343 & -- & .680 & .344 & .747 \\
+1: no aspect conditioning & .312 & .281 & $-.061$ [$-.086$, $-.037$] & .692 & .195 & .576 \\
+2: no implicit detection & .325 & .301 & $-.042$ [$-.055$, $-.030$] & .630 & .342 & .747 \\
+3: no class weighting & .271 & .237 & $-.106$ [$-.131$, $-.081$] & .536 & .226 & .496 \\
+4: frozen encoder (suppl.) & .186 & .174 & $-.168$ [$-.197$, $-.140$] & .399 & .145 & .602 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{Aspect conditioning} (Ablation 1) matters most where it should: ACS F1 on multi-aspect sentences falls from
+0.344 to 0.195. Interestingly, aspect-sentiment F1 does not drop (0.692): polarity is often shared by all aspects
+of a sentence, but \emph{which category} an aspect belongs to cannot be decided without knowing the aspect, so
+the unconditioned model assigns the same labels to every span of the sentence. \emph{Implicit-aspect detection}
+(Ablation 2) contributes 0.042 ACS F1 and 0.050 aspect-sentiment F1; without it, 205 gold implicit opinions
+(19.7\% of test triples) are invisible to the business layer. \emph{Class weighting} (Ablation 3) is the
+largest single contribution: without it the classifier collapses onto frequent labels (gold-aspect macro-F1
+0.618 $\rightarrow$ 0.439, implicit F1 0.406 $\rightarrow$ 0.273, recall of rare labels with $<10$ training
+examples 0.058 $\rightarrow$ 0). Fine-tuning the encoder is essential (Ablation 4). All four differences are
+supported by the bootstrap.
+
+\subsection{Reliability and business impact (RQ3, RQ4)}
+\label{sec:biz}
+\textbf{Confidence.} Tuple scores are poorly calibrated: on test, the Transformer's expected calibration error is
+0.387 (CRF+LR: 0.307), and scores are systematically higher than the observed share of correct triples
+(Figure~\ref{fig:rel}, right). This is consistent with the positive-weighted BCE, which deliberately inflates
+probabilities of rare labels. Scores are nevertheless \emph{informative}: precision rises monotonically with the
+threshold (0.35 at $\tau=0$, 0.44 at 0.7, 0.60 at 0.9 on test) while recall falls (0.34, 0.29, 0.12). The target
+of 70\% precision is unreachable on dev, so the operational threshold falls back to the dev-F1-maximising value
+$\tau=0.7$, which on test retains 68\% of predictions and changes F1 only marginally (0.342 $\rightarrow$ 0.350).
+Retention (68\%) must not be confused with recall (29\%).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.56\linewidth]{../results/figures/fig_confidence.png}\hfill
+\includegraphics[width=0.30\linewidth]{../results/figures/fig_calibration.png}
+\caption{Left: precision, recall, F1 and retention of the Transformer's triples vs.\ the tuple-score threshold
+(vertical line: threshold frozen on dev). Right: reliability diagram on test.}
+\label{fig:rel}
+\end{figure}
+
+\textbf{Business impact of NLP errors.} On the 816 test sentences, the gold-based priority ranking (fixed universe of 118 categories)
+puts \texttt{LAPTOP\#GENERAL}, \texttt{LAPTOP\#OPERATION\_PERFORMANCE} and \texttt{KEYBOARD\#DESIGN\_FEATURES} on top.
+The Transformer recovers the first two (top-3 overlap 2/3) but promotes \texttt{DISPLAY\#OPERATION\_PERFORMANCE};
+Spearman's $\rho$ over all categories is 0.747 (Figure~\ref{fig:biz}). Errors are \emph{not} neutral for decisions:
+\texttt{LAPTOP\#QUALITY} falls from a gold priority of 1.73 to 0.20 (its negative mentions are absorbed by
+\texttt{LAPTOP\#GENERAL} / \texttt{OPERATION\_PERFORMANCE}), while \texttt{LAPTOP\#OPERATION\_PERFORMANCE} is
+inflated from 2.98 to 5.00. Three observations answer RQ4. (i) Better NLP metrics do not imply better rankings:
+CRF+LR has a lower ACS F1 than the Transformer but a \emph{higher} rank correlation (0.795 vs.\ 0.747), and the
+three Transformer seeds give $\rho\in[0.738, 0.754]$ while their ACS F1 varies by 0.014. (ii) Confidence
+filtering at $\tau=0.7$ raises precision but \emph{lowers} $\rho$ to 0.610, because it removes low-score mentions
+unevenly across categories (rare categories lose most). (iii) The components removed in the ablations hurt the
+ranking more than they hurt F1 (class weighting: $\rho=0.496$; aspect conditioning: 0.576). At the coarser level
+of 23 business groups (entities), all Transformer variants exceed $\rho=0.92$ (CRF+LR: 0.96): aggregated
+insights are far more robust than fine-grained ones.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.54\linewidth]{../results/figures/fig_business_ranking.png}
+\caption{Top gold priority scores vs.\ the scores computed from Transformer predictions on the same test sentences.}
+\label{fig:biz}
+\end{figure}

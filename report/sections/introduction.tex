@@ -1,0 +1,33 @@
+\section{Introduction}
+\label{sec:intro}
+
+Product reviews contain precise, actionable information that star ratings hide: a customer may praise a
+laptop's screen while complaining about its battery and its after-sales support. Aspect-based sentiment
+analysis (ABSA) recovers this structure by identifying \emph{what} is evaluated (the aspect) and \emph{how}
+(the polarity) \citep{hu2004mining,pontiki2014semeval}. For a product team, the value of ABSA lies less in
+individual predictions than in their aggregation: which aspects concentrate negative feedback, and how
+reliable is that picture when it is produced by an imperfect model?
+
+This project implements Option~7 of the course (aspect-based sentiment analysis for product reviews) on the
+Laptop-ACOS benchmark \citep{cai2021acos} and extends it with a transparent decision-support layer,
+\textsc{Stratos}. Laptop-ACOS is well suited to the five objectives of the option because it annotates
+fine-grained \texttt{ENTITY\#ATTRIBUTE} categories, explicit and \emph{implicit} aspects (about a fifth of
+all opinions have no aspect term, e.g.\ \emph{``way too expensive for what you get''}) and sentences that
+mix several opinions. We project its quadruples onto \emph{(aspect span, category, sentiment)} triples and
+compare three systems under one protocol: a rule-based system, a CRF + logistic-regression pipeline and a
+multi-task RoBERTa model with span-pooled aspect conditioning and a dedicated implicit-aspect candidate.
+
+\paragraph{Research questions.} The main question is \emph{how effectively Transformer-based ABSA turns
+unstructured reviews into reliable, actionable business insights}. It is broken down into:
+\textbf{RQ1} How do rule-based, traditional supervised and fine-tuned Transformer approaches compare on
+aspect extraction and aspect-level sentiment classification?
+\textbf{RQ2} How well do they handle implicit aspects and sentences with multiple opinions?
+\textbf{RQ3} How do model confidence and prediction errors affect the reliability of aggregated insights?
+\textbf{RQ4} To what extent do NLP errors change the ranking of product-improvement priorities?
+
+\paragraph{Contributions.} (i) A reproducible pipeline with a verified data parser, an explicit metric
+specification and unit tests; (ii) two honest baselines and a Transformer evaluated with paired bootstrap
+confidence intervals, three training seeds and four ablations; (iii) a systematic analysis of
+\nerrorsall{} genuine test errors; (iv) a \emph{business-impact} analysis that compares priority rankings
+computed from gold annotations and from predictions; (v) a CPU-only Streamlit dashboard with evidence
+traceability. All numbers in this report are produced by the released code (\texttt{results/}).

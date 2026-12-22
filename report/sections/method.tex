@@ -1,0 +1,107 @@
+\section{Methodology}
+\label{sec:method}
+
+\subsection{Data and task definition}
+Laptop-ACOS (pinned commit \texttt{45d179a}) contains 4{,}076 annotated review sentences from Amazon laptop
+reviews: 2{,}934 / 326 / 816 in the official train / dev / test splits (Table~\ref{tab:data}). Each line holds
+quadruples \texttt{a\_start,a\_end CATEGORY sentiment o\_start,o\_end}. We verified programmatically and
+against the official code that spans are word indices with \emph{exclusive} ends, that \texttt{-1,-1} marks
+an implicit aspect (first field) or an implicit opinion (last field), and that sentiment is coded
+0/1/2 = negative/neutral/positive. Each quadruple is projected onto a triple $(s,e,c,p)$ (implicit aspect:
+$s=e=-1$); identical triples are de-duplicated while distinct categories or polarities of the same span are
+kept. The test split is never modified; documented quality issues (5 nested spans, 11 dev/test sentences
+duplicated in train, 4 inconsistently annotated duplicates, 7 dev/test categories absent from train) are
+reported in the data card. The licence of the data is not stated in the official repository; raw data and
+trained checkpoints are therefore not redistributed and a pinned download script is provided.
+
+\begin{table}[t]
+\centering\small
+\caption{Laptop-ACOS after projection (computed from the raw files).}
+\label{tab:data}
+\begin{tabular}{lrrrrrr}
+\toprule
+Split & Sent. & Quads & Triples & Implicit asp. & Neg / Neu / Pos & $>1$ polarity \\
+\midrule
+Train & 2{,}934 & 4{,}172 & 3{,}783 & 22.1\% & 1301 / 221 / 2261 & 5.1\% \\
+Dev   &   326   &   440   &   404   & 19.3\% & 131 / 24 / 249 & 5.8\% \\
+Test  &   816   & 1{,}161 & 1{,}040 & 19.7\% & 358 / 62 / 620 & 4.4\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The label space is the set of 237 \texttt{CATEGORY|sentiment} combinations seen in training (114 categories);
+it is long-tailed: 129 labels have fewer than five training examples and \texttt{LAPTOP\#GENERAL} alone covers
+21\% of training triples. Neutral triples represent only 6\%.
+
+\subsection{Baselines}
+\paragraph{Rule-based.} An aspect dictionary is built from training annotations: a term is kept if it is
+annotated as an aspect in at least a fraction $\pi$ of its training occurrences, and maps to its most frequent
+category; aspects are found by greedy longest match. Polarity is the sum of word valences in the aspect's
+clause (bounded by punctuation, contrastive connectives and a window of $k$ words), using a domain lexicon
+derived from training opinion spans with VADER as back-off; a negator among the three preceding words flips the
+valence and intensifiers/diminishers rescale it. Implicit aspects come from category trigger words mined from
+training sentences with implicit aspects, plus a default implicit \texttt{LAPTOP\#GENERAL} opinion for polar
+sentences with no detected aspect. $\pi$, $k$, a neutral band and the default rule are selected on dev
+(60 configurations). The system produces no probability, so its scores are reported as N/A.
+
+\paragraph{CRF + logistic regression.} A linear-chain CRF \citep{lafferty2001crf} with identity, affix, shape
+and $\pm2$-word window features tags aspects (BIO). Each candidate (extracted span, plus one implicit
+candidate per sentence) is represented by TF-IDF vectors of the sentence (uni/bi-grams), of the aspect words and
+of a $\pm3$-word context window, plus an implicit flag, and scored by one-vs-rest logistic regression over the
+237 labels; the representation is thus conditioned on the candidate. $c_1$, $C$ and class weighting are
+selected on dev (12 configurations).
+
+\subsection{STRATOS Transformer}
+\paragraph{Architecture.} A single RoBERTa-base encoder \citep{liu2019roberta} (125M parameters) feeds two
+heads. (i) A BIO token classifier on the first sub-token of every word extracts explicit aspect spans; special
+tokens, padding and non-initial sub-tokens are ignored in the loss. (ii) A candidate classifier receives
+$[\mathbf h_{\text{CLS}}; \mathbf r]$, where $\mathbf r$ is the mean of the contextual states over \emph{all}
+sub-tokens of an explicit span (span pooling, after \citealp{hu2019span}) or a learned \emph{implicit-aspect
+vector}; a two-layer MLP outputs 237 sigmoid scores, so one aspect can receive several category--polarity
+labels (as in the category-sentiment step of \citealp{cai2021acos}). The implicit candidate is scored for every
+sentence independently of extraction; an all-zero target makes it a negative example when the sentence has no
+implicit aspect. The encoder runs once per sentence, both in training and at inference.
+
+\paragraph{Training objective.} $\mathcal L = \mathrm{CE}_{\text{BIO}} + \mathrm{BCE}_{w}$, where the
+multi-label BCE uses per-label positive weights $w_j=\min\big((N^-_j/N^+_j)^{0.5}, 30\big)$ computed on the
+training candidates (class weighting). Training uses gold spans as candidates, AdamW with separate learning
+rates for the encoder and the randomly initialised heads, 10\% linear warm-up then linear decay, gradient
+clipping at 1.0, batch size 16 with length-grouped batching, and fixed seeds.
+
+\paragraph{Decoding and scores.} Each explicit span keeps its top-1 label plus any label with probability
+$\ge\tau_e$; the implicit candidate keeps every label with probability $\ge\tau_i$. $(\tau_e,\tau_i)$ are
+selected on dev by grid search (the same rule decodes the CRF+LR baseline). The \emph{tuple score} of a
+prediction is $\mathrm{conf}_{\text{span}}\times p_{\text{label}}$, where $\mathrm{conf}_{\text{span}}$ is
+the minimum BIO probability over the span (implicit: $p_{\text{label}}$ only), so it reflects both extraction
+and classification uncertainty. It is a raw score, not a calibrated probability.
+
+\paragraph{Model selection and computational setting.} After every epoch the dev split is decoded, thresholds
+are re-tuned on dev, and the epoch with the best tuned dev ACS F1 is kept (early stopping, patience 2).
+Hyper-parameters are tuned sequentially, one factor at a time, on dev only (Section~\ref{sec:hp}). The
+execution environment offered 2 CPU cores and no GPU, which shaped these choices. Hugging Face downloads were
+blocked in this environment, so the RoBERTa-base weights were taken from spaCy's
+\texttt{en\_core\_web\_trf} 3.8.0 package and exported to Hugging Face format (verified: maximum absolute
+difference of hidden states $6\cdot10^{-6}$, identical tokenisation). These weights were further fine-tuned by
+spaCy's authors on OntoNotes~5 tagging, parsing and NER, so they are not the vanilla \texttt{roberta-base}
+checkpoint; the code runs unchanged with the latter.
+
+\subsection{Evaluation protocol}
+All systems emit the same schema and are scored by the same code on the official test split, once all
+configurations are frozen. With $G_i$, $P_i$ the gold and predicted triple sets of sentence $i$, micro
+precision/recall/F1 are computed for several views: explicit spans (exact match), categories of implicit
+triples, $(s,e,p)$ (aspect-sentiment), and full triples (ACS). End-to-end sentence accuracy is
+$\frac1N\sum_i\mathbb 1[G_i=P_i]$. \emph{Gold-aspect} sentiment classification (accuracy, macro-F1, confusion
+matrix) feeds the gold candidates to each model and is reported separately. Uncertainty is estimated with a
+paired sentence-level bootstrap \citep{bergkirkpatrick2012significance} (2{,}000 resamples, identical indices
+for all systems); a difference is called supported only when its 95\% interval excludes zero. Training
+variance is measured with three seeds. Full definitions are given in \texttt{docs/metrics.md}.
+
+\subsection{Decision-intelligence layer}
+For category $a$ with $m_a$ mentions (de-duplicated triples), $n_a$ of them negative, and $M$ mentions in
+total, the \emph{priority score} is $100\cdot\frac{m_a}{M}\cdot\frac{n_a}{m_a}=100\,n_a/M$: the share of all
+aspect mentions that are negative mentions of $a$. It is a descriptive quantity for the analysed sample, not a
+measure of financial impact or causality. To measure the business impact of NLP errors (RQ4), the ranking is
+computed twice on the same test sentences --- from gold annotations and from predictions --- on a fixed category
+universe (absent categories get 0), and compared with Spearman's $\rho$ (average ranks for ties), top-3 overlap
+and the mean absolute score difference. For RQ3, an operational confidence threshold is selected on dev
+(smallest threshold reaching 70\% precision) and applied unchanged to test.

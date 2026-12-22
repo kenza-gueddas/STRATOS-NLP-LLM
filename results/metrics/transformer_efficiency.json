@@ -1,0 +1,15 @@
+{
+  "model": "transformer",
+  "device": "cpu",
+  "latency_ms_median": 39.714453499527735,
+  "latency_ms_p95": 52.17573585046011,
+  "n_sentences": 200,
+  "size_mb": 255.740624,
+  "parameters": 125422320,
+  "training_seconds": 1271.0974929332733,
+  "final_fit_seconds": 1271.0974929332733,
+  "tuning_seconds": 3631.7,
+  "tuning_configurations": 3,
+  "tuning_note": "2 completed 6-epoch runs (lr 5e-5: 1271 s, lr 2e-5: 1332 s) + 1 incomplete run (head lr 2e-3, stopped after epoch 5: 1029 s)",
+  "training_seconds_note": "legacy field: grid-search total for the baselines, one run for the Transformer; use final_fit_seconds / tuning_seconds"
+}

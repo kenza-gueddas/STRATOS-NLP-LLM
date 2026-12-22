@@ -1,0 +1,226 @@
+{
+  "aspect_precision": 0.6184364060676779,
+  "aspect_recall": 0.6592039800995025,
+  "aspect_f1": 0.638169777242625,
+  "aspect_tp": 530.0,
+  "aspect_fp": 327.0,
+  "aspect_fn": 274.0,
+  "implicit_category_precision": 0.22807017543859648,
+  "implicit_category_recall": 0.12745098039215685,
+  "implicit_category_f1": 0.16352201257861634,
+  "implicit_category_tp": 26.0,
+  "implicit_category_fp": 88.0,
+  "implicit_category_fn": 178.0,
+  "implicit_sentence_precision": 0.509090909090909,
+  "implicit_sentence_recall": 0.2962962962962963,
+  "implicit_sentence_f1": 0.374581939799331,
+  "implicit_sentence_tp": 56.0,
+  "implicit_sentence_fp": 54.0,
+  "implicit_sentence_fn": 133.0,
+  "aspect_category_precision": 0.2323135755258126,
+  "aspect_category_recall": 0.23455598455598456,
+  "aspect_category_f1": 0.23342939481268013,
+  "aspect_category_tp": 243.0,
+  "aspect_category_fp": 803.0,
+  "aspect_category_fn": 793.0,
+  "aspect_sentiment_precision": 0.38691588785046727,
+  "aspect_sentiment_recall": 0.4115308151093439,
+  "aspect_sentiment_f1": 0.39884393063583806,
+  "aspect_sentiment_tp": 414.0,
+  "aspect_sentiment_fp": 656.0,
+  "aspect_sentiment_fn": 592.0,
+  "acs_precision": 0.16637478108581435,
+  "acs_recall": 0.18269230769230768,
+  "acs_f1": 0.1741521539871677,
+  "acs_tp": 190.0,
+  "acs_fp": 952.0,
+  "acs_fn": 850.0,
+  "acs_explicit_precision": 0.1739980449657869,
+  "acs_explicit_recall": 0.21317365269461078,
+  "acs_explicit_f1": 0.19160387513455326,
+  "acs_explicit_tp": 178.0,
+  "acs_explicit_fp": 845.0,
+  "acs_explicit_fn": 657.0,
+  "acs_implicit_precision": 0.10084033613445378,
+  "acs_implicit_recall": 0.05853658536585366,
+  "acs_implicit_f1": 0.07407407407407408,
+  "acs_implicit_tp": 12.0,
+  "acs_implicit_fp": 107.0,
+  "acs_implicit_fn": 193.0,
+  "sentence_accuracy": 0.09558823529411764,
+  "n_sentences": 816.0,
+  "n_gold_triples": 1040.0,
+  "n_pred_triples": 1142.0,
+  "gold_aspect_sentiment": {
+    "accuracy": 0.6173469387755102,
+    "macro_f1": 0.41253345336088937,
+    "per_class": {
+      "negative": {
+        "precision": 0.5105263157894737,
+        "recall": 0.5606936416184971,
+        "f1": 0.534435261707989,
+        "tp": 194.0,
+        "fp": 186.0,
+        "fn": 152.0,
+        "support": 346
+      },
+      "neutral": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0.0,
+        "fp": 5.0,
+        "fn": 60.0,
+        "support": 60
+      },
+      "positive": {
+        "precision": 0.6907563025210084,
+        "recall": 0.7160278745644599,
+        "f1": 0.7031650983746792,
+        "tp": 411.0,
+        "fp": 184.0,
+        "fn": 163.0,
+        "support": 574
+      }
+    },
+    "confusion_matrix": [
+      [
+        194,
+        2,
+        150
+      ],
+      [
+        26,
+        0,
+        34
+      ],
+      [
+        160,
+        3,
+        411
+      ]
+    ],
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "n": 980
+  },
+  "gold_aspect_sentiment_explicit": {
+    "accuracy": 0.6398996235884568,
+    "macro_f1": 0.42608336327703916,
+    "per_class": {
+      "negative": {
+        "precision": 0.5578947368421052,
+        "recall": 0.5482758620689655,
+        "f1": 0.5530434782608696,
+        "tp": 159.0,
+        "fp": 126.0,
+        "fn": 131.0,
+        "support": 290
+      },
+      "neutral": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0.0,
+        "fp": 5.0,
+        "fn": 46.0,
+        "support": 46
+      },
+      "positive": {
+        "precision": 0.6923076923076923,
+        "recall": 0.7613882863340564,
+        "f1": 0.7252066115702479,
+        "tp": 351.0,
+        "fp": 156.0,
+        "fn": 110.0,
+        "support": 461
+      }
+    },
+    "confusion_matrix": [
+      [
+        159,
+        2,
+        129
+      ],
+      [
+        19,
+        0,
+        27
+      ],
+      [
+        107,
+        3,
+        351
+      ]
+    ],
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "n": 797
+  },
+  "gold_aspect_sentiment_implicit": {
+    "accuracy": 0.5191256830601093,
+    "macro_f1": 0.35353036143784394,
+    "per_class": {
+      "negative": {
+        "precision": 0.3684210526315789,
+        "recall": 0.625,
+        "f1": 0.46357615894039733,
+        "tp": 35.0,
+        "fp": 60.0,
+        "fn": 21.0,
+        "support": 56
+      },
+      "neutral": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0.0,
+        "fp": 0.0,
+        "fn": 14.0,
+        "support": 14
+      },
+      "positive": {
+        "precision": 0.6818181818181818,
+        "recall": 0.5309734513274337,
+        "f1": 0.5970149253731344,
+        "tp": 60.0,
+        "fp": 28.0,
+        "fn": 53.0,
+        "support": 113
+      }
+    },
+    "confusion_matrix": [
+      [
+        35,
+        0,
+        21
+      ],
+      [
+        7,
+        0,
+        7
+      ],
+      [
+        53,
+        0,
+        60
+      ]
+    ],
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "n": 183
+  },
+  "batch_predict_seconds": 58.996450773000106,
+  "model": "abl_frozen_encoder",
+  "split": "test",
+  "use_implicit": true
+}

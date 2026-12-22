@@ -1,0 +1,15 @@
+\begin{abstract}
+Product reviews mix opinions on many parts of a product, often without naming them. We study how reliably
+aspect-based sentiment analysis (ABSA) can turn such reviews into business priorities. On Laptop-ACOS (4,076
+annotated sentences, 20\% implicit aspects), we compare a rule-based system, a CRF + logistic-regression pipeline
+and a multi-task RoBERTa model that extracts aspect spans, scores a dedicated implicit-aspect candidate and
+predicts category--sentiment labels conditioned on the aspect. On the official test split the Transformer reaches
+an explicit-aspect F1 of 0.81, an aspect-sentiment F1 of 0.68 (+0.12 over both baselines, supported by paired
+bootstrap intervals) and an aspect-category-sentiment (ACS) F1 of $0.351\pm0.008$ over three seeds. Its ACS and
+implicit-category margins over the CRF are not supported, and the rules detect implicit-aspect sentences slightly
+better; a supplementary 10-epoch run reaches an ACS F1 of 0.40 with a supported margin, showing that the reference
+was under-trained. Removing class weighting, aspect conditioning or implicit detection lowers ACS F1. Category
+attribution and neutral polarity are the main failure modes among 2,874 errors. Priority rankings computed from
+predictions correlate with annotation-based rankings at $\rho=0.75$ for categories but above 0.92 for product
+groups, and better F1 does not imply better rankings.
+\end{abstract}

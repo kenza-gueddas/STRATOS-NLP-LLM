@@ -1,0 +1,9 @@
+,rule_based,traditional_ml,transformer
+category unseen in training,4,4,4
+comparative,24,27,22
+contrast cue,189,160,159
+long sentence,127,116,104
+multi-aspect sentence,284,277,246
+negation cue,287,255,220
+neutral gold,57,58,61
+polarity also wrong,79,89,47

@@ -1,0 +1,12 @@
+experiment,purpose,role,status,configurations,epochs_run,epochs_planned,selected_epoch,dev_acs_f1_tuned,wall_seconds
+rule_based,baseline: dev grid search (60 configurations),tuning + final model,completed,60,,,,0.2544,2.1
+traditional_ml,baseline: dev grid search (12 configurations),tuning + final model,completed,12,,,,0.3532,126.2
+hp_lr2e-5,Transformer tuning: encoder lr 2e-5,tuning,completed,1,6.0,6.0,6.0,0.3455,1331.6
+hp_lr5e-5,Transformer tuning: encoder lr 5e-5 (selected = reference model),tuning + final model,completed,1,6.0,6.0,6.0,0.3729,1271.1
+transformer_seed42,"training variance: reference configuration, seed 42",variance,completed,1,6.0,6.0,5.0,0.3883,1662.2
+transformer_seed7,"training variance: reference configuration, seed 7",variance,completed,1,6.0,6.0,6.0,0.3776,1505.0
+abl_no_conditioning,ablation: no aspect conditioning,ablation,completed,1,6.0,6.0,6.0,0.3121,1310.2
+abl_no_class_weighting,ablation: no class weighting,ablation,completed,1,6.0,6.0,6.0,0.2708,1470.6
+abl_frozen_encoder,ablation: frozen encoder (supplementary),ablation,completed,1,6.0,6.0,5.0,0.1861,523.2
+long_es12,"supplementary: reference configuration, up to 12 epochs, early stopping (patience 2)",supplementary (not the reference model),completed,1,12.0,12.0,10.0,0.445,2458.0
+hp_lr5e-5_head2e-3,Transformer tuning: head lr 2e-3,tuning,"incomplete (session interrupted after epoch 5; not resumed, not used)",1,5.0,6.0,,0.3511,1028.9

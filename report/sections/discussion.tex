@@ -1,0 +1,39 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\textbf{Main research question.} A fine-tuned Transformer turns Laptop-ACOS review sentences into aspect-level
+opinions more accurately than lexical or traditional supervised baselines (aspect-sentiment F1 0.68 vs.\ 0.56,
+supported by the bootstrap), and the resulting \emph{coarse} insights are robust (business-group rankings
+$\rho>0.92$). Fine-grained, category-level priorities are only moderately reliable ($\rho\approx0.75$, one of the
+top-3 gold priorities missed). STRATOS should \emph{surface} candidate issues with their evidence, not rank
+fine-grained categories automatically.
+
+\textbf{Limitations.} (i) \emph{Data}: one domain (laptops), English, Amazon sentences without review-level or
+product metadata; frequencies describe this sample, not a market. 6\% neutral triples and a long label tail limit
+what can be learned; 7 dev/test categories never occur in training. (ii) \emph{Model}: the encoder weights come
+from spaCy's OntoNotes-fine-tuned RoBERTa-base, not the vanilla checkpoint; CPU-only training kept tuning small,
+and the 6-epoch reference is under-trained (Section~\ref{sec:longer}). (iii)
+\emph{Evaluation}: exact match penalises near-miss boundaries twice; the bootstrap quantifies test-sample
+variability only, seeds are estimated from three runs; error tags are heuristic and the 46 qualitative notes are
+AI-assisted, awaiting human verification. (iv) \emph{Decision support}: scores are uncalibrated (ECE 0.39), the priority
+score ignores severity, sales volume and cost, and rare categories can be misleading, hence the minimum-support
+filter.
+
+\textbf{Ethical considerations.} Reviews are written by people; no user identifier is processed and only aggregated
+statistics are displayed. The dataset licence is not stated, so data, checkpoints and text-bearing outputs are not redistributed.
+Automation bias is the main risk: a polished dashboard may be trusted beyond its accuracy, so every insight links
+to its supporting sentences, scores are labelled as uncalibrated, benchmark metrics are separated from
+predictions on user text, and the domain restriction is displayed. Systematic errors (e.g.\ neutral or hedged
+statements read as polar, under-detection of rare categories) can bias decisions against products or features
+that attract more nuanced reviews; human review remains necessary.
+
+\section{Conclusion and Future Work}
+\label{sec:conclusion}
+We evaluated three ABSA systems for explicit and implicit aspects on Laptop-ACOS under one protocol, with a
+transparent decision layer on top. The multi-task RoBERTa model leads on most metrics (aspect-sentiment F1 0.68),
+but its ACS and implicit-category margins over the CRF are not supported unless it is trained longer (one
+10-epoch run: ACS F1 0.401, supported). Class weighting, aspect conditioning and implicit detection all matter;
+category attribution and the neutral class are the main failure modes; rankings are robust for product groups,
+not for fine categories, and F1 does not predict ranking quality. Future work: several seeds of the longer
+schedule, the vanilla \texttt{roberta-base} on a GPU, hierarchical category prediction, polarity-consistent
+decoding, temperature scaling, and ranking stability on other domains.

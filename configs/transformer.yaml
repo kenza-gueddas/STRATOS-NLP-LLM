@@ -1,0 +1,27 @@
+# Reference STRATOS Transformer configuration (selected on validation; see results/hyperparameter_results.csv)
+model_type: transformer
+model_name: transformer
+encoder: roberta-base        # Hugging Face id; can be overridden with --encoder /local/path
+max_length: 160              # longest Laptop-ACOS sentence = 116 sub-tokens -> no truncation
+batch_size: 16
+lr: 5.0e-5                   # encoder learning rate (selected on validation, see results/hyperparameter_results.csv)
+head_lr: 5.0e-4              # task heads (2e-3 tried on dev: no gain, run stopped at epoch 5)
+weight_decay: 0.01
+epochs: 6                    # early stopping, patience 2
+warmup_ratio: 0.1
+patience: 2
+grad_clip: 1.0
+dropout: 0.1
+cls_loss_weight: 1.0
+conditioning: true           # aspect conditioning via span pooling
+freeze_encoder: false
+class_weighting:
+  enabled: true              # BCE pos_weight = min((N_neg/N_pos)^power, max_weight)
+  power: 0.5
+  max_weight: 30
+select_metric: acs_f1
+seed: 13
+num_threads: 2
+threshold_grid:
+  explicit: [0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 1.01]   # 1.01 = top-1 label only
+  implicit: [0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 0.95]

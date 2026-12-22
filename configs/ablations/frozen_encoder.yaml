@@ -1,0 +1,4 @@
+# Ablation 4 (supplementary) - encoder weights frozen; only the BIO and classification heads are trained.
+base: configs/transformer.yaml
+model_name: abl_frozen_encoder
+freeze_encoder: true

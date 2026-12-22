@@ -1,0 +1,128 @@
+\section{Error Analysis}
+\label{sec:errors}
+
+\subsection{Method}
+After all configurations were frozen, the test predictions of each model were matched to the gold triples
+sentence by sentence with a deterministic procedure (\texttt{src/error\_analysis.py}). Exact matches are removed;
+each residual gold or predicted triple is then consumed at most once, in this order: (1) same candidate, different
+category or polarity; (2) overlapping spans (boundary error); (3) remaining gold triples are \emph{missed} --- as
+an \emph{additional label} if the model predicted the same candidate with another label, otherwise as a missed
+explicit/implicit aspect; (4) remaining predictions are false positives. A polarity error is relabelled
+\emph{wrong aspect-sentiment association} when the predicted polarity is the gold polarity of \emph{another}
+aspect of the sentence. Every error therefore receives exactly one primary label. Secondary linguistic tags
+(negation cue, contrast cue, comparative, multi-aspect sentence, long sentence, unseen category, neutral gold) are
+assigned by keyword/structure rules and are treated as \emph{hypotheses}. Finally, a stratified sample of 46 Transformer errors (up to 6
+per type, random seed 0) received an \emph{AI-assisted qualitative analysis}, drafted from the gold and predicted
+tuples and \emph{not yet verified by a human}; each note states whether the explanation is
+\emph{confirmed} (41), a \emph{hypothesis} (2) or points to a likely \emph{annotation gap/issue} (3). The resulting
+\nerrorsall{} errors (Transformer 865, CRF+LR 974, rules 1{,}035) are in \texttt{results/error\_analysis.csv},
+with the gold and predicted triples, score, tags, explanation and the potential business consequence.
+
+\subsection{Quantitative analysis}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.56\linewidth]{../results/figures/fig_error_taxonomy.png}
+\caption{Primary error types on the test split (deterministic matching, one label per error).}
+\label{fig:errtax}
+\end{figure}
+
+\begin{table}[t]
+\centering\small
+\caption{Transformer test errors by primary type, aspect status and gold polarity (spurious = no gold triple).}
+\label{tab:err}
+\begin{tabular}{lrrrrrr}
+\toprule
+Error type & Total & Explicit & Implicit & Neg. & Neu. & Pos. / spurious \\
+\midrule
+Incorrect category & 367 & 340 & 27 & 157 & 24 & 186 \\
+False-positive aspect & 138 & 138 & 0 & -- & -- & 138 (spur.) \\
+Missed implicit aspect & 108 & 0 & 108 & 32 & 11 & 65 \\
+Missed explicit aspect & 76 & 76 & 0 & 28 & 3 & 45 \\
+Incorrect aspect boundary & 59 & 59 & 0 & 22 & 6 & 31 \\
+Incorrect sentiment polarity & 45 & 41 & 4 & 22 & 14 & 9 \\
+False-positive implicit aspect & 36 & 0 & 36 & -- & -- & 36 (spur.) \\
+Missed additional label & 32 & 29 & 3 & 4 & 1 & 27 \\
+Wrong aspect-sentiment association & 4 & 3 & 1 & & & \\
+\midrule
+Total & 865 & 686 & 179 & & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Figure~\ref{fig:errtax} and Table~\ref{tab:err} give the breakdown. Four findings stand out.
+
+\textbf{Category, not sentiment, is the bottleneck.} \emph{Incorrect category} accounts for 42\% of the
+Transformer's errors (367/865) and is the largest type for every model. In 69\% of these errors the predicted
+category has the right entity and only the attribute is wrong (e.g.\ \texttt{KEYBOARD\#GENERAL} for
+\texttt{KEYBOARD\#DESIGN\_FEATURES}). This mirrors the data: the term \emph{screen} is annotated with four
+\texttt{DISPLAY} attributes in almost equal proportions in training, so part of these errors reflects genuine
+annotation ambiguity rather than model failure. Pure polarity errors are comparatively rare (45 + 4 association
+errors), consistent with the high gold-aspect accuracy (0.86).
+
+\textbf{The Transformer mainly fixes extraction and implicit over-generation.} Compared with CRF+LR it misses far
+fewer explicit aspects (76 vs.\ 172) and produces far fewer spurious implicit opinions (36 vs.\ 138), which is
+where its F1 gains come from. It misses slightly \emph{more} implicit aspects (108 vs.\ 89) because its implicit
+threshold, selected on dev, is conservative.
+
+\textbf{Neutral and rare labels are systematically lost.} 60 neutral gold candidates yield 3 correct neutral
+predictions; on gold aspects, 35 neutral candidates are predicted negative and 22 positive. Hedged statements
+(\emph{``an ok laptop, but not great''}, \emph{``battery life its ok''}) and factual descriptions (\emph{``new i5
+mobile processor''}) are read as polar. Labels with fewer than ten training examples are recovered in only
+5.8\% of cases, and the four test categories absent from training are, by construction, never predicted.
+
+\textbf{Linguistic difficulty concentrates errors.} 89\% of the sentences with a contrastive connective and 89\%
+of multi-aspect sentences contain at least one Transformer error, vs.\ about 71\% of the other sentences; the
+difference for negation cues is smaller (78\% vs.\ 73\%). Negation is therefore not the main failure mode of
+the contextual model, unlike for the rules, whose negation handling only covers a three-word window.
+
+\subsection{Qualitative analysis and failure modes}
+The AI-assisted qualitative analysis (human verification pending) groups the sampled errors into recurrent mechanisms (examples are verbatim test sentences,
+error ids refer to the CSV; prefixes TRF, TML and RUL identify the Transformer, CRF+LR and rule-based systems).
+
+\textbf{Clause leakage in contrastive sentences.} In \emph{``keyboard and mouse pad seem fine, but overall it seems
+strangely slow''} (TRF-0031) the negative polarity of the second clause is assigned to \emph{keyboard}; in
+\emph{``for my needs it's a perfect computer with one major flaw: battery life is much shorter than they
+advertise''} (TRF-0174) the positive frame overrides the negative comparative on battery life. Span pooling over
+contextual states encodes \emph{which} words are the aspect but not the syntactic scope of the opinion.
+
+\textbf{Attribute granularity.} \emph{``i like the back lit keyboard''} (TRF-0093) is labelled
+\texttt{KEYBOARD\#GENERAL} instead of \texttt{DESIGN\_FEATURES}; \emph{``phantom touch problems''} (TRF-0203) is
+\texttt{OPERATION\_PERFORMANCE} instead of \texttt{QUALITY}. Several of these labels are defensible, and one
+reviewed case (\emph{touch pad} $\rightarrow$ \texttt{HARDWARE}, TRF-0812) reveals inconsistent touchpad
+labelling in the data.
+
+\textbf{Context beyond the sentence and world knowledge.} \emph{``this is a huge plus!''} is annotated
+\texttt{LAPTOP\#PORTABILITY} (TRF-0277), which can only come from the previous sentence; \emph{``things were fine
+until the unit stopped charging''} (TRF-0448) requires knowing that charging concerns the power supply, a rare
+category. Sentence-level ABSA cannot recover such opinions.
+
+\textbf{Over-generation by the implicit head.} \emph{``it is very light, and it seems surprisingly sturdy''}
+(TRF-0787/0788) receives two implicit labels besides the gold ones; in the demo, \emph{``it is way too
+expensive''} receives both a negative and a positive \texttt{LAPTOP\#PRICE}, showing that independent sigmoids
+with inflated scores do not enforce polarity consistency.
+
+\textbf{Exact-match artefacts and annotation gaps.} Boundary errors such as \emph{bootup time} vs.\ gold
+\emph{bootup} (TRF-0563) or \emph{chromebook lines} vs.\ \emph{chromebook} (TRF-0445) are counted twice (one FP,
+one FN) although category and polarity are right; two reviewed false positives (\emph{``easily upgrade to storage
+and ram''}, a section header \emph{``* battery *''}) are plausibly missing gold annotations.
+
+\textbf{Baseline contrast.} The rule-based system fails differently: its most frequent false positives are generic
+product nouns (\emph{laptop}, \emph{computer}, \emph{chromebook}) that are not evaluated in the sentence (e.g.\
+\emph{``no issues with the deliver nor the computer''}, where \emph{laptop} is extracted and labelled negative
+because of \emph{no issues}); it assigns polarity by window lexicon matching and cannot output more than one
+category per term. CRF+LR
+over-generates implicit opinions (138 spurious), because its implicit candidate shares the same sentence-level
+TF-IDF features as every other candidate.
+
+\subsection{Insights and recommendations}
+(1) Category attribution, not polarity, limits end-to-end quality; hierarchical prediction (entity, then
+attribute) or label-description embeddings could share information across the long tail. (2) A
+polarity-consistency constraint (one polarity per candidate and category, or a softmax over polarities) would
+remove contradictory outputs such as the double \texttt{LAPTOP\#PRICE}. (3) Clause-aware conditioning (marking the
+aspect in the input, as in \citealp{sun2019utilizing}) should reduce leakage in contrastive sentences, at a higher
+CPU cost. (4) Post-hoc calibration (temperature scaling, \citealp{guo2017calibration}) is needed before scores can
+be read as probabilities. (5) For business use, each of these error types has a direct consequence recorded in
+the CSV: missed negative implicit opinions under-estimate priorities, category confusions move negative mass
+between neighbouring categories --- precisely the \texttt{LAPTOP\#QUALITY} $\rightarrow$
+\texttt{LAPTOP\#OPERATION\_PERFORMANCE} shift observed in Section~\ref{sec:biz}.

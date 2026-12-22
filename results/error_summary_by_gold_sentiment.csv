@@ -1,0 +1,4 @@
+gold_sentiment,rule_based,traditional_ml,transformer
+negative,302,287,266
+neutral,57,58,61
+positive,431,364,364

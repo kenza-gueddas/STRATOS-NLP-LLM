@@ -1,0 +1,18 @@
+# Baseline 2: CRF (BIO extraction) + one-vs-rest logistic regression (CATEGORY|sentiment)
+model_type: traditional_ml
+model_name: traditional_ml
+params:
+  c1: 0.1
+  c2: 0.1
+  C: 4.0
+  class_weight: null
+  context: 3
+  max_iter: 200
+  seed: 13
+search:                      # validation grid (selected by dev ACS F1)
+  c1: [0.05, 0.2]
+  C: [1.0, 4.0, 16.0]
+  class_weight: [null, balanced]
+threshold_grid:
+  explicit: [0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+  implicit: [0.03, 0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5]

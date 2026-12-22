@@ -1,0 +1,7 @@
+# Ablation 3 - class weighting removed from the multi-label BCE loss (pos_weight = 1).
+base: configs/transformer.yaml
+model_name: abl_no_class_weighting
+class_weighting:
+  enabled: false
+  power: 0.5
+  max_weight: 30

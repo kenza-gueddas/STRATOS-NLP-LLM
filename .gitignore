@@ -1,0 +1,46 @@
+# ---------------------------------------------------------------------------------------------
+# Dataset text is NOT redistributed. The NUSTM/ACOS repository has no explicit licence, so
+# permission to republish its sentences has not been established (see docs/data_card.md).
+# ---------------------------------------------------------------------------------------------
+# raw and processed data (download with: python data/scripts/download_data.py)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# trained weights (derived from the data; 250+ MB)
+checkpoints/
+*.pt
+
+# sentence-level artefacts that quote review text: kept locally for academic analysis only.
+# Shareable, text-free versions are committed instead:
+#   results/error_analysis_public.csv, results/error_review_index.csv
+results/error_analysis.csv
+results/error_review.json
+# predictions are committed: they hold only sentence IDs, word offsets, labels and scores
+# (text is rebuilt from the local dataset at load time, see models/utils.py)
+
+# logs
+logs/
+*.log
+!results/hp_lr5e-5_head2e-3_partial.log
+
+# python / tooling
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+
+# LaTeX build files
+report/*.aux
+report/*.log
+report/*.out
+report/*.bbl
+report/*.blg
+report/*.toc
+report/*.fls
+report/*.fdb_latexmk

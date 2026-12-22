@@ -1,0 +1,23 @@
+.git
+**/__pycache__
+**/*.pyc
+.pytest_cache
+checkpoints/
+data/raw/
+data/processed/
+logs/
+notebooks/
+docs/screenshots/
+report/
+*.pdf
+tests/
+.venv
+venv
+.env
+*.log
+# sentence-level artefacts that quote the dataset never enter the image
+results/error_analysis.csv
+results/error_review.json
+.github/
+tools/
+experiments/

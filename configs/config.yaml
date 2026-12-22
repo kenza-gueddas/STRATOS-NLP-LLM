@@ -1,0 +1,30 @@
+# Global STRATOS configuration (paths, data files, shared settings).
+project: STRATOS
+seed: 13
+
+data:
+  # Pinned revision of https://github.com/NUSTM/ACOS (Cai, Xia & Yu, ACL 2021)
+  repo: https://github.com/NUSTM/ACOS
+  revision: 45d179a3dcc6a3dedd848d81b16f2552454805fe
+  raw_dir: data/raw
+  processed_dir: data/processed
+  files:
+    train: laptop_quad_train.tsv
+    dev: laptop_quad_dev.tsv
+    test: laptop_quad_test.tsv
+  expected_sizes: {train: 2934, dev: 326, test: 816}
+
+paths:
+  results: results
+  predictions: results/predictions
+  checkpoints: checkpoints
+  figures: results/figures
+
+evaluation:
+  bootstrap_resamples: 2000
+  bootstrap_seed: 2024
+  confidence_thresholds: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+
+analytics:
+  min_support: 5          # minimum mentions for a category to be ranked in the dashboard
+  top_k: 3

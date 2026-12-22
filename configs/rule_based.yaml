@@ -1,0 +1,17 @@
+# Baseline 1: transparent rule-based ABSA (all resources built from the training split + VADER)
+model_type: rule_based
+model_name: rule_based
+params:
+  min_precision: 0.3       # keep a dictionary term if annotated as aspect in >= 30% of its train occurrences
+  min_count: 1
+  window: 6                # max words on each side of the aspect within its clause
+  neutral_band: 0.0
+  trigger_precision: 0.6
+  trigger_min_count: 3
+  default_implicit: true
+# validation grid (selected by dev ACS F1)
+search:
+  min_precision: [0.2, 0.3, 0.4, 0.5, 0.6]
+  window: [3, 6, 10]
+  neutral_band: [0.0, 0.1]
+  default_implicit: [true, false]

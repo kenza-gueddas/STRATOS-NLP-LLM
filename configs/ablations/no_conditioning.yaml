@@ -1,0 +1,6 @@
+# Ablation 1 - the category-sentiment head no longer sees WHICH aspect it scores:
+# the span representation is replaced by a learned explicit/implicit type vector
+# (sentence context [CLS] is kept). Everything else identical to the reference.
+base: configs/transformer.yaml
+model_name: abl_no_conditioning
+conditioning: false

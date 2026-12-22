@@ -1,0 +1,44 @@
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{From opinion mining to ABSA benchmarks.} \citet{hu2004mining} framed feature-based review
+summarisation: mine frequently mentioned product features, find opinion words with a lexicon and aggregate
+polarity per feature --- the ancestor of both our rule-based baseline and our aggregation layer. The
+SemEval shared tasks standardised the problem: SemEval-2014 Task~4 \citep{pontiki2014semeval} introduced
+laptop and restaurant datasets with aspect terms and term-level polarity, and SemEval-2016 Task~5
+\citep{pontiki2016semeval} generalised it to \texttt{ENTITY\#ATTRIBUTE} categories, several languages and
+domains, and \emph{target-less} (NULL) opinions. \citet{zhang2023survey} organise the field by the sentiment
+elements a task predicts (aspect term, category, opinion term, polarity) and show the shift from single-element
+to compound tasks.
+
+\paragraph{Implicit aspects and quadruples.} \citet{cai2021acos} introduced the ACOS task and the
+Laptop-ACOS / Restaurant-ACOS datasets, annotated with quadruples that include implicit aspects and
+implicit opinions; their Extract-Classify-ACOS baseline first co-extracts aspect and opinion spans, then
+predicts a joint category-sentiment label for each pair, the design that inspired our joint
+\texttt{CATEGORY|sentiment} output layer. \citet{zhang2021paraphrase} cast quadruple prediction as
+paraphrase generation with a sequence-to-sequence model. We deliberately target the simpler triple
+\emph{(aspect, category, sentiment)}: opinion-span extraction is not required by Option~7, and the triple
+is what an aggregation layer consumes.
+
+\paragraph{Traditional supervised NLP and lexicons.} Linear-chain conditional random fields
+\citep{lafferty2001crf} remain a strong, interpretable choice for BIO sequence labelling of aspect terms with
+hand-crafted lexical features. Lexicon methods such as VADER \citep{hutto2014vader} encode word valence,
+negation and intensifiers in transparent rules; we use VADER's lexicon only as a back-off resource.
+
+\paragraph{Transformers for ABSA.} Self-attention \citep{vaswani2017attention} and masked-language-model
+pre-training \citep{devlin2019bert} made contextual encoders the default for ABSA; RoBERTa
+\citep{liu2019roberta} improved BERT's pre-training recipe. \citet{sun2019utilizing} condition a BERT
+classifier on the aspect by constructing an auxiliary sentence, turning ABSA into sentence-pair
+classification. \citet{hu2019span} propose a span-based \emph{extract-then-classify} framework in which
+opinion targets are extracted from span boundaries and their polarity is classified from a summarised
+\emph{span representation}; our model follows this idea (one encoder pass, span pooling) rather than
+re-encoding each candidate, which keeps CPU training and inference affordable.
+
+\paragraph{Evaluation, significance and reliability.} \citet{bergkirkpatrick2012significance} study paired
+significance tests in NLP and show that metric gains of the size typical in NLP papers are often not
+significant on standard test sets; we report paired sentence-level bootstrap intervals rather than single point
+estimates. Neural networks can be poorly calibrated \citep{guo2017calibration}, while pre-trained
+Transformers are reported to be relatively well calibrated in-domain \citep{desai2020calibration}; we
+therefore treat model scores as uncalibrated until measured, and report reliability diagrams and ECE.
+Finally, the decision-support use of ABSA motivates our business-impact analysis: to our knowledge, the
+benchmarks above evaluate extraction quality but not how errors propagate to aggregated rankings.

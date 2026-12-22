@@ -1,0 +1,21 @@
+# Streamlit settings for the STRATOS dashboard (local runs, Docker and hosted deployments).
+[server]
+headless = true
+port = 8501
+maxUploadSize = 5
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = false
+
+[theme]
+base = "light"
+primaryColor = "#1c4532"
+backgroundColor = "#f7f3e9"
+secondaryBackgroundColor = "#ece6d8"
+textColor = "#1b1f1d"
+font = "sans serif"

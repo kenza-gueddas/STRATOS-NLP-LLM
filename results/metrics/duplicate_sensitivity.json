@@ -1,0 +1,68 @@
+{
+  "description": "Test sentences whose exact text occurs in train are removed; predictions are re-scored, no model is retrained. The official test split remains the primary benchmark.",
+  "n_test_sentences": 816,
+  "n_overlapping_test_sentences": 6,
+  "n_distinct_overlapping_texts": 6,
+  "overlapping_sentence_ids": [
+    "test-0205",
+    "test-0321",
+    "test-0326",
+    "test-0650",
+    "test-0729",
+    "test-0802"
+  ],
+  "n_filtered_test_sentences": 810,
+  "acs_f1_bootstrap_on_filtered_subset": {
+    "rule_based": {
+      "f1": 0.2401555663587749,
+      "low": 0.21282538008102986,
+      "high": 0.26720092908433907
+    },
+    "traditional_ml": {
+      "f1": 0.3196078431372549,
+      "low": 0.2916053019145803,
+      "high": 0.348480502848716
+    },
+    "transformer": {
+      "f1": 0.34122287968441817,
+      "low": 0.3107295192882233,
+      "high": 0.36920605378487303
+    },
+    "rule_based - traditional_ml": {
+      "diff": -0.07945227677847996,
+      "low": -0.11067915243118867,
+      "high": -0.048748163295701565,
+      "p_not_better": 1.0
+    },
+    "rule_based - transformer": {
+      "diff": -0.10106731332564325,
+      "low": -0.1310307744358772,
+      "high": -0.06913450848842358,
+      "p_not_better": 1.0
+    },
+    "traditional_ml - rule_based": {
+      "diff": 0.07945227677847996,
+      "low": 0.04874816329570153,
+      "high": 0.11067915243118863,
+      "p_not_better": 0.0
+    },
+    "traditional_ml - transformer": {
+      "diff": -0.02161503654716329,
+      "low": -0.05165432295142296,
+      "high": 0.008908108995770218,
+      "p_not_better": 0.914
+    },
+    "transformer - rule_based": {
+      "diff": 0.10106731332564325,
+      "low": 0.06913450848842354,
+      "high": 0.13103077443587718,
+      "p_not_better": 0.0
+    },
+    "transformer - traditional_ml": {
+      "diff": 0.02161503654716329,
+      "low": -0.00890810899577022,
+      "high": 0.05165432295142294,
+      "p_not_better": 0.086
+    }
+  }
+}

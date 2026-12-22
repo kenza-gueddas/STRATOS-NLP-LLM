@@ -1,0 +1,20 @@
+# Local deployment of the STRATOS dashboard with Docker Compose.
+#   docker compose -f deploy/docker-compose.yml up --build
+# then open http://localhost:8501
+# The checkpoint and the dataset are mounted read-only from the repository folders; they are never baked
+# into the image (dataset licence unresolved, see docs/data_card.md).
+services:
+  stratos:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    image: stratos:latest
+    ports:
+      - "8501:8501"
+    volumes:
+      - ../checkpoints:/app/checkpoints:ro
+      - ../data/raw:/app/data/raw:ro
+    environment:
+      STRATOS_CHECKPOINT: /app/checkpoints/transformer
+      STRATOS_DATA_DIR: /app/data/raw
+    restart: unless-stopped

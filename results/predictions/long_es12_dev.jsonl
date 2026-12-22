@@ -1,0 +1,387 @@
+{"sentence_id": "dev-0000", "span": [1, 2], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9498783977234098, "model": "transformer"}
+{"sentence_id": "dev-0001", "span": [11, 12], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9436960436048878, "model": "transformer"}
+{"sentence_id": "dev-0003", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.8657529950141907, "model": "transformer"}
+{"sentence_id": "dev-0004", "span": [5, 7], "category": "HARDWARE#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.7788552083700324, "model": "transformer"}
+{"sentence_id": "dev-0005", "span": [5, 6], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9866109154488072, "model": "transformer"}
+{"sentence_id": "dev-0006", "span": [9, 10], "category": "DISPLAY#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9852262692238156, "model": "transformer"}
+{"sentence_id": "dev-0007", "span": [5, 6], "category": "KEYBOARD#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.923012014398104, "model": "transformer"}
+{"sentence_id": "dev-0007", "span": [8, 10], "category": "KEYBOARD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.8196450831248647, "model": "transformer"}
+{"sentence_id": "dev-0008", "span": [1, 2], "category": "KEYBOARD#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9419753636157502, "model": "transformer"}
+{"sentence_id": "dev-0009", "span": [1, 2], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9192148517528551, "model": "transformer"}
+{"sentence_id": "dev-0009", "span": [2, 4], "category": "LAPTOP#USABILITY", "sentiment": "negative", "implicit": false, "score": 0.0700193280362984, "model": "transformer"}
+{"sentence_id": "dev-0010", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": true, "score": 0.9260081648826599, "model": "transformer"}
+{"sentence_id": "dev-0011", "span": [0, 2], "category": "SOFTWARE#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.6598887206876647, "model": "transformer"}
+{"sentence_id": "dev-0011", "span": [8, 10], "category": "SOFTWARE#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9819575729618393, "model": "transformer"}
+{"sentence_id": "dev-0012", "span": [9, 11], "category": "SUPPORT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9908175044216847, "model": "transformer"}
+{"sentence_id": "dev-0012", "span": [9, 11], "category": "SUPPORT#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9032695737886698, "model": "transformer"}
+{"sentence_id": "dev-0013", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9547916054725647, "model": "transformer"}
+{"sentence_id": "dev-0014", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9312565326690674, "model": "transformer"}
+{"sentence_id": "dev-0015", "span": [5, 7], "category": "BATTERY#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9701809467999283, "model": "transformer"}
+{"sentence_id": "dev-0016", "span": [0, 3], "category": "SUPPORT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9899731518980843, "model": "transformer"}
+{"sentence_id": "dev-0016", "span": [0, 3], "category": "SUPPORT#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9646759094323869, "model": "transformer"}
+{"sentence_id": "dev-0017", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": true, "score": 0.9387432932853699, "model": "transformer"}
+{"sentence_id": "dev-0018", "span": [1, 2], "category": "DISPLAY#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9089139202935748, "model": "transformer"}
+{"sentence_id": "dev-0019", "span": [3, 4], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.592520914616216, "model": "transformer"}
+{"sentence_id": "dev-0020", "span": [5, 6], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9838285296335698, "model": "transformer"}
+{"sentence_id": "dev-0021", "span": [11, 12], "category": "BATTERY#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9696404891563688, "model": "transformer"}
+{"sentence_id": "dev-0022", "span": [0, 2], "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.8312903198971355, "model": "transformer"}
+{"sentence_id": "dev-0023", "span": [0, 1], "category": "DISPLAY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9699309608087745, "model": "transformer"}
+{"sentence_id": "dev-0024", "span": [0, 1], "category": "KEYBOARD#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9538294680790216, "model": "transformer"}
+{"sentence_id": "dev-0024", "span": [0, 1], "category": "KEYBOARD#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9188099638179104, "model": "transformer"}
+{"sentence_id": "dev-0025", "span": [0, 1], "category": "DISPLAY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9646558535425953, "model": "transformer"}
+{"sentence_id": "dev-0026", "span": [1, 2], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9588490436000967, "model": "transformer"}
+{"sentence_id": "dev-0027", "span": [5, 6], "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": false, "score": 0.9815082000523603, "model": "transformer"}
+{"sentence_id": "dev-0027", "span": [14, 15], "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": false, "score": 0.815102903088647, "model": "transformer"}
+{"sentence_id": "dev-0028", "span": [8, 9], "category": "DISPLAY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.2384146448960074, "model": "transformer"}
+{"sentence_id": "dev-0028", "span": [10, 12], "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.5040711249877639, "model": "transformer"}
+{"sentence_id": "dev-0029", "span": [2, 3], "category": "COMPANY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9876452263232522, "model": "transformer"}
+{"sentence_id": "dev-0029", "span": [7, 8], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7107531842419341, "model": "transformer"}
+{"sentence_id": "dev-0030", "span": [17, 18], "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": false, "score": 0.448822219372218, "model": "transformer"}
+{"sentence_id": "dev-0031", "span": [9, 10], "category": "CPU#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.3670171440221601, "model": "transformer"}
+{"sentence_id": "dev-0032", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": true, "score": 0.9881066083908081, "model": "transformer"}
+{"sentence_id": "dev-0033", "span": null, "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": true, "score": 0.9845125675201416, "model": "transformer"}
+{"sentence_id": "dev-0034", "span": [1, 2], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.7320163929832262, "model": "transformer"}
+{"sentence_id": "dev-0035", "span": [10, 12], "category": "SUPPORT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9159924620603306, "model": "transformer"}
+{"sentence_id": "dev-0036", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": true, "score": 0.9520589709281921, "model": "transformer"}
+{"sentence_id": "dev-0037", "span": [1, 2], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.7174031308378304, "model": "transformer"}
+{"sentence_id": "dev-0038", "span": [8, 9], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9309344404608026, "model": "transformer"}
+{"sentence_id": "dev-0038", "span": null, "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": true, "score": 0.8014384508132935, "model": "transformer"}
+{"sentence_id": "dev-0040", "span": [10, 11], "category": "MEMORY#OPERATION_PERFORMANCE", "sentiment": "neutral", "implicit": false, "score": 0.9241598547034791, "model": "transformer"}
+{"sentence_id": "dev-0041", "span": [0, 1], "category": "COMPANY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9792143705422092, "model": "transformer"}
+{"sentence_id": "dev-0042", "span": [2, 3], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9892591376035398, "model": "transformer"}
+{"sentence_id": "dev-0043", "span": [1, 3], "category": "HARDWARE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.30989604044311747, "model": "transformer"}
+{"sentence_id": "dev-0043", "span": [10, 11], "category": "KEYBOARD#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.4859303008640765, "model": "transformer"}
+{"sentence_id": "dev-0044", "span": [2, 4], "category": "MEMORY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.33186534491624897, "model": "transformer"}
+{"sentence_id": "dev-0045", "span": [1, 2], "category": "PORTS#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.985005144666502, "model": "transformer"}
+{"sentence_id": "dev-0046", "span": [19, 20], "category": "LAPTOP#USABILITY", "sentiment": "positive", "implicit": false, "score": 0.8555745835042075, "model": "transformer"}
+{"sentence_id": "dev-0047", "span": [4, 5], "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": false, "score": 0.99764385406354, "model": "transformer"}
+{"sentence_id": "dev-0048", "span": [8, 12], "category": "CPU#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8295164459699045, "model": "transformer"}
+{"sentence_id": "dev-0049", "span": [1, 3], "category": "Out_Of_Scope#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.24176986391420652, "model": "transformer"}
+{"sentence_id": "dev-0051", "span": [7, 8], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.5600830708851419, "model": "transformer"}
+{"sentence_id": "dev-0052", "span": [7, 9], "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": false, "score": 0.3179715942335637, "model": "transformer"}
+{"sentence_id": "dev-0053", "span": [1, 3], "category": "DISPLAY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9593847352171565, "model": "transformer"}
+{"sentence_id": "dev-0053", "span": [7, 9], "category": "KEYBOARD#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9660337346290504, "model": "transformer"}
+{"sentence_id": "dev-0054", "span": [4, 5], "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": false, "score": 0.9778899218348798, "model": "transformer"}
+{"sentence_id": "dev-0055", "span": null, "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": true, "score": 0.9817543625831604, "model": "transformer"}
+{"sentence_id": "dev-0056", "span": [6, 9], "category": "PORTS#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.8139605173489599, "model": "transformer"}
+{"sentence_id": "dev-0056", "span": [10, 12], "category": "PORTS#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.7691015849100324, "model": "transformer"}
+{"sentence_id": "dev-0057", "span": [0, 1], "category": "COMPANY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.48591100827355405, "model": "transformer"}
+{"sentence_id": "dev-0058", "span": [1, 2], "category": "PORTS#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.8910405890290036, "model": "transformer"}
+{"sentence_id": "dev-0059", "span": [1, 2], "category": "OS#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.919153561968244, "model": "transformer"}
+{"sentence_id": "dev-0060", "span": [2, 4], "category": "BATTERY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9897924329267624, "model": "transformer"}
+{"sentence_id": "dev-0061", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": true, "score": 0.8205728530883789, "model": "transformer"}
+{"sentence_id": "dev-0062", "span": [2, 3], "category": "HARD_DISC#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.4812298990574355, "model": "transformer"}
+{"sentence_id": "dev-0063", "span": [1, 2], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.927031424718443, "model": "transformer"}
+{"sentence_id": "dev-0063", "span": [12, 14], "category": "BATTERY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9725711501726266, "model": "transformer"}
+{"sentence_id": "dev-0064", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9484881162643433, "model": "transformer"}
+{"sentence_id": "dev-0065", "span": [5, 8], "category": "SOFTWARE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8037658196703745, "model": "transformer"}
+{"sentence_id": "dev-0066", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": true, "score": 0.9488081932067871, "model": "transformer"}
+{"sentence_id": "dev-0067", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9280059933662415, "model": "transformer"}
+{"sentence_id": "dev-0068", "span": [2, 3], "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": false, "score": 0.9948736570538372, "model": "transformer"}
+{"sentence_id": "dev-0069", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.8942904472351074, "model": "transformer"}
+{"sentence_id": "dev-0070", "span": [4, 5], "category": "LAPTOP#USABILITY", "sentiment": "positive", "implicit": false, "score": 0.8980379890848269, "model": "transformer"}
+{"sentence_id": "dev-0071", "span": [1, 2], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.992283894538275, "model": "transformer"}
+{"sentence_id": "dev-0071", "span": [8, 9], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7924457524012176, "model": "transformer"}
+{"sentence_id": "dev-0072", "span": [4, 5], "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": false, "score": 0.9032218525922246, "model": "transformer"}
+{"sentence_id": "dev-0073", "span": [0, 2], "category": "SOFTWARE#USABILITY", "sentiment": "positive", "implicit": false, "score": 0.7181782819080418, "model": "transformer"}
+{"sentence_id": "dev-0074", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": true, "score": 0.9872857928276062, "model": "transformer"}
+{"sentence_id": "dev-0075", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9514987468719482, "model": "transformer"}
+{"sentence_id": "dev-0077", "span": [3, 5], "category": "LAPTOP#USABILITY", "sentiment": "positive", "implicit": false, "score": 0.9321270228439431, "model": "transformer"}
+{"sentence_id": "dev-0078", "span": [1, 2], "category": "LAPTOP#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9288337733655005, "model": "transformer"}
+{"sentence_id": "dev-0079", "span": [5, 6], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9408412741001797, "model": "transformer"}
+{"sentence_id": "dev-0080", "span": [1, 3], "category": "BATTERY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9902943676915612, "model": "transformer"}
+{"sentence_id": "dev-0081", "span": [0, 1], "category": "OS#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.5246391126901386, "model": "transformer"}
+{"sentence_id": "dev-0082", "span": [13, 16], "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": false, "score": 0.7828830894659653, "model": "transformer"}
+{"sentence_id": "dev-0083", "span": [1, 3], "category": "HARD_DISC#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.8574739361738182, "model": "transformer"}
+{"sentence_id": "dev-0084", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": true, "score": 0.8520225882530212, "model": "transformer"}
+{"sentence_id": "dev-0085", "span": [1, 2], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9532579475236531, "model": "transformer"}
+{"sentence_id": "dev-0086", "span": [2, 4], "category": "DISPLAY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9232696391128172, "model": "transformer"}
+{"sentence_id": "dev-0087", "span": [2, 3], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9949313475083201, "model": "transformer"}
+{"sentence_id": "dev-0088", "span": null, "category": "LAPTOP#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.978111743927002, "model": "transformer"}
+{"sentence_id": "dev-0089", "span": [5, 6], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9323171791184492, "model": "transformer"}
+{"sentence_id": "dev-0090", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9311758279800415, "model": "transformer"}
+{"sentence_id": "dev-0091", "span": [11, 13], "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": false, "score": 0.9058353075801122, "model": "transformer"}
+{"sentence_id": "dev-0092", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9810956120491028, "model": "transformer"}
+{"sentence_id": "dev-0093", "span": [12, 15], "category": "HARD_DISC#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6350669247816398, "model": "transformer"}
+{"sentence_id": "dev-0094", "span": [1, 2], "category": "KEYBOARD#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9958372048913873, "model": "transformer"}
+{"sentence_id": "dev-0095", "span": [6, 7], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6333079459745505, "model": "transformer"}
+{"sentence_id": "dev-0096", "span": [6, 8], "category": "KEYBOARD#DESIGN_FEATURES", "sentiment": "negative", "implicit": false, "score": 0.8681961680941868, "model": "transformer"}
+{"sentence_id": "dev-0097", "span": [6, 7], "category": "LAPTOP#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.8181929687008562, "model": "transformer"}
+{"sentence_id": "dev-0098", "span": [14, 15], "category": "BATTERY#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9819145624937953, "model": "transformer"}
+{"sentence_id": "dev-0099", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": true, "score": 0.9358202219009399, "model": "transformer"}
+{"sentence_id": "dev-0102", "span": [5, 7], "category": "SOFTWARE#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.9497141563679179, "model": "transformer"}
+{"sentence_id": "dev-0103", "span": [2, 5], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9419955942138358, "model": "transformer"}
+{"sentence_id": "dev-0104", "span": [5, 6], "category": "KEYBOARD#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9472768768375772, "model": "transformer"}
+{"sentence_id": "dev-0104", "span": [8, 10], "category": "KEYBOARD#USABILITY", "sentiment": "positive", "implicit": false, "score": 0.787093230907729, "model": "transformer"}
+{"sentence_id": "dev-0104", "span": [12, 13], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.10734627984129075, "model": "transformer"}
+{"sentence_id": "dev-0104", "span": [17, 18], "category": "DISPLAY#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9190975728851889, "model": "transformer"}
+{"sentence_id": "dev-0104", "span": [17, 18], "category": "DISPLAY#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9010701435461961, "model": "transformer"}
+{"sentence_id": "dev-0105", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.8840404748916626, "model": "transformer"}
+{"sentence_id": "dev-0106", "span": [4, 5], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9819474625443902, "model": "transformer"}
+{"sentence_id": "dev-0106", "span": [10, 12], "category": "OS#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.8942857859490836, "model": "transformer"}
+{"sentence_id": "dev-0107", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": true, "score": 0.9304707646369934, "model": "transformer"}
+{"sentence_id": "dev-0109", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.8843463659286499, "model": "transformer"}
+{"sentence_id": "dev-0110", "span": null, "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": true, "score": 0.9907785654067993, "model": "transformer"}
+{"sentence_id": "dev-0112", "span": [1, 2], "category": "SOFTWARE#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.7442820441594478, "model": "transformer"}
+{"sentence_id": "dev-0113", "span": [0, 1], "category": "COMPANY#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.9384964668638496, "model": "transformer"}
+{"sentence_id": "dev-0114", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.8809981346130371, "model": "transformer"}
+{"sentence_id": "dev-0116", "span": [13, 14], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.948303384233995, "model": "transformer"}
+{"sentence_id": "dev-0117", "span": null, "category": "LAPTOP#PRICE", "sentiment": "negative", "implicit": true, "score": 0.98047935962677, "model": "transformer"}
+{"sentence_id": "dev-0118", "span": [1, 2], "category": "SOFTWARE#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.8846411744978653, "model": "transformer"}
+{"sentence_id": "dev-0119", "span": [5, 7], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9244016958510883, "model": "transformer"}
+{"sentence_id": "dev-0120", "span": [5, 6], "category": "COMPANY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9566738941221651, "model": "transformer"}
+{"sentence_id": "dev-0121", "span": [24, 26], "category": "LAPTOP#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9902029215190993, "model": "transformer"}
+{"sentence_id": "dev-0121", "span": [30, 31], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.7378360947492695, "model": "transformer"}
+{"sentence_id": "dev-0121", "span": [36, 38], "category": "KEYBOARD#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.8864287339418908, "model": "transformer"}
+{"sentence_id": "dev-0121", "span": [42, 43], "category": "DISPLAY#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9343047631145325, "model": "transformer"}
+{"sentence_id": "dev-0121", "span": [42, 43], "category": "DISPLAY#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.8997136514757642, "model": "transformer"}
+{"sentence_id": "dev-0122", "span": [26, 27], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.5710723824285822, "model": "transformer"}
+{"sentence_id": "dev-0123", "span": [6, 7], "category": "LAPTOP#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.3694295946108461, "model": "transformer"}
+{"sentence_id": "dev-0124", "span": [15, 16], "category": "LAPTOP#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.6588018731366319, "model": "transformer"}
+{"sentence_id": "dev-0125", "span": [1, 2], "category": "CPU#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.7116798102734236, "model": "transformer"}
+{"sentence_id": "dev-0127", "span": [7, 9], "category": "POWER_SUPPLY#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9111454556971488, "model": "transformer"}
+{"sentence_id": "dev-0128", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.8761599659919739, "model": "transformer"}
+{"sentence_id": "dev-0129", "span": [18, 19], "category": "SOFTWARE#USABILITY", "sentiment": "positive", "implicit": false, "score": 0.6895080969161427, "model": "transformer"}
+{"sentence_id": "dev-0130", "span": [8, 10], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9660003337261287, "model": "transformer"}
+{"sentence_id": "dev-0131", "span": [2, 3], "category": "PORTS#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8739239178674687, "model": "transformer"}
+{"sentence_id": "dev-0131", "span": [11, 13], "category": "PORTS#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9250014225219729, "model": "transformer"}
+{"sentence_id": "dev-0131", "span": [15, 18], "category": "PORTS#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.8603456609158258, "model": "transformer"}
+{"sentence_id": "dev-0132", "span": [8, 11], "category": "HARDWARE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5239914177380385, "model": "transformer"}
+{"sentence_id": "dev-0133", "span": [7, 8], "category": "PORTS#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9500832554715402, "model": "transformer"}
+{"sentence_id": "dev-0134", "span": [9, 11], "category": "DISPLAY#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.8892472523759238, "model": "transformer"}
+{"sentence_id": "dev-0135", "span": [4, 5], "category": "DISPLAY#DESIGN_FEATURES", "sentiment": "negative", "implicit": false, "score": 0.9579512635608296, "model": "transformer"}
+{"sentence_id": "dev-0136", "span": [1, 4], "category": "LAPTOP#PRICE", "sentiment": "negative", "implicit": false, "score": 0.9195934114651436, "model": "transformer"}
+{"sentence_id": "dev-0137", "span": [10, 11], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6889053534073142, "model": "transformer"}
+{"sentence_id": "dev-0138", "span": [3, 5], "category": "DISPLAY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9724443573960571, "model": "transformer"}
+{"sentence_id": "dev-0138", "span": [3, 5], "category": "DISPLAY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9339825897050673, "model": "transformer"}
+{"sentence_id": "dev-0139", "span": [6, 7], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9893572260805286, "model": "transformer"}
+{"sentence_id": "dev-0141", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": true, "score": 0.9766395688056946, "model": "transformer"}
+{"sentence_id": "dev-0142", "span": [1, 2], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9861084222727357, "model": "transformer"}
+{"sentence_id": "dev-0143", "span": [0, 1], "category": "BATTERY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8730946079125346, "model": "transformer"}
+{"sentence_id": "dev-0143", "span": [8, 9], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9930368098218167, "model": "transformer"}
+{"sentence_id": "dev-0144", "span": [3, 4], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9559394518016688, "model": "transformer"}
+{"sentence_id": "dev-0144", "span": [3, 4], "category": "LAPTOP#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.904349888108797, "model": "transformer"}
+{"sentence_id": "dev-0144", "span": [6, 7], "category": "DISPLAY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9669186986475751, "model": "transformer"}
+{"sentence_id": "dev-0144", "span": [10, 11], "category": "OS#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.736757618825493, "model": "transformer"}
+{"sentence_id": "dev-0145", "span": [2, 3], "category": "KEYBOARD#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.7980685540987338, "model": "transformer"}
+{"sentence_id": "dev-0146", "span": [1, 3], "category": "DISPLAY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9731378953412673, "model": "transformer"}
+{"sentence_id": "dev-0146", "span": [1, 3], "category": "DISPLAY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9315815324994503, "model": "transformer"}
+{"sentence_id": "dev-0147", "span": [8, 10], "category": "HARDWARE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.28779693918780325, "model": "transformer"}
+{"sentence_id": "dev-0147", "span": [20, 21], "category": "HARDWARE#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9380971688861983, "model": "transformer"}
+{"sentence_id": "dev-0148", "span": [5, 6], "category": "KEYBOARD#USABILITY", "sentiment": "neutral", "implicit": false, "score": 0.22427137238139494, "model": "transformer"}
+{"sentence_id": "dev-0149", "span": [2, 3], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9913660020950488, "model": "transformer"}
+{"sentence_id": "dev-0150", "span": [0, 2], "category": "BATTERY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.979938440684009, "model": "transformer"}
+{"sentence_id": "dev-0150", "span": [0, 2], "category": "BATTERY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9482539771721008, "model": "transformer"}
+{"sentence_id": "dev-0151", "span": [3, 4], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9874505451546156, "model": "transformer"}
+{"sentence_id": "dev-0152", "span": [9, 10], "category": "SHIPPING#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.733139662785959, "model": "transformer"}
+{"sentence_id": "dev-0152", "span": null, "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": true, "score": 0.9597468972206116, "model": "transformer"}
+{"sentence_id": "dev-0153", "span": [12, 15], "category": "PORTS#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.4950037001833678, "model": "transformer"}
+{"sentence_id": "dev-0154", "span": [2, 3], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9836948552897837, "model": "transformer"}
+{"sentence_id": "dev-0156", "span": [1, 2], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.3699835731320178, "model": "transformer"}
+{"sentence_id": "dev-0156", "span": [6, 7], "category": "PORTS#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6349342377265366, "model": "transformer"}
+{"sentence_id": "dev-0157", "span": [4, 6], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.6998529778245057, "model": "transformer"}
+{"sentence_id": "dev-0158", "span": [8, 9], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9412622169487292, "model": "transformer"}
+{"sentence_id": "dev-0159", "span": [9, 10], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9938380575703505, "model": "transformer"}
+{"sentence_id": "dev-0161", "span": [12, 14], "category": "HARD_DISC#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9327650493758171, "model": "transformer"}
+{"sentence_id": "dev-0162", "span": [2, 3], "category": "HARDWARE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.4121465550378183, "model": "transformer"}
+{"sentence_id": "dev-0163", "span": [1, 2], "category": "LAPTOP#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.8944079392340001, "model": "transformer"}
+{"sentence_id": "dev-0164", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": true, "score": 0.9905517101287842, "model": "transformer"}
+{"sentence_id": "dev-0165", "span": [4, 5], "category": "HARD_DISC#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.2945317736571944, "model": "transformer"}
+{"sentence_id": "dev-0166", "span": [7, 8], "category": "DISPLAY#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9280741206727718, "model": "transformer"}
+{"sentence_id": "dev-0167", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9360448122024536, "model": "transformer"}
+{"sentence_id": "dev-0168", "span": [18, 20], "category": "SOFTWARE#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9514485655209164, "model": "transformer"}
+{"sentence_id": "dev-0168", "span": [18, 20], "category": "SOFTWARE#USABILITY", "sentiment": "positive", "implicit": false, "score": 0.9198211249403592, "model": "transformer"}
+{"sentence_id": "dev-0169", "span": [18, 20], "category": "SOFTWARE#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.7989220075079047, "model": "transformer"}
+{"sentence_id": "dev-0170", "span": [4, 5], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9752217947986459, "model": "transformer"}
+{"sentence_id": "dev-0171", "span": [4, 5], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9116945080912018, "model": "transformer"}
+{"sentence_id": "dev-0171", "span": [9, 10], "category": "DISPLAY#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.8989236773316165, "model": "transformer"}
+{"sentence_id": "dev-0172", "span": [12, 14], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.39403648412767467, "model": "transformer"}
+{"sentence_id": "dev-0173", "span": [0, 1], "category": "COMPANY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8643575282985694, "model": "transformer"}
+{"sentence_id": "dev-0173", "span": [5, 6], "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": false, "score": 0.1941781240554441, "model": "transformer"}
+{"sentence_id": "dev-0173", "span": [17, 18], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.7602218953181996, "model": "transformer"}
+{"sentence_id": "dev-0173", "span": [20, 21], "category": "HARDWARE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.4063043627567744, "model": "transformer"}
+{"sentence_id": "dev-0173", "span": [24, 26], "category": "SOFTWARE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7035936400699541, "model": "transformer"}
+{"sentence_id": "dev-0174", "span": [3, 5], "category": "Out_Of_Scope#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.4829463785907251, "model": "transformer"}
+{"sentence_id": "dev-0175", "span": [1, 3], "category": "OS#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.33644498712047266, "model": "transformer"}
+{"sentence_id": "dev-0176", "span": [6, 7], "category": "HARDWARE#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.2300150680608848, "model": "transformer"}
+{"sentence_id": "dev-0177", "span": [0, 2], "category": "PORTS#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9234541110899386, "model": "transformer"}
+{"sentence_id": "dev-0178", "span": [17, 18], "category": "PORTS#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.8655280657497002, "model": "transformer"}
+{"sentence_id": "dev-0178", "span": [30, 31], "category": "SOFTWARE#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.20232462856957412, "model": "transformer"}
+{"sentence_id": "dev-0178", "span": [34, 35], "category": "PORTS#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.4352775788552492, "model": "transformer"}
+{"sentence_id": "dev-0179", "span": [17, 18], "category": "KEYBOARD#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.8561967261103227, "model": "transformer"}
+{"sentence_id": "dev-0180", "span": [2, 3], "category": "DISPLAY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9864203003317371, "model": "transformer"}
+{"sentence_id": "dev-0181", "span": [12, 14], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.6088199672894774, "model": "transformer"}
+{"sentence_id": "dev-0182", "span": [6, 9], "category": "SUPPORT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9466490195240063, "model": "transformer"}
+{"sentence_id": "dev-0182", "span": [6, 9], "category": "SUPPORT#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9087932065571209, "model": "transformer"}
+{"sentence_id": "dev-0182", "span": [6, 9], "category": "SUPPORT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9018090211623822, "model": "transformer"}
+{"sentence_id": "dev-0183", "span": [14, 15], "category": "DISPLAY#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9111521477192923, "model": "transformer"}
+{"sentence_id": "dev-0183", "span": null, "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": true, "score": 0.8421932458877563, "model": "transformer"}
+{"sentence_id": "dev-0184", "span": [7, 9], "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9831362998810107, "model": "transformer"}
+{"sentence_id": "dev-0185", "span": [7, 8], "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9849539215686036, "model": "transformer"}
+{"sentence_id": "dev-0186", "span": [2, 4], "category": "COMPANY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.47218551732315817, "model": "transformer"}
+{"sentence_id": "dev-0186", "span": [10, 11], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.18101420719787598, "model": "transformer"}
+{"sentence_id": "dev-0187", "span": [2, 6], "category": "SOFTWARE#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9865492032636425, "model": "transformer"}
+{"sentence_id": "dev-0189", "span": [13, 14], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9103763112575507, "model": "transformer"}
+{"sentence_id": "dev-0190", "span": [6, 7], "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9019809432012948, "model": "transformer"}
+{"sentence_id": "dev-0191", "span": [8, 10], "category": "SUPPORT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9285872467816603, "model": "transformer"}
+{"sentence_id": "dev-0193", "span": [1, 2], "category": "PORTS#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.5147389305584582, "model": "transformer"}
+{"sentence_id": "dev-0193", "span": [6, 7], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "negative", "implicit": false, "score": 0.3044140916553921, "model": "transformer"}
+{"sentence_id": "dev-0193", "span": [19, 20], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.5505059359000768, "model": "transformer"}
+{"sentence_id": "dev-0194", "span": [7, 8], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.953268792473402, "model": "transformer"}
+{"sentence_id": "dev-0195", "span": [14, 15], "category": "DISPLAY#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.955440623582593, "model": "transformer"}
+{"sentence_id": "dev-0196", "span": [8, 9], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.871988989958588, "model": "transformer"}
+{"sentence_id": "dev-0197", "span": [20, 23], "category": "HARDWARE#DESIGN_FEATURES", "sentiment": "negative", "implicit": false, "score": 0.7293353553097361, "model": "transformer"}
+{"sentence_id": "dev-0198", "span": [8, 9], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9757663309758584, "model": "transformer"}
+{"sentence_id": "dev-0199", "span": [1, 2], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.8463251771279872, "model": "transformer"}
+{"sentence_id": "dev-0201", "span": [2, 3], "category": "KEYBOARD#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9543925962802291, "model": "transformer"}
+{"sentence_id": "dev-0201", "span": [2, 3], "category": "KEYBOARD#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.92086039970809, "model": "transformer"}
+{"sentence_id": "dev-0202", "span": [9, 10], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9961434828510107, "model": "transformer"}
+{"sentence_id": "dev-0203", "span": [2, 3], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "negative", "implicit": false, "score": 0.806817600975279, "model": "transformer"}
+{"sentence_id": "dev-0203", "span": [6, 8], "category": "HARDWARE#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.8089487392688923, "model": "transformer"}
+{"sentence_id": "dev-0204", "span": [0, 4], "category": "SOFTWARE#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9626006218343974, "model": "transformer"}
+{"sentence_id": "dev-0205", "span": [1, 4], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.8088784683484178, "model": "transformer"}
+{"sentence_id": "dev-0205", "span": [5, 6], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.7851631944151407, "model": "transformer"}
+{"sentence_id": "dev-0206", "span": [5, 6], "category": "BATTERY#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9921553809739692, "model": "transformer"}
+{"sentence_id": "dev-0207", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": true, "score": 0.8201372027397156, "model": "transformer"}
+{"sentence_id": "dev-0208", "span": null, "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "negative", "implicit": true, "score": 0.861900806427002, "model": "transformer"}
+{"sentence_id": "dev-0209", "span": [16, 17], "category": "SOFTWARE#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.763890123404309, "model": "transformer"}
+{"sentence_id": "dev-0210", "span": [1, 2], "category": "PORTS#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.7802466512858217, "model": "transformer"}
+{"sentence_id": "dev-0210", "span": [12, 14], "category": "PORTS#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9428236580753122, "model": "transformer"}
+{"sentence_id": "dev-0210", "span": [12, 14], "category": "PORTS#CONNECTIVITY", "sentiment": "negative", "implicit": false, "score": 0.9185469541953992, "model": "transformer"}
+{"sentence_id": "dev-0211", "span": [3, 4], "category": "SOFTWARE#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.48634198851114974, "model": "transformer"}
+{"sentence_id": "dev-0211", "span": [4, 7], "category": "SOFTWARE#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.8028635201064844, "model": "transformer"}
+{"sentence_id": "dev-0212", "span": [1, 3], "category": "HARDWARE#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9238636293173172, "model": "transformer"}
+{"sentence_id": "dev-0213", "span": [13, 14], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9449065437874893, "model": "transformer"}
+{"sentence_id": "dev-0214", "span": [1, 2], "category": "LAPTOP#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9784592496776057, "model": "transformer"}
+{"sentence_id": "dev-0214", "span": [1, 2], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9178907504889224, "model": "transformer"}
+{"sentence_id": "dev-0214", "span": [12, 14], "category": "LAPTOP#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9921829661194081, "model": "transformer"}
+{"sentence_id": "dev-0215", "span": [1, 2], "category": "DISPLAY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9668227365977486, "model": "transformer"}
+{"sentence_id": "dev-0216", "span": [0, 2], "category": "DISPLAY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9447037415322299, "model": "transformer"}
+{"sentence_id": "dev-0216", "span": [7, 8], "category": "DISPLAY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.6403261582226492, "model": "transformer"}
+{"sentence_id": "dev-0217", "span": [1, 2], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.979084171736389, "model": "transformer"}
+{"sentence_id": "dev-0218", "span": [14, 15], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9543918053669245, "model": "transformer"}
+{"sentence_id": "dev-0219", "span": [7, 8], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.8268840268712552, "model": "transformer"}
+{"sentence_id": "dev-0220", "span": [5, 6], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9634919321672442, "model": "transformer"}
+{"sentence_id": "dev-0221", "span": [9, 10], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.620003588171727, "model": "transformer"}
+{"sentence_id": "dev-0222", "span": [2, 3], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.5705539179917238, "model": "transformer"}
+{"sentence_id": "dev-0222", "span": [4, 5], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.7294539885569726, "model": "transformer"}
+{"sentence_id": "dev-0223", "span": [8, 9], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.848967195946841, "model": "transformer"}
+{"sentence_id": "dev-0224", "span": [1, 2], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.86392964549254, "model": "transformer"}
+{"sentence_id": "dev-0225", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.8084311485290527, "model": "transformer"}
+{"sentence_id": "dev-0226", "span": [4, 5], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9492384388942199, "model": "transformer"}
+{"sentence_id": "dev-0227", "span": [4, 5], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9618968532351602, "model": "transformer"}
+{"sentence_id": "dev-0228", "span": [1, 2], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9692902201198308, "model": "transformer"}
+{"sentence_id": "dev-0229", "span": [16, 17], "category": "KEYBOARD#USABILITY", "sentiment": "negative", "implicit": false, "score": 0.9082566967028356, "model": "transformer"}
+{"sentence_id": "dev-0230", "span": [0, 2], "category": "BATTERY#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9676895414749822, "model": "transformer"}
+{"sentence_id": "dev-0231", "span": [0, 2], "category": "POWER_SUPPLY#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.8949829897465698, "model": "transformer"}
+{"sentence_id": "dev-0232", "span": [24, 25], "category": "DISPLAY#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.8516947733667166, "model": "transformer"}
+{"sentence_id": "dev-0232", "span": [40, 41], "category": "DISPLAY#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.6935071848484711, "model": "transformer"}
+{"sentence_id": "dev-0233", "span": [3, 4], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7055106612593356, "model": "transformer"}
+{"sentence_id": "dev-0234", "span": [4, 5], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8036905374112315, "model": "transformer"}
+{"sentence_id": "dev-0235", "span": [2, 4], "category": "SUPPORT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.8285906359570276, "model": "transformer"}
+{"sentence_id": "dev-0236", "span": [1, 2], "category": "DISPLAY#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9190779944478322, "model": "transformer"}
+{"sentence_id": "dev-0237", "span": [2, 3], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9831719212706318, "model": "transformer"}
+{"sentence_id": "dev-0238", "span": [9, 11], "category": "DISPLAY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9410713151541543, "model": "transformer"}
+{"sentence_id": "dev-0238", "span": null, "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": true, "score": 0.920686662197113, "model": "transformer"}
+{"sentence_id": "dev-0239", "span": null, "category": "POWER_SUPPLY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": true, "score": 0.9567926526069641, "model": "transformer"}
+{"sentence_id": "dev-0239", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": true, "score": 0.9230713844299316, "model": "transformer"}
+{"sentence_id": "dev-0240", "span": [3, 4], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9801191114420362, "model": "transformer"}
+{"sentence_id": "dev-0241", "span": [3, 7], "category": "CPU#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9595657625096692, "model": "transformer"}
+{"sentence_id": "dev-0241", "span": [3, 7], "category": "CPU#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9545816122928272, "model": "transformer"}
+{"sentence_id": "dev-0243", "span": [8, 10], "category": "MEMORY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.3026279899785056, "model": "transformer"}
+{"sentence_id": "dev-0245", "span": [10, 13], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5354759659436255, "model": "transformer"}
+{"sentence_id": "dev-0247", "span": [2, 4], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9897248152295788, "model": "transformer"}
+{"sentence_id": "dev-0249", "span": [8, 9], "category": "DISPLAY#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.8548981512706888, "model": "transformer"}
+{"sentence_id": "dev-0250", "span": [13, 14], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9592157435012894, "model": "transformer"}
+{"sentence_id": "dev-0251", "span": [1, 2], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.8799002212894855, "model": "transformer"}
+{"sentence_id": "dev-0252", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": true, "score": 0.9778739809989929, "model": "transformer"}
+{"sentence_id": "dev-0253", "span": [4, 6], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.8519287546647973, "model": "transformer"}
+{"sentence_id": "dev-0254", "span": [4, 5], "category": "OS#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9189721920887344, "model": "transformer"}
+{"sentence_id": "dev-0255", "span": [3, 5], "category": "PORTS#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9278761765837196, "model": "transformer"}
+{"sentence_id": "dev-0256", "span": [4, 5], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.6198948525162677, "model": "transformer"}
+{"sentence_id": "dev-0256", "span": [7, 8], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.366174276242635, "model": "transformer"}
+{"sentence_id": "dev-0256", "span": [10, 11], "category": "LAPTOP#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.965743304824958, "model": "transformer"}
+{"sentence_id": "dev-0256", "span": [10, 11], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9403494694455254, "model": "transformer"}
+{"sentence_id": "dev-0257", "span": [6, 7], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9885049255975105, "model": "transformer"}
+{"sentence_id": "dev-0258", "span": [1, 2], "category": "DISPLAY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9668403689566603, "model": "transformer"}
+{"sentence_id": "dev-0259", "span": null, "category": "LAPTOP#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.869775652885437, "model": "transformer"}
+{"sentence_id": "dev-0260", "span": [1, 2], "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": false, "score": 0.8593057471347265, "model": "transformer"}
+{"sentence_id": "dev-0261", "span": [6, 7], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.7521765722056273, "model": "transformer"}
+{"sentence_id": "dev-0262", "span": [1, 2], "category": "COMPANY#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.6098546919751726, "model": "transformer"}
+{"sentence_id": "dev-0263", "span": [1, 2], "category": "MEMORY#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.45185046550796315, "model": "transformer"}
+{"sentence_id": "dev-0265", "span": [14, 15], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9785683877688527, "model": "transformer"}
+{"sentence_id": "dev-0266", "span": [1, 5], "category": "POWER_SUPPLY#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.8806837072752316, "model": "transformer"}
+{"sentence_id": "dev-0267", "span": [10, 11], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.9054214932775579, "model": "transformer"}
+{"sentence_id": "dev-0268", "span": [8, 9], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "negative", "implicit": false, "score": 0.8994915450804228, "model": "transformer"}
+{"sentence_id": "dev-0269", "span": [0, 1], "category": "KEYBOARD#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.9481892856060767, "model": "transformer"}
+{"sentence_id": "dev-0269", "span": [0, 1], "category": "KEYBOARD#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9175265596227291, "model": "transformer"}
+{"sentence_id": "dev-0270", "span": [6, 7], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.85799259028812, "model": "transformer"}
+{"sentence_id": "dev-0271", "span": [3, 4], "category": "KEYBOARD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.8573932456848077, "model": "transformer"}
+{"sentence_id": "dev-0274", "span": [0, 1], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.966771068916124, "model": "transformer"}
+{"sentence_id": "dev-0275", "span": [3, 4], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9470957700764231, "model": "transformer"}
+{"sentence_id": "dev-0276", "span": [24, 26], "category": "HARD_DISC#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.5015238939741806, "model": "transformer"}
+{"sentence_id": "dev-0276", "span": [28, 30], "category": "MEMORY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.6458636853519941, "model": "transformer"}
+{"sentence_id": "dev-0277", "span": [0, 1], "category": "COMPANY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9863573121983293, "model": "transformer"}
+{"sentence_id": "dev-0278", "span": [2, 5], "category": "KEYBOARD#DESIGN_FEATURES", "sentiment": "negative", "implicit": false, "score": 0.41116343652102927, "model": "transformer"}
+{"sentence_id": "dev-0279", "span": [5, 6], "category": "SOFTWARE#USABILITY", "sentiment": "positive", "implicit": false, "score": 0.467789628992314, "model": "transformer"}
+{"sentence_id": "dev-0280", "span": [5, 6], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9368952298023459, "model": "transformer"}
+{"sentence_id": "dev-0281", "span": [4, 5], "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": false, "score": 0.9905817555325598, "model": "transformer"}
+{"sentence_id": "dev-0282", "span": [1, 2], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9859377945412007, "model": "transformer"}
+{"sentence_id": "dev-0283", "span": [6, 7], "category": "MEMORY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9372880079670409, "model": "transformer"}
+{"sentence_id": "dev-0283", "span": [6, 7], "category": "MEMORY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9118310909120453, "model": "transformer"}
+{"sentence_id": "dev-0284", "span": null, "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "negative", "implicit": true, "score": 0.9786345958709717, "model": "transformer"}
+{"sentence_id": "dev-0285", "span": [8, 12], "category": "SOFTWARE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5722836631353978, "model": "transformer"}
+{"sentence_id": "dev-0286", "span": [15, 16], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9689257938528222, "model": "transformer"}
+{"sentence_id": "dev-0287", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.8401463031768799, "model": "transformer"}
+{"sentence_id": "dev-0288", "span": [1, 2], "category": "DISPLAY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.930895576754736, "model": "transformer"}
+{"sentence_id": "dev-0289", "span": null, "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": true, "score": 0.9813729524612427, "model": "transformer"}
+{"sentence_id": "dev-0289", "span": null, "category": "LAPTOP#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.8469502925872803, "model": "transformer"}
+{"sentence_id": "dev-0290", "span": [3, 4], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.4565797766341575, "model": "transformer"}
+{"sentence_id": "dev-0291", "span": [2, 3], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9848826229432319, "model": "transformer"}
+{"sentence_id": "dev-0292", "span": [8, 12], "category": "MULTIMEDIA_DEVICES#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5022452045294337, "model": "transformer"}
+{"sentence_id": "dev-0293", "span": [2, 4], "category": "KEYBOARD#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9935237084102937, "model": "transformer"}
+{"sentence_id": "dev-0294", "span": [7, 9], "category": "SOFTWARE#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.8657506484296391, "model": "transformer"}
+{"sentence_id": "dev-0295", "span": [3, 6], "category": "PORTS#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.4408569157733311, "model": "transformer"}
+{"sentence_id": "dev-0296", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": true, "score": 0.9791702032089233, "model": "transformer"}
+{"sentence_id": "dev-0297", "span": [12, 13], "category": "LAPTOP#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.8904350650175274, "model": "transformer"}
+{"sentence_id": "dev-0297", "span": [16, 18], "category": "SUPPORT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.5933933110975644, "model": "transformer"}
+{"sentence_id": "dev-0298", "span": [0, 1], "category": "OS#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.4903769387343253, "model": "transformer"}
+{"sentence_id": "dev-0299", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": true, "score": 0.8300888538360596, "model": "transformer"}
+{"sentence_id": "dev-0300", "span": [12, 13], "category": "LAPTOP#USABILITY", "sentiment": "positive", "implicit": false, "score": 0.6663955929823437, "model": "transformer"}
+{"sentence_id": "dev-0300", "span": [12, 13], "category": "LAPTOP#PORTABILITY", "sentiment": "positive", "implicit": false, "score": 0.6518934150149782, "model": "transformer"}
+{"sentence_id": "dev-0301", "span": [0, 2], "category": "BATTERY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9654781488050332, "model": "transformer"}
+{"sentence_id": "dev-0301", "span": [0, 2], "category": "BATTERY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9326264674299694, "model": "transformer"}
+{"sentence_id": "dev-0302", "span": [4, 5], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8710491647439511, "model": "transformer"}
+{"sentence_id": "dev-0303", "span": null, "category": "LAPTOP#PRICE", "sentiment": "negative", "implicit": true, "score": 0.9483340978622437, "model": "transformer"}
+{"sentence_id": "dev-0303", "span": null, "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": true, "score": 0.8151447176933289, "model": "transformer"}
+{"sentence_id": "dev-0304", "span": [6, 7], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9287214570270486, "model": "transformer"}
+{"sentence_id": "dev-0304", "span": [6, 7], "category": "LAPTOP#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9179556402016509, "model": "transformer"}
+{"sentence_id": "dev-0304", "span": [8, 9], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9787089674337324, "model": "transformer"}
+{"sentence_id": "dev-0305", "span": [0, 2], "category": "BATTERY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9729158190582154, "model": "transformer"}
+{"sentence_id": "dev-0305", "span": [0, 2], "category": "BATTERY#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9529130464300692, "model": "transformer"}
+{"sentence_id": "dev-0306", "span": [0, 1], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.940232622684487, "model": "transformer"}
+{"sentence_id": "dev-0307", "span": [10, 12], "category": "HARDWARE#OPERATION_PERFORMANCE", "sentiment": "negative", "implicit": false, "score": 0.341697473711406, "model": "transformer"}
+{"sentence_id": "dev-0308", "span": [1, 2], "category": "DISPLAY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9786494420843468, "model": "transformer"}
+{"sentence_id": "dev-0309", "span": [14, 15], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9923012686918327, "model": "transformer"}
+{"sentence_id": "dev-0310", "span": [1, 3], "category": "LAPTOP#USABILITY", "sentiment": "positive", "implicit": false, "score": 0.9297735852215148, "model": "transformer"}
+{"sentence_id": "dev-0310", "span": [8, 10], "category": "KEYBOARD#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9359080198946543, "model": "transformer"}
+{"sentence_id": "dev-0311", "span": [3, 4], "category": "KEYBOARD#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9720076802864774, "model": "transformer"}
+{"sentence_id": "dev-0311", "span": [5, 6], "category": "KEYBOARD#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9297147630533402, "model": "transformer"}
+{"sentence_id": "dev-0311", "span": [7, 8], "category": "DISPLAY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8346423336824671, "model": "transformer"}
+{"sentence_id": "dev-0312", "span": [1, 2], "category": "MULTIMEDIA_DEVICES#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9529681246190336, "model": "transformer"}
+{"sentence_id": "dev-0313", "span": [1, 3], "category": "LAPTOP#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9972633828385398, "model": "transformer"}
+{"sentence_id": "dev-0314", "span": [11, 12], "category": "LAPTOP#PRICE", "sentiment": "positive", "implicit": false, "score": 0.9301181560518614, "model": "transformer"}
+{"sentence_id": "dev-0315", "span": [6, 7], "category": "DISPLAY#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.908063705753186, "model": "transformer"}
+{"sentence_id": "dev-0315", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": true, "score": 0.8919843435287476, "model": "transformer"}
+{"sentence_id": "dev-0316", "span": [5, 6], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9941888136790453, "model": "transformer"}
+{"sentence_id": "dev-0316", "span": [15, 16], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.9804145100240476, "model": "transformer"}
+{"sentence_id": "dev-0317", "span": [13, 14], "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": false, "score": 0.6279736740962676, "model": "transformer"}
+{"sentence_id": "dev-0318", "span": null, "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9651740789413452, "model": "transformer"}
+{"sentence_id": "dev-0319", "span": [2, 3], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9882064386679019, "model": "transformer"}
+{"sentence_id": "dev-0320", "span": [1, 2], "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": false, "score": 0.9731127131743733, "model": "transformer"}
+{"sentence_id": "dev-0321", "span": null, "category": "LAPTOP#DESIGN_FEATURES", "sentiment": "positive", "implicit": true, "score": 0.8854112029075623, "model": "transformer"}
+{"sentence_id": "dev-0321", "span": null, "category": "LAPTOP#OPERATION_PERFORMANCE", "sentiment": "positive", "implicit": true, "score": 0.8764086961746216, "model": "transformer"}
+{"sentence_id": "dev-0322", "span": [5, 6], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9730748877763915, "model": "transformer"}
+{"sentence_id": "dev-0323", "span": [4, 6], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.970381587253911, "model": "transformer"}
+{"sentence_id": "dev-0324", "span": [3, 4], "category": "LAPTOP#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5624304292790612, "model": "transformer"}
+{"sentence_id": "dev-0325", "span": [3, 5], "category": "PORTS#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9824823016214168, "model": "transformer"}

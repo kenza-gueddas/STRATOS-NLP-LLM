@@ -1,0 +1,15 @@
+{
+  "model": "traditional_ml",
+  "device": "cpu",
+  "latency_ms_median": 19.208216500373965,
+  "latency_ms_p95": 23.4161952495924,
+  "n_sentences": 200,
+  "size_mb": 18.684134,
+  "parameters": 2220356,
+  "training_seconds": 126.19097661972046,
+  "final_fit_seconds": 11.407131671905518,
+  "tuning_seconds": 126.19097661972046,
+  "tuning_configurations": 12,
+  "tuning_note": "12-configuration dev grid (each fit includes dev threshold tuning)",
+  "training_seconds_note": "legacy field: grid-search total for the baselines, one run for the Transformer; use final_fit_seconds / tuning_seconds"
+}

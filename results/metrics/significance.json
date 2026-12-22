@@ -1,0 +1,269 @@
+{
+  "n_resamples": 2000,
+  "seed": 2024,
+  "unit": "test sentence",
+  "bootstrap": {
+    "aspect": {
+      "rule_based": {
+        "f1": 0.7145443572721787,
+        "low": 0.6864161220043573,
+        "high": 0.7416154799515714
+      },
+      "traditional_ml": {
+        "f1": 0.7491940683430045,
+        "low": 0.7219211693854485,
+        "high": 0.7737808525295293
+      },
+      "transformer": {
+        "f1": 0.8098974049487024,
+        "low": 0.7873705910397673,
+        "high": 0.8334371119568457
+      },
+      "traditional_ml - rule_based": {
+        "diff": 0.03464971107082582,
+        "low": 0.006840978421264554,
+        "high": 0.06013659218683729,
+        "p_not_better": 0.0055
+      },
+      "transformer - rule_based": {
+        "diff": 0.09535304767652375,
+        "low": 0.06875228232792577,
+        "high": 0.12260696932558962,
+        "p_not_better": 0.0
+      },
+      "transformer - traditional_ml": {
+        "diff": 0.06070333660569793,
+        "low": 0.036544651737065614,
+        "high": 0.08834110959809172,
+        "p_not_better": 0.0
+      }
+    },
+    "implicit_category": {
+      "rule_based": {
+        "f1": 0.20580474934036938,
+        "low": 0.15028514311394878,
+        "high": 0.2645541549953314
+      },
+      "traditional_ml": {
+        "f1": 0.3431151241534989,
+        "low": 0.2871770334928229,
+        "high": 0.3957183458860309
+      },
+      "transformer": {
+        "f1": 0.40606060606060607,
+        "low": 0.3397376543209877,
+        "high": 0.47340032340032323
+      },
+      "traditional_ml - rule_based": {
+        "diff": 0.1373103748131295,
+        "low": 0.06174657093375005,
+        "high": 0.21094466209272927,
+        "p_not_better": 0.0
+      },
+      "transformer - rule_based": {
+        "diff": 0.20025585672023669,
+        "low": 0.12517892589955343,
+        "high": 0.28202134150107977,
+        "p_not_better": 0.0
+      },
+      "transformer - traditional_ml": {
+        "diff": 0.06294548190710719,
+        "low": -0.004331584641952544,
+        "high": 0.12921944662984292,
+        "p_not_better": 0.03
+      }
+    },
+    "aspect_sentiment": {
+      "rule_based": {
+        "f1": 0.5565388397246804,
+        "low": 0.5262600948358894,
+        "high": 0.5874955875565616
+      },
+      "traditional_ml": {
+        "f1": 0.5574771108850458,
+        "low": 0.52876874083227,
+        "high": 0.5851277798832248
+      },
+      "transformer": {
+        "f1": 0.6798780487804879,
+        "low": 0.6525990735975296,
+        "high": 0.7079134356022131
+      },
+      "traditional_ml - rule_based": {
+        "diff": 0.0009382711603653782,
+        "low": -0.03273224615659548,
+        "high": 0.035303586194436944,
+        "p_not_better": 0.478
+      },
+      "transformer - rule_based": {
+        "diff": 0.12333920905580742,
+        "low": 0.0888793226423122,
+        "high": 0.1562102223000386,
+        "p_not_better": 0.0
+      },
+      "transformer - traditional_ml": {
+        "diff": 0.12240093789544204,
+        "low": 0.09254895199798702,
+        "high": 0.1531553155165225,
+        "p_not_better": 0.0
+      }
+    },
+    "acs": {
+      "rule_based": {
+        "f1": 0.24177949709864605,
+        "low": 0.2167191805850973,
+        "high": 0.2676046593098616
+      },
+      "traditional_ml": {
+        "f1": 0.3226120857699805,
+        "low": 0.29557332029362104,
+        "high": 0.34963747839779685
+      },
+      "transformer": {
+        "f1": 0.34249263984298334,
+        "low": 0.31295461118002327,
+        "high": 0.3723262572643561
+      },
+      "traditional_ml - rule_based": {
+        "diff": 0.08083258867133447,
+        "low": 0.05043659526336378,
+        "high": 0.11065992895322642,
+        "p_not_better": 0.0
+      },
+      "transformer - rule_based": {
+        "diff": 0.10071314274433729,
+        "low": 0.07127976133348286,
+        "high": 0.13168581320585723,
+        "p_not_better": 0.0
+      },
+      "transformer - traditional_ml": {
+        "diff": 0.01988055407300282,
+        "low": -0.009591643723153843,
+        "high": 0.04981785132718205,
+        "p_not_better": 0.09
+      }
+    },
+    "gold_aspect_sentiment_macro": {
+      "rule_based": {
+        "f1": 0.6009841559520903,
+        "low": 0.5668623851318776,
+        "high": 0.6340754670025932
+      },
+      "traditional_ml": {
+        "f1": 0.5547504471400971,
+        "low": 0.5183516326282798,
+        "high": 0.5933744237693616
+      },
+      "transformer": {
+        "f1": 0.6177667811308584,
+        "low": 0.5859859307760891,
+        "high": 0.6580613204512455
+      },
+      "transformer - traditional_ml": {
+        "diff": 0.06301633399076123,
+        "low": 0.019434612714427514,
+        "high": 0.10337204818245621,
+        "p_not_better": 0.001
+      },
+      "transformer - rule_based": {
+        "diff": 0.01678262517876805,
+        "low": -0.02816243031933126,
+        "high": 0.06605832175418784,
+        "p_not_better": 0.24
+      },
+      "traditional_ml - rule_based": {
+        "diff": -0.04623370881199318,
+        "low": -0.09724011240751405,
+        "high": 0.006267807005422607,
+        "p_not_better": 0.959
+      }
+    }
+  },
+  "ablation_vs_full": {
+    "Ablation 1: without aspect conditioning": {
+      "diff": 0.06148656872416286,
+      "low": 0.03706864454389421,
+      "high": 0.0860453823082809,
+      "p_not_better": 0.0
+    },
+    "Ablation 2: without implicit-aspect detection": {
+      "diff": 0.04165406541950323,
+      "low": 0.029752941947231604,
+      "high": 0.055421531603565805,
+      "p_not_better": 0.0
+    },
+    "Ablation 3: without class weighting": {
+      "diff": 0.10599926573493032,
+      "low": 0.08131857508482986,
+      "high": 0.13149912789692397,
+      "p_not_better": 0.0
+    },
+    "Ablation 4: frozen encoder (supplementary)": {
+      "diff": 0.1683404858558156,
+      "low": 0.14013864929125994,
+      "high": 0.19720539090564643,
+      "p_not_better": 0.0
+    }
+  },
+  "seeds": {
+    "description": "3 training seeds of the reference configuration (sample std, ddof=1). This measures training randomness; bootstrap CIs measure test-sample variability.",
+    "table": [
+      {
+        "run": "transformer",
+        "seed": 13,
+        "dev_acs_f1": 0.37292464878671777,
+        "test_aspect_f1": 0.8098974049487023,
+        "test_implicit_category_f1": 0.40606060606060607,
+        "test_aspect_sentiment_f1": 0.6798780487804877,
+        "test_acs_f1": 0.3424926398429833,
+        "test_gold_aspect_macro_f1": 0.6177667811308584
+      },
+      {
+        "run": "transformer_seed42",
+        "seed": 42,
+        "dev_acs_f1": 0.38834951456310685,
+        "test_aspect_f1": 0.8144458281444582,
+        "test_implicit_category_f1": 0.4246284501061571,
+        "test_aspect_sentiment_f1": 0.6954753431621759,
+        "test_acs_f1": 0.35605006954102925,
+        "test_gold_aspect_macro_f1": 0.6223558169828367
+      },
+      {
+        "run": "transformer_seed7",
+        "seed": 7,
+        "dev_acs_f1": 0.37757437070938216,
+        "test_aspect_f1": 0.8021647624774505,
+        "test_implicit_category_f1": 0.4100719424460431,
+        "test_aspect_sentiment_f1": 0.6858536585365853,
+        "test_acs_f1": 0.35588752196836554,
+        "test_gold_aspect_macro_f1": 0.6195390425177659
+      }
+    ],
+    "summary": {
+      "dev_acs_f1": {
+        "mean": 0.3796161780197356,
+        "std": 0.007912544083565303
+      },
+      "test_aspect_f1": {
+        "mean": 0.8088359985235369,
+        "std": 0.0062089516972573975
+      },
+      "test_implicit_category_f1": {
+        "mean": 0.4135869995376021,
+        "std": 0.009770257309439976
+      },
+      "test_aspect_sentiment_f1": {
+        "mean": 0.6870690168264163,
+        "std": 0.007869353203202633
+      },
+      "test_acs_f1": {
+        "mean": 0.351476743784126,
+        "std": 0.0077808867198595755
+      },
+      "test_gold_aspect_macro_f1": {
+        "mean": 0.6198872135438203,
+        "std": 0.002314244976277031
+      }
+    }
+  }
+}

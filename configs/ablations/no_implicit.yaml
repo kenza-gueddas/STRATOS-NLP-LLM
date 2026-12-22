@@ -1,0 +1,7 @@
+# Ablation 2 - implicit-aspect detection disabled. Inference-only ablation: the reference
+# checkpoint is reused and the implicit candidate is not decoded
+# (python evaluate.py --models transformer --no-implicit --tag no_implicit).
+base: configs/transformer.yaml
+model_name: abl_no_implicit
+inference_only: true
+use_implicit: false
