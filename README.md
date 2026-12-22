@@ -30,6 +30,17 @@ What I take from it:
 - Training it longer (best epoch 10 instead of 6 epochs) gave 0.401 on that score. I only ran it once.
 - Its confidence scores are not reliable probabilities, so a human should still read the reviews.
 
+## Where the model fails
+
+- It picks the wrong category (42% of its errors).
+- It almost never recognises neutral opinions (3 out of 60).
+- In sentences like "great screen but awful battery", one half can influence the other.
+
+## Limits
+
+Only laptop reviews, only English, and little hyperparameter tuning because I trained on CPU. Next, I would train
+longer with several seeds and try the model on another domain, like restaurants.
+
 ## Run it
 
 You need Python 3.11 to 3.13.
@@ -72,6 +83,8 @@ To run the tests: `pip install -r requirements-dev.txt`, then `pytest`.
 
 [Laptop-ACOS](https://github.com/NUSTM/ACOS) (Cai, Xia and Yu, ACL 2021). The repository gives no licence, so the
 dataset is not included here: the script downloads it.
+
+It has 2,934 training, 326 validation and 816 test sentences. About 20% of the aspects are implicit.
 
 ## More
 
