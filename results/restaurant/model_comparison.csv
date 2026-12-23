@@ -1,0 +1,21 @@
+metric,rule_based,traditional_ml,transformer
+Explicit aspect precision,0.6336,0.7846,0.8072
+Explicit aspect recall,0.6086,0.6053,0.8536
+Explicit aspect F1,0.6208,0.6834,0.8297
+Implicit aspect (category) F1,0.3832,0.4226,0.5818
+Implicit sentence detection F1,0.5946,0.5217,0.7556
+Gold-aspect sentiment accuracy,0.7143,0.7939,0.8875
+Gold-aspect sentiment macro-F1,0.5018,0.5077,0.6672
+End-to-end aspect-sentiment F1,0.4619,0.5288,0.7024
+End-to-end aspect-category F1,0.5022,0.5456,0.6824
+End-to-end aspect-category-sentiment F1,0.3801,0.4574,0.6004
+  of which explicit-aspect triples F1,0.4104,0.4960,0.6277
+  of which implicit-aspect triples F1,0.2827,0.3324,0.5000
+End-to-end sentence accuracy,0.2539,0.2521,0.4134
+"CPU latency, median ms / sentence",0.0810,3.8106,42.2851
+"CPU latency, p95 ms / sentence",0.1496,4.3721,57.1890
+Model size on disk (MB),0.1973,2.6205,255.4225
+Learned parameters,N/A,210770,125266213
+Final configuration training time (s),N/A,3.3594,1154.9198
+"Tuning search time, all configurations (s)",1.0646,45.5999,N/A
+Configurations tried during tuning,60,12,N/A

@@ -9,4 +9,9 @@ abl_no_conditioning,ablation: no aspect conditioning,ablation,completed,1,6.0,6.
 abl_no_class_weighting,ablation: no class weighting,ablation,completed,1,6.0,6.0,6.0,0.2708,1470.6
 abl_frozen_encoder,ablation: frozen encoder (supplementary),ablation,completed,1,6.0,6.0,5.0,0.1861,523.2
 long_es12,"supplementary: reference configuration, up to 12 epochs, early stopping (patience 2)",supplementary (not the reference model),completed,1,12.0,12.0,10.0,0.445,2458.0
+restaurant/rule_based,restaurant baseline: dev grid search (60 configurations),tuning + final model,completed,60,,,,0.4286,1.1
+restaurant/traditional_ml,restaurant baseline: dev grid search (12 configurations),tuning + final model,completed,12,,,,0.5046,45.6
+restaurant/transformer,"restaurant Transformer: laptop hyper-parameters, up to 12 epochs, seed 13",final model,completed,1,9.0,12.0,7.0,0.658,1154.9
+restaurant/transformer_seed42,restaurant training variance: seed 42,variance,completed,1,12.0,12.0,10.0,0.6764,1444.1
+restaurant/transformer_seed7,restaurant training variance: seed 7,variance,completed,1,12.0,12.0,12.0,0.6667,1643.6
 hp_lr5e-5_head2e-3,Transformer tuning: head lr 2e-3,tuning,"incomplete (session interrupted after epoch 5; not resumed, not used)",1,5.0,6.0,,0.3511,1028.9

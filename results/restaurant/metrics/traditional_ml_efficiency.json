@@ -1,0 +1,13 @@
+{
+  "model": "traditional_ml",
+  "device": "cpu",
+  "latency_ms_median": 3.8105579997136374,
+  "latency_ms_p95": 4.372102249863018,
+  "n_sentences": 200,
+  "size_mb": 2.620516,
+  "parameters": 210770,
+  "training_seconds": 45.599907875061035,
+  "final_fit_seconds": 3.359443187713623,
+  "tuning_seconds": 45.599907875061035,
+  "tuning_configurations": 12
+}

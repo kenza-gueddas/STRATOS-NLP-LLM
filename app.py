@@ -2,8 +2,9 @@
 
 Run:  streamlit run app.py
 Environment variables:
-    STRATOS_CHECKPOINT   model used by the Review Analyzer (default: checkpoints/transformer)
-    STRATOS_DATA_DIR     directory with the Laptop-ACOS TSV files (default: data/raw)
+    STRATOS_CHECKPOINT   laptop model used by the Review Analyzer (default: checkpoints/transformer)
+    STRATOS_CHECKPOINT_RESTAURANT   restaurant model (default: checkpoints/restaurant/transformer)
+    STRATOS_DATA_DIR     directory with the ACOS TSV files (default: data/raw)
 
 Every number displayed is read from saved experimental artefacts (``results/``)
 or computed live from saved predictions and gold annotations. Nothing is hardcoded.
@@ -22,18 +23,16 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
-import yaml
 
 from models.utils import display_name, gold_predictions, load_predictions
 from src.analytics import aggregate, compare_rankings, evidence, insight_text, quadrants, rank_priorities
+from src.domains import domain_config
 from src.preprocessing import load_dataset
 from src.reliability import calibration, filter_by_score, threshold_table
 
 ROOT = Path(__file__).resolve().parent
-GCFG = yaml.safe_load((ROOT / "configs" / "config.yaml").read_text(encoding="utf-8"))
-RESULTS = ROOT / GCFG["paths"]["results"]
-CHECKPOINT = Path(os.environ.get("STRATOS_CHECKPOINT", ROOT / "checkpoints" / "transformer"))
-DATA_DIR = Path(os.environ.get("STRATOS_DATA_DIR", ROOT / GCFG["data"]["raw_dir"]))
+DOMAIN_NAMES = {"laptop": "Laptops", "restaurant": "Restaurants"}
+CHECKPOINT_ENV = {"laptop": "STRATOS_CHECKPOINT", "restaurant": "STRATOS_CHECKPOINT_RESTAURANT"}
 MODELS = {
     "transformer": "Transformer (RoBERTa)",
     "traditional_ml": "Traditional ML (CRF + LogReg)",
@@ -66,45 +65,75 @@ h1, h2, h3 {letter-spacing: -0.01em;}
     unsafe_allow_html=True,
 )
 
+with st.sidebar:
+    st.markdown(
+        "<div class='stratos-brand'>◆ STRATOS</div><div class='stratos-sub'>AI-Powered Decision Intelligence</div>",
+        unsafe_allow_html=True,
+    )
+    st.write("")
+    DOMAIN = st.radio("Reviews", list(DOMAIN_NAMES), format_func=DOMAIN_NAMES.get, horizontal=True, key="domain")
+
+# Everything below depends on the selected domain (the script is re-run on each interaction).
+GCFG = domain_config(DOMAIN)
+DATASET = GCFG["data"]["folder"]
+RESULTS = ROOT / GCFG["paths"]["results"]
+CHECKPOINT = Path(os.environ.get(CHECKPOINT_ENV[DOMAIN], ROOT / GCFG["paths"]["checkpoints"] / "transformer"))
+DATA_DIR = Path(os.environ.get("STRATOS_DATA_DIR", ROOT / GCFG["data"]["raw_dir"]))
+
 
 # ------------------------------------------------------------------ loaders
+# The cached functions take the domain or a full path as argument: it is part of the cache key.
 @st.cache_data(show_spinner=False)
-def load_data() -> Optional[Dict[str, list]]:
-    """Gold annotations of every split, or None if the dataset is missing."""
+def _load_data(data_dir: str, domain: str) -> Optional[Dict[str, list]]:
     try:
-        return load_dataset(DATA_DIR, GCFG["data"]["files"])
+        return load_dataset(data_dir, domain_config(domain)["data"]["files"])
     except FileNotFoundError:
         return None
 
 
+def load_data() -> Optional[Dict[str, list]]:
+    """Gold annotations of every split, or None if the dataset is missing."""
+    return _load_data(str(DATA_DIR), DOMAIN)
+
+
 @st.cache_data(show_spinner=False)
-def load_preds(model: str, split: str = "test"):
-    """Saved predictions of a model (or None)."""
-    data = load_data()
-    path = RESULTS / "predictions" / f"{model}_{split}.jsonl"
-    if data is None or not path.exists():
+def _load_preds(path: str, data_dir: str, domain: str, split: str):
+    data = _load_data(data_dir, domain)
+    if data is None or not Path(path).exists():
         return None
     return load_predictions(path, data[split])
 
 
+def load_preds(model: str, split: str = "test"):
+    """Saved predictions of a model (or None)."""
+    return _load_preds(str(RESULTS / "predictions" / f"{model}_{split}.jsonl"), str(DATA_DIR), DOMAIN, split)
+
+
 @st.cache_data(show_spinner=False)
-def read_json(rel: str):
-    p = RESULTS / rel
+def _read_json(path: str):
+    p = Path(path)
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
 
 
+def read_json(rel: str):
+    return _read_json(str(RESULTS / rel))
+
+
 @st.cache_data(show_spinner=False)
+def _read_csv(path: str) -> Optional[pd.DataFrame]:
+    return pd.read_csv(path) if Path(path).exists() else None
+
+
 def read_csv(rel: str) -> Optional[pd.DataFrame]:
-    p = RESULTS / rel
-    return pd.read_csv(p) if p.exists() else None
+    return _read_csv(str(RESULTS / rel))
 
 
 @st.cache_resource(show_spinner="Loading model checkpoint…")
-def load_predictor():
+def load_predictor(checkpoint: str):
     """The Transformer predictor used for live analysis (CPU)."""
     from src.inference import load_model
 
-    return load_model(CHECKPOINT)
+    return load_model(checkpoint)
 
 
 def missing(what: str, how: str) -> None:
@@ -113,7 +142,7 @@ def missing(what: str, how: str) -> None:
 
 def source_badges(view: str, split: str = "test") -> None:
     st.markdown(
-        f"<span class='badge'>Data: Laptop-ACOS · {split} split</span>"
+        f"<span class='badge'>Data: {DATASET} · {split} split</span>"
         f"<span class='badge'>View: {html.escape(view)}</span>",
         unsafe_allow_html=True,
     )
@@ -241,13 +270,23 @@ def page_overview() -> None:
     )
 
 
-EXAMPLES = {
-    "Multiple aspects": "The keyboard is comfortable and the screen is bright, but the speakers are weak.",
-    "Mixed sentiment": "Great battery life, but the trackpad stopped working after two weeks.",
-    "Implicit aspect": "It is way too expensive for what you get.",
-    "Negation": "The display is not bright enough and the fan is never quiet.",
-    "Neutral": "I bought this laptop for my daughter to use at college.",
+EXAMPLES_BY_DOMAIN = {
+    "laptop": {
+        "Multiple aspects": "The keyboard is comfortable and the screen is bright, but the speakers are weak.",
+        "Mixed sentiment": "Great battery life, but the trackpad stopped working after two weeks.",
+        "Implicit aspect": "It is way too expensive for what you get.",
+        "Negation": "The display is not bright enough and the fan is never quiet.",
+        "Neutral": "I bought this laptop for my daughter to use at college.",
+    },
+    "restaurant": {
+        "Multiple aspects": "The pasta was delicious and the terrace is lovely, but the wine list is short.",
+        "Mixed sentiment": "Excellent desserts, but the waiter forgot our order twice.",
+        "Implicit aspect": "We waited an hour before anyone came to see us.",
+        "Negation": "The soup was not hot and the staff were never friendly.",
+        "Neutral": "The pizza was okay, nothing more.",
+    },
 }
+EXAMPLES = EXAMPLES_BY_DOMAIN[DOMAIN]
 
 
 def highlight(sentence, preds) -> str:
@@ -277,16 +316,17 @@ def page_analyzer() -> None:
     st.header("Review Analyzer")
     st.caption(
         "Live CPU inference with the frozen STRATOS Transformer. The model was trained and evaluated on "
-        "**laptop reviews (Laptop-ACOS)**; outputs on other domains are not evaluated."
+        f"**{DOMAIN} reviews ({DATASET})**; outputs on other domains are not evaluated."
     )
     if not (CHECKPOINT / "stratos_meta.json").exists():
         return missing(
             "Model checkpoint",
-            f"Expected at `{CHECKPOINT}`. Train it (`python train.py --config "
-            "configs/transformer.yaml`) or mount it (see README › Docker).",
+            f"Expected at `{CHECKPOINT}`. Train it (`python train.py --domain {DOMAIN} --config "
+            f"configs/{'' if DOMAIN == 'laptop' else DOMAIN + '/'}transformer.yaml`) "
+            "or mount it with Docker.",
         )
     try:
-        model = load_predictor()
+        model = load_predictor(str(CHECKPOINT))
     except Exception as exc:  # corrupted / incompatible checkpoint
         st.error(f"The checkpoint could not be loaded: {exc}")
         return
@@ -295,7 +335,7 @@ def page_analyzer() -> None:
         if col.button(name, width="stretch"):
             st.session_state["review"] = text
     text = st.text_area(
-        "Product review", key="review", height=120, placeholder="Paste one or several sentences of a laptop review…"
+        "Product review", key="review", height=120, placeholder=f"Paste one or several sentences of a {DOMAIN} review…"
     )
     if not st.button("Analyse", type="primary"):
         if not text:
@@ -323,7 +363,7 @@ def page_analyzer() -> None:
     m[3].metric("Model size", f"{model.size_mb:.0f} MB")
     st.markdown(
         "<p class='note'>Sentence splitting: on <code>. ! ?</code> followed by a space, and on new lines. "
-        "Text is lower-cased and punctuation separated, as in Laptop-ACOS.</p>",
+        "Text is lower-cased and punctuation separated, as in the training data.</p>",
         unsafe_allow_html=True,
     )
     rows = []
@@ -521,7 +561,7 @@ def page_reliability() -> None:
         return missing("Transformer test predictions", "Run `python evaluate.py --models transformer --split test`.")
     op = read_json("metrics/operational_threshold.json")
     st.caption(
-        "All metrics on this page are measured on the **labelled Laptop-ACOS test split**. "
+        f"All metrics on this page are measured on the **labelled {DATASET} test split**. "
         "They do not describe predictions on arbitrary user inputs, which have no labels."
     )
     default = float(op["threshold"]) if op else 0.0
@@ -647,6 +687,15 @@ def page_reliability() -> None:
             st.dataframe(bi, hide_index=True, width="stretch")
 
 
+LAPTOP_CAPTION = (
+    "The Transformer has the highest point estimate on most metrics, but not on implicit sentence detection "
+    "(rule-based 0.637 vs 0.621). Its margins over CRF + LogReg on aspect-category-sentiment F1 (+0.020, "
+    "95% CI [-0.010, 0.050]) and implicit-category F1 (+0.063, [-0.004, 0.129]) are not supported by the "
+    "paired bootstrap below. A supplementary 10-epoch run (one seed, not loaded here) reaches ACS F1 0.401 "
+    "with a supported margin over CRF + LogReg; see the report."
+)
+
+
 def page_research() -> None:
     st.header("Research Lab")
     comp = read_csv("model_comparison.csv")
@@ -656,13 +705,22 @@ def page_research() -> None:
     st.dataframe(
         comp.rename(columns={"metric": "Metric", **MODELS}), hide_index=True, width="stretch", height=600
     )
-    st.caption(
-        "The Transformer has the highest point estimate on most metrics, but not on implicit sentence detection "
-        "(rule-based 0.637 vs 0.621). Its margins over CRF + LogReg on aspect-category-sentiment F1 (+0.020, "
-        "95% CI [-0.010, 0.050]) and implicit-category F1 (+0.063, [-0.004, 0.129]) are not supported by the "
-        "paired bootstrap below. A supplementary 10-epoch run (one seed, not loaded here) reaches ACS F1 0.401 "
-        "with a supported margin over CRF + LogReg; see the report."
-    )
+    if DOMAIN == "restaurant":
+        st.caption(
+            "Same Transformer settings as for laptops (no new tuning), up to 12 epochs with early stopping. The "
+            "scores are those of seed 13; the three seeds are listed below. Scores of the two domains are not "
+            "directly comparable: restaurants have 12 categories, laptops 114."
+        )
+    else:
+        st.caption(LAPTOP_CAPTION)
+    cross = _read_csv(str(ROOT / "results" / "cross_domain.csv"))
+    if cross is not None:
+        st.subheader("Transfer between laptops and restaurants (no retraining)")
+        st.dataframe(cross.drop(columns=["implicit_sentence_f1"]), hide_index=True, width="stretch")
+        st.caption(
+            "The categories of the two domains are different, so only category-free metrics are shown. "
+            "Test split of the target domain, thresholds chosen on the source domain."
+        )
     sig = read_json("metrics/significance.json")
     if sig:
         st.subheader("Uncertainty: 95% paired-bootstrap confidence intervals (test sentences)")
@@ -798,16 +856,11 @@ PAGES = {
 }
 
 with st.sidebar:
-    st.markdown(
-        "<div class='stratos-brand'>◆ STRATOS</div><div class='stratos-sub'>AI-Powered Decision Intelligence</div>",
-        unsafe_allow_html=True,
-    )
-    st.write("")
     page = st.radio("Navigate", list(PAGES), label_visibility="collapsed")
     st.divider()
     st.markdown(
         "<p class='note'>From unstructured customer feedback to evidence-based decisions.<br><br>"
-        "Aspect-based sentiment analysis on Laptop-ACOS (Cai, Xia &amp; Yu, ACL 2021). "
+        f"Aspect-based sentiment analysis on {DATASET} (Cai, Xia &amp; Yu, ACL 2021). "
         "Insights describe the analysed review sample and must be reviewed by a human before any decision.</p>",
         unsafe_allow_html=True,
     )

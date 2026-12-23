@@ -17,6 +17,7 @@ venv
 *.log
 # sentence-level artefacts that quote the dataset never enter the image
 results/error_analysis.csv
+results/restaurant/error_analysis.csv
 results/error_review.json
 .github/
 tools/

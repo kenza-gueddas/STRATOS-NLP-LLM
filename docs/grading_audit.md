@@ -2,7 +2,7 @@
 
 | Criterion (pts) | Files | Evidence / verification | Status | Remaining risk |
 |---|---|---|---|---|
-| Correctness (10) | `src/`, `models/` | 43 tests (incl. error-ID regression test); metrics checked on hand-computed toy cases; checkpoint reload reproduces dev score | Done | Encoder is spaCy-exported RoBERTa, not vanilla (disclosed) |
+| Correctness (10) | `src/`, `models/` | 49 tests (incl. error-ID regression test); metrics checked on hand-computed toy cases; checkpoint reload reproduces dev score | Done | Encoder is spaCy-exported RoBERTa, not vanilla (disclosed) |
 | Code quality (8) | all `.py` | modular, typed, docstrings, flake8 clean, configs | Done | Long `app.py` (single file required) |
 | Efficiency (6) | `evaluate.py --efficiency` | latency / size / params / time for all models, single encoder pass | Done | CPU only; no GPU measurements |
 | Reproducibility (6) | README, configs, pinned data & deps, CI | seeds, exact commands, SHA-256 of data, portable on Windows (simulated test), duplicate-split sensitivity | Done | Docker not built in sandbox; CI not yet run |

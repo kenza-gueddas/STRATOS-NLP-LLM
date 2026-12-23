@@ -33,9 +33,20 @@ RUNS = [
 ]
 
 
+# second domain (checkpoints/restaurant): same hyper-parameters, no Transformer tuning
+RESTAURANT_RUNS = [
+    ("restaurant/rule_based", "restaurant baseline: dev grid search (60 configurations)", "tuning + final model"),
+    ("restaurant/traditional_ml", "restaurant baseline: dev grid search (12 configurations)", "tuning + final model"),
+    ("restaurant/transformer", "restaurant Transformer: laptop hyper-parameters, up to 12 epochs, seed 13",
+     "final model"),
+    ("restaurant/transformer_seed42", "restaurant training variance: seed 42", "variance"),
+    ("restaurant/transformer_seed7", "restaurant training variance: seed 7", "variance"),
+]
+
+
 def main() -> None:
     rows = []
-    for name, purpose, role in RUNS:
+    for name, purpose, role in RUNS + RESTAURANT_RUNS:
         meta = json.loads((CK / name / "stratos_meta.json").read_text(encoding="utf-8"))
         log_p = CK / name / "train_log.json"
         log = json.loads(log_p.read_text(encoding="utf-8")) if log_p.exists() else None

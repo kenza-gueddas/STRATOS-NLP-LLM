@@ -1,0 +1,8 @@
+,rule_based,traditional_ml,transformer
+comparative,28,23,31
+contrast cue,125,101,113
+long sentence,128,105,107
+multi-aspect sentence,268,234,222
+negation cue,192,160,143
+neutral gold,36,40,32
+polarity also wrong,20,17,20

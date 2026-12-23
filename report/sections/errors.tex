@@ -20,13 +20,6 @@ with the gold and predicted triples, score, tags, explanation and the potential 
 
 \subsection{Quantitative analysis}
 
-\begin{figure}[t]
-\centering
-\includegraphics[width=0.56\linewidth]{../results/figures/fig_error_taxonomy.png}
-\caption{Primary error types on the test split (deterministic matching, one label per error).}
-\label{fig:errtax}
-\end{figure}
-
 \begin{table}[t]
 \centering\small
 \caption{Transformer test errors by primary type, aspect status and gold polarity (spurious = no gold triple).}
@@ -50,7 +43,7 @@ Total & 865 & 686 & 179 & & & \\
 \end{tabular}
 \end{table}
 
-Figure~\ref{fig:errtax} and Table~\ref{tab:err} give the breakdown. Four findings stand out.
+Table~\ref{tab:err} gives the breakdown. Four findings stand out.
 
 \textbf{Category, not sentiment, is the bottleneck.} \emph{Incorrect category} accounts for 42\% of the
 Transformer's errors (367/865) and is the largest type for every model. In 69\% of these errors the predicted
@@ -71,7 +64,7 @@ predictions; on gold aspects, 35 neutral candidates are predicted negative and 2
 mobile processor''}) are read as polar. Labels with fewer than ten training examples are recovered in only
 5.8\% of cases, and the four test categories absent from training are, by construction, never predicted.
 
-\textbf{Linguistic difficulty concentrates errors.} 89\% of the sentences with a contrastive connective and 89\%
+\textbf{Linguistic difficulty concentrates errors.} 88\% of the sentences with a contrastive connective and 89\%
 of multi-aspect sentences contain at least one Transformer error, vs.\ about 71\% of the other sentences; the
 difference for negation cues is smaller (78\% vs.\ 73\%). Negation is therefore not the main failure mode of
 the contextual model, unlike for the rules, whose negation handling only covers a three-word window.
@@ -112,8 +105,7 @@ product nouns (\emph{laptop}, \emph{computer}, \emph{chromebook}) that are not e
 \emph{``no issues with the deliver nor the computer''}, where \emph{laptop} is extracted and labelled negative
 because of \emph{no issues}); it assigns polarity by window lexicon matching and cannot output more than one
 category per term. CRF+LR
-over-generates implicit opinions (138 spurious), because its implicit candidate shares the same sentence-level
-TF-IDF features as every other candidate.
+over-generates implicit opinions (138 spurious).
 
 \subsection{Insights and recommendations}
 (1) Category attribution, not polarity, limits end-to-end quality; hierarchical prediction (entity, then

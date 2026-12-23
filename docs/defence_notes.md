@@ -95,8 +95,8 @@ overlap measure whether the decision-relevant output survives model errors.
 negative rate) chosen to make the chart readable, and the app says so.
 
 **Ethics?** Reviews are public but written by people: we use no user identifiers; aggregated insights should
-support, not replace, human judgement; the model is evaluated only on laptop reviews in English and may fail
-silently on other domains; dataset licence uncertainty is disclosed and the data is not redistributed.
+support, not replace, human judgement; each model is evaluated on its own domain (laptops or restaurants, English) and loses
+much accuracy elsewhere; dataset licence uncertainty is disclosed and the data is not redistributed.
 
 ## Questions raised by the December 2026 audit
 
@@ -122,3 +122,23 @@ had further fine-tuned on OntoNotes 5 — not the vanilla `roberta-base`. The Hu
 **Is the model under-trained?** Yes. Retrained for up to 12 epochs with early stopping on dev, it peaks at epoch 10
 with test ACS F1 0.401 (+0.058 over the reference, supported), and its margin over the CRF becomes supported. It is
 one seed, run after the main results, so it is reported as supplementary and the reference was kept.
+
+## Questions about the restaurant extension
+
+**Why restaurants?** Same authors, format and annotation scheme, so only the domain changes. It answers "does the
+method work outside laptops?" with the same code and the same Transformer settings.
+
+**Why are restaurant scores higher?** Mostly an easier label space: 12 categories instead of 114. The two test sets
+are different, so the scores must not be compared directly. Compare systems *within* a domain.
+
+**Is RoBERTa's lead certain here?** Yes: all five bootstrap intervals exclude 0, for example ACS F1 +0.143
+[0.103, 0.183] over the CRF. On laptops this margin is not supported with the 6-epoch reference.
+
+**Why report 0.600 when another seed gives 0.667?** Seed 13 was fixed before looking at the test. Picking the best seed
+afterwards would be cheating. The average of the three is 0.642.
+
+**Why do the seeds differ so much?** The decision threshold is chosen on only 171 dev sentences. Seed 13 got a low one
+(0.5), so it sometimes gives several labels to the same aspect, which creates false positives.
+
+**What happens without retraining?** The CRF and the rules rely on domain words and collapse (aspect F1 about 0.02 to
+0.21). RoBERTa keeps 79 to 84% of its aspect F1. Categories cannot be compared because the labels are different.

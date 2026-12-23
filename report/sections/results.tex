@@ -13,7 +13,7 @@ are $\tau_e=0.9$ (in practice top-1 label per explicit span) and $\tau_i=0.7$; t
 which are not comparable across systems. The test split was used only once all configurations were frozen.
 
 \subsection{Main comparison (RQ1, RQ2)}
-Table~\ref{tab:main} and Figure~\ref{fig:main} report test results; the 95\% intervals come from a paired
+Table~\ref{tab:main} reports test results; the 95\% intervals come from a paired
 sentence-level bootstrap.
 
 \begin{table}[t]
@@ -43,13 +43,6 @@ Tuning: configs / total time (s) & 60 / 2 & 12 / 126 & 3$^\dagger$ / 3{,}632 \\
 \bottomrule
 \end{tabular}
 \end{table}
-
-\begin{figure}[t]
-\centering
-\includegraphics[width=0.84\linewidth]{../results/figures/fig_model_comparison.png}
-\caption{Test scores with 95\% paired-bootstrap confidence intervals.}
-\label{fig:main}
-\end{figure}
 
 The Transformer has the highest point estimate on every quality metric of Table~\ref{tab:main} except one:
 implicit \emph{sentence} detection (does the sentence contain an implicit aspect at all?), where the rule-based

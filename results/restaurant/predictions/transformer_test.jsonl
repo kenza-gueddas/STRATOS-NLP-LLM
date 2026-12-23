@@ -1,0 +1,1019 @@
+{"sentence_id": "test-0001", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.998979935469869, "model": "transformer"}
+{"sentence_id": "test-0002", "span": [3, 4], "category": "FOOD#STYLE_OPTIONS", "sentiment": "neutral", "implicit": false, "score": 0.8876285912685056, "model": "transformer"}
+{"sentence_id": "test-0002", "span": [3, 4], "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": 0.8430926606150813, "model": "transformer"}
+{"sentence_id": "test-0002", "span": [3, 4], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.5554443648994223, "model": "transformer"}
+{"sentence_id": "test-0003", "span": [0, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9898335426953295, "model": "transformer"}
+{"sentence_id": "test-0004", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9990919582405269, "model": "transformer"}
+{"sentence_id": "test-0004", "span": [7, 8], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9982658541796283, "model": "transformer"}
+{"sentence_id": "test-0005", "span": [2, 3], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.998462080760806, "model": "transformer"}
+{"sentence_id": "test-0006", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9814219862343094, "model": "transformer"}
+{"sentence_id": "test-0006", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.6869815559935617, "model": "transformer"}
+{"sentence_id": "test-0007", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9956901220996706, "model": "transformer"}
+{"sentence_id": "test-0008", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9991414062815807, "model": "transformer"}
+{"sentence_id": "test-0009", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9764158492456829, "model": "transformer"}
+{"sentence_id": "test-0010", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9991407349763293, "model": "transformer"}
+{"sentence_id": "test-0011", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9978881084763458, "model": "transformer"}
+{"sentence_id": "test-0012", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9781624259833919, "model": "transformer"}
+{"sentence_id": "test-0012", "span": [10, 13], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9744716064476755, "model": "transformer"}
+{"sentence_id": "test-0013", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9991176263985793, "model": "transformer"}
+{"sentence_id": "test-0013", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.850460459297615, "model": "transformer"}
+{"sentence_id": "test-0013", "span": [6, 7], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.690068291180026, "model": "transformer"}
+{"sentence_id": "test-0013", "span": [6, 7], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5304001171641559, "model": "transformer"}
+{"sentence_id": "test-0014", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9957650125396427, "model": "transformer"}
+{"sentence_id": "test-0015", "span": [13, 14], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9956168814262796, "model": "transformer"}
+{"sentence_id": "test-0016", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9954431588719501, "model": "transformer"}
+{"sentence_id": "test-0017", "span": [4, 5], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9972217124230554, "model": "transformer"}
+{"sentence_id": "test-0018", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9972740950258796, "model": "transformer"}
+{"sentence_id": "test-0019", "span": [4, 5], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9915580156616528, "model": "transformer"}
+{"sentence_id": "test-0020", "span": [8, 10], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9774802717414275, "model": "transformer"}
+{"sentence_id": "test-0021", "span": [1, 3], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.9817118092886474, "model": "transformer"}
+{"sentence_id": "test-0021", "span": [1, 3], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7158581109607525, "model": "transformer"}
+{"sentence_id": "test-0021", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.990434874617609, "model": "transformer"}
+{"sentence_id": "test-0022", "span": [3, 4], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9853154097158594, "model": "transformer"}
+{"sentence_id": "test-0023", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9946144941104045, "model": "transformer"}
+{"sentence_id": "test-0023", "span": [9, 10], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9852913068303906, "model": "transformer"}
+{"sentence_id": "test-0023", "span": [12, 13], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9992145884412409, "model": "transformer"}
+{"sentence_id": "test-0024", "span": [1, 3], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.9912674191403248, "model": "transformer"}
+{"sentence_id": "test-0024", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9945568562516272, "model": "transformer"}
+{"sentence_id": "test-0024", "span": [17, 18], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9981975014559339, "model": "transformer"}
+{"sentence_id": "test-0025", "span": [10, 11], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9872129884305423, "model": "transformer"}
+{"sentence_id": "test-0026", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9990725877989632, "model": "transformer"}
+{"sentence_id": "test-0027", "span": [15, 16], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9818595567998614, "model": "transformer"}
+{"sentence_id": "test-0027", "span": [15, 16], "category": "FOOD#PRICES", "sentiment": "positive", "implicit": false, "score": 0.8903564290829138, "model": "transformer"}
+{"sentence_id": "test-0027", "span": [15, 16], "category": "FOOD#PRICES", "sentiment": "negative", "implicit": false, "score": 0.5300568604544509, "model": "transformer"}
+{"sentence_id": "test-0027", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "neutral", "implicit": true, "score": 0.8958526253700256, "model": "transformer"}
+{"sentence_id": "test-0027", "span": null, "category": "FOOD#PRICES", "sentiment": "positive", "implicit": true, "score": 0.7244120836257935, "model": "transformer"}
+{"sentence_id": "test-0028", "span": [3, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9965643133221356, "model": "transformer"}
+{"sentence_id": "test-0029", "span": [16, 17], "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": false, "score": 0.4884515782880854, "model": "transformer"}
+{"sentence_id": "test-0029", "span": [28, 29], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9839172981243571, "model": "transformer"}
+{"sentence_id": "test-0029", "span": [31, 32], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7243877975804907, "model": "transformer"}
+{"sentence_id": "test-0029", "span": [31, 32], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.5607253777014165, "model": "transformer"}
+{"sentence_id": "test-0030", "span": [3, 4], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5482552356495525, "model": "transformer"}
+{"sentence_id": "test-0030", "span": [3, 4], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.5344803493406722, "model": "transformer"}
+{"sentence_id": "test-0030", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9955616471582296, "model": "transformer"}
+{"sentence_id": "test-0031", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9342653425818668, "model": "transformer"}
+{"sentence_id": "test-0032", "span": [3, 4], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9821468238964037, "model": "transformer"}
+{"sentence_id": "test-0032", "span": [8, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.7956990124269794, "model": "transformer"}
+{"sentence_id": "test-0033", "span": [14, 15], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9821449122310533, "model": "transformer"}
+{"sentence_id": "test-0033", "span": [14, 15], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": 0.5404576195683575, "model": "transformer"}
+{"sentence_id": "test-0034", "span": [0, 1], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9956753839381562, "model": "transformer"}
+{"sentence_id": "test-0034", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9961355352599881, "model": "transformer"}
+{"sentence_id": "test-0035", "span": [15, 16], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9896416063970292, "model": "transformer"}
+{"sentence_id": "test-0036", "span": [5, 6], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9407977015247013, "model": "transformer"}
+{"sentence_id": "test-0036", "span": [5, 6], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.842031118791148, "model": "transformer"}
+{"sentence_id": "test-0036", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": true, "score": 0.8181808590888977, "model": "transformer"}
+{"sentence_id": "test-0037", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9444628691198886, "model": "transformer"}
+{"sentence_id": "test-0037", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.7953607208365909, "model": "transformer"}
+{"sentence_id": "test-0037", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.8949299244234652, "model": "transformer"}
+{"sentence_id": "test-0038", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.924990381721507, "model": "transformer"}
+{"sentence_id": "test-0039", "span": [6, 7], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9977073861419647, "model": "transformer"}
+{"sentence_id": "test-0039", "span": [16, 17], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9257246609301184, "model": "transformer"}
+{"sentence_id": "test-0040", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9984801992919614, "model": "transformer"}
+{"sentence_id": "test-0040", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9770528133910261, "model": "transformer"}
+{"sentence_id": "test-0041", "span": [7, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6892648989152335, "model": "transformer"}
+{"sentence_id": "test-0041", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.4977896510645792, "model": "transformer"}
+{"sentence_id": "test-0041", "span": [11, 12], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.45562776009364825, "model": "transformer"}
+{"sentence_id": "test-0042", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9994666626356334, "model": "transformer"}
+{"sentence_id": "test-0043", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.2640552432202803, "model": "transformer"}
+{"sentence_id": "test-0044", "span": [6, 7], "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": false, "score": 0.9864863133900954, "model": "transformer"}
+{"sentence_id": "test-0044", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.6472280350287605, "model": "transformer"}
+{"sentence_id": "test-0044", "span": [12, 13], "category": "FOOD#PRICES", "sentiment": "negative", "implicit": false, "score": 0.9042494758526374, "model": "transformer"}
+{"sentence_id": "test-0044", "span": [12, 13], "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": 0.5329672804786725, "model": "transformer"}
+{"sentence_id": "test-0045", "span": [2, 3], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9973616626058615, "model": "transformer"}
+{"sentence_id": "test-0045", "span": [10, 11], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9992497762428414, "model": "transformer"}
+{"sentence_id": "test-0046", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.7772637920151126, "model": "transformer"}
+{"sentence_id": "test-0046", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6045309225098094, "model": "transformer"}
+{"sentence_id": "test-0046", "span": [8, 9], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9855853640590908, "model": "transformer"}
+{"sentence_id": "test-0047", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9817954116286387, "model": "transformer"}
+{"sentence_id": "test-0048", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9835253263364763, "model": "transformer"}
+{"sentence_id": "test-0049", "span": [1, 3], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9238675642499601, "model": "transformer"}
+{"sentence_id": "test-0050", "span": [0, 1], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8980454892317411, "model": "transformer"}
+{"sentence_id": "test-0050", "span": [0, 1], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": 0.530026456745901, "model": "transformer"}
+{"sentence_id": "test-0050", "span": [14, 15], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9903305682992993, "model": "transformer"}
+{"sentence_id": "test-0051", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9855084116597652, "model": "transformer"}
+{"sentence_id": "test-0051", "span": [6, 7], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9250671933263064, "model": "transformer"}
+{"sentence_id": "test-0051", "span": [6, 7], "category": "DRINKS#QUALITY", "sentiment": "neutral", "implicit": false, "score": 0.5843575608677618, "model": "transformer"}
+{"sentence_id": "test-0051", "span": [10, 11], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9808096393983234, "model": "transformer"}
+{"sentence_id": "test-0052", "span": [17, 19], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9855228114118262, "model": "transformer"}
+{"sentence_id": "test-0053", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9152266824384121, "model": "transformer"}
+{"sentence_id": "test-0055", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9989789957127329, "model": "transformer"}
+{"sentence_id": "test-0056", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9993325338493797, "model": "transformer"}
+{"sentence_id": "test-0057", "span": null, "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": true, "score": 0.7564545273780823, "model": "transformer"}
+{"sentence_id": "test-0058", "span": [2, 3], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.9891450696620794, "model": "transformer"}
+{"sentence_id": "test-0058", "span": [2, 3], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.935843541054119, "model": "transformer"}
+{"sentence_id": "test-0059", "span": [4, 5], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9947933372851523, "model": "transformer"}
+{"sentence_id": "test-0059", "span": [7, 8], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9941611989339663, "model": "transformer"}
+{"sentence_id": "test-0060", "span": [5, 6], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8879465107060973, "model": "transformer"}
+{"sentence_id": "test-0060", "span": [5, 6], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6236176004005003, "model": "transformer"}
+{"sentence_id": "test-0061", "span": [1, 5], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.9703596826796144, "model": "transformer"}
+{"sentence_id": "test-0061", "span": [7, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.5973577035603448, "model": "transformer"}
+{"sentence_id": "test-0062", "span": [6, 7], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8696424379197367, "model": "transformer"}
+{"sentence_id": "test-0063", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9988938341668572, "model": "transformer"}
+{"sentence_id": "test-0063", "span": [6, 7], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9451304675124916, "model": "transformer"}
+{"sentence_id": "test-0064", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6158715778128894, "model": "transformer"}
+{"sentence_id": "test-0064", "span": [7, 9], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.9861380155757828, "model": "transformer"}
+{"sentence_id": "test-0064", "span": [7, 9], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6980053082894955, "model": "transformer"}
+{"sentence_id": "test-0065", "span": [2, 3], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9991033551760076, "model": "transformer"}
+{"sentence_id": "test-0066", "span": [16, 18], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8574299130242196, "model": "transformer"}
+{"sentence_id": "test-0067", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9987980124235598, "model": "transformer"}
+{"sentence_id": "test-0068", "span": [6, 7], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.8807123143969307, "model": "transformer"}
+{"sentence_id": "test-0069", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9959302138107091, "model": "transformer"}
+{"sentence_id": "test-0069", "span": [7, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9969404687269368, "model": "transformer"}
+{"sentence_id": "test-0069", "span": [10, 13], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9941706317067833, "model": "transformer"}
+{"sentence_id": "test-0069", "span": [15, 18], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9951072260121414, "model": "transformer"}
+{"sentence_id": "test-0071", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9977204503212995, "model": "transformer"}
+{"sentence_id": "test-0072", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8606293724401404, "model": "transformer"}
+{"sentence_id": "test-0073", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9993380118377893, "model": "transformer"}
+{"sentence_id": "test-0074", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6422534790535295, "model": "transformer"}
+{"sentence_id": "test-0074", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.6311343400273088, "model": "transformer"}
+{"sentence_id": "test-0075", "span": [1, 4], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9827142959608288, "model": "transformer"}
+{"sentence_id": "test-0076", "span": [2, 4], "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": false, "score": 0.17509523788238113, "model": "transformer"}
+{"sentence_id": "test-0076", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9269194461330557, "model": "transformer"}
+{"sentence_id": "test-0076", "span": [9, 10], "category": "FOOD#PRICES", "sentiment": "negative", "implicit": false, "score": 0.743301393938566, "model": "transformer"}
+{"sentence_id": "test-0077", "span": [17, 18], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.8954083721516, "model": "transformer"}
+{"sentence_id": "test-0077", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.7919142246246338, "model": "transformer"}
+{"sentence_id": "test-0078", "span": [0, 1], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.939155440012911, "model": "transformer"}
+{"sentence_id": "test-0079", "span": [0, 1], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9911135226958905, "model": "transformer"}
+{"sentence_id": "test-0080", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9966167975205167, "model": "transformer"}
+{"sentence_id": "test-0080", "span": [4, 5], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9926220964617656, "model": "transformer"}
+{"sentence_id": "test-0080", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "neutral", "implicit": true, "score": 0.8079851269721985, "model": "transformer"}
+{"sentence_id": "test-0081", "span": [4, 6], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.991378438382462, "model": "transformer"}
+{"sentence_id": "test-0081", "span": [8, 11], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9667106994240804, "model": "transformer"}
+{"sentence_id": "test-0081", "span": [31, 34], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6432957202666678, "model": "transformer"}
+{"sentence_id": "test-0082", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9993945513412825, "model": "transformer"}
+{"sentence_id": "test-0083", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9991298071906449, "model": "transformer"}
+{"sentence_id": "test-0084", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9907157128291679, "model": "transformer"}
+{"sentence_id": "test-0084", "span": [4, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9710268014267243, "model": "transformer"}
+{"sentence_id": "test-0085", "span": [1, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9948613210347617, "model": "transformer"}
+{"sentence_id": "test-0086", "span": [20, 21], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.969891437457747, "model": "transformer"}
+{"sentence_id": "test-0087", "span": [6, 7], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9990427401598936, "model": "transformer"}
+{"sentence_id": "test-0088", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.7674440145492554, "model": "transformer"}
+{"sentence_id": "test-0089", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9964523928310065, "model": "transformer"}
+{"sentence_id": "test-0089", "span": [8, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9868314581349118, "model": "transformer"}
+{"sentence_id": "test-0089", "span": [10, 11], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9741000824594153, "model": "transformer"}
+{"sentence_id": "test-0090", "span": [3, 4], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.979084018744242, "model": "transformer"}
+{"sentence_id": "test-0091", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.996084181624532, "model": "transformer"}
+{"sentence_id": "test-0092", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9893217075990108, "model": "transformer"}
+{"sentence_id": "test-0093", "span": [3, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9988455500495554, "model": "transformer"}
+{"sentence_id": "test-0093", "span": [6, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9965479780992297, "model": "transformer"}
+{"sentence_id": "test-0093", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8264195271073689, "model": "transformer"}
+{"sentence_id": "test-0093", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.5475558281603483, "model": "transformer"}
+{"sentence_id": "test-0094", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9937790528539452, "model": "transformer"}
+{"sentence_id": "test-0094", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.7536095167185302, "model": "transformer"}
+{"sentence_id": "test-0095", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9991326490342267, "model": "transformer"}
+{"sentence_id": "test-0095", "span": [16, 17], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9985271100431952, "model": "transformer"}
+{"sentence_id": "test-0096", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9850050928521732, "model": "transformer"}
+{"sentence_id": "test-0097", "span": [22, 24], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9840269490847504, "model": "transformer"}
+{"sentence_id": "test-0097", "span": [26, 27], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.7362731191872882, "model": "transformer"}
+{"sentence_id": "test-0097", "span": [29, 30], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.957091643419858, "model": "transformer"}
+{"sentence_id": "test-0098", "span": [6, 7], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.99864537378987, "model": "transformer"}
+{"sentence_id": "test-0099", "span": [9, 10], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.936582670855973, "model": "transformer"}
+{"sentence_id": "test-0099", "span": [9, 10], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8434096750396805, "model": "transformer"}
+{"sentence_id": "test-0100", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9658529350544853, "model": "transformer"}
+{"sentence_id": "test-0100", "span": [1, 2], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9022751018315489, "model": "transformer"}
+{"sentence_id": "test-0100", "span": [7, 8], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9989389973419804, "model": "transformer"}
+{"sentence_id": "test-0100", "span": [10, 12], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8518142734872072, "model": "transformer"}
+{"sentence_id": "test-0100", "span": [14, 15], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9847625487435714, "model": "transformer"}
+{"sentence_id": "test-0101", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9987525834019664, "model": "transformer"}
+{"sentence_id": "test-0102", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9993926802830799, "model": "transformer"}
+{"sentence_id": "test-0103", "span": [1, 3], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.29498988701207907, "model": "transformer"}
+{"sentence_id": "test-0104", "span": [5, 6], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8360000176122888, "model": "transformer"}
+{"sentence_id": "test-0105", "span": [14, 15], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9974827916827707, "model": "transformer"}
+{"sentence_id": "test-0105", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.8926877379417419, "model": "transformer"}
+{"sentence_id": "test-0106", "span": [9, 11], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9911884852257344, "model": "transformer"}
+{"sentence_id": "test-0106", "span": [12, 13], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9911586440506426, "model": "transformer"}
+{"sentence_id": "test-0106", "span": [14, 15], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9555813292149828, "model": "transformer"}
+{"sentence_id": "test-0106", "span": [18, 19], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8738285023177923, "model": "transformer"}
+{"sentence_id": "test-0107", "span": [3, 4], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9872346198431359, "model": "transformer"}
+{"sentence_id": "test-0108", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9992379732998344, "model": "transformer"}
+{"sentence_id": "test-0109", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9908684358871014, "model": "transformer"}
+{"sentence_id": "test-0110", "span": [5, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9985374521086783, "model": "transformer"}
+{"sentence_id": "test-0111", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9952015587256469, "model": "transformer"}
+{"sentence_id": "test-0111", "span": [6, 7], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.99923337240309, "model": "transformer"}
+{"sentence_id": "test-0112", "span": [3, 4], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9364556898933145, "model": "transformer"}
+{"sentence_id": "test-0113", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9991719272665733, "model": "transformer"}
+{"sentence_id": "test-0114", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9920597326208735, "model": "transformer"}
+{"sentence_id": "test-0115", "span": [0, 1], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9941503077390621, "model": "transformer"}
+{"sentence_id": "test-0115", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.934276706182402, "model": "transformer"}
+{"sentence_id": "test-0116", "span": [1, 5], "category": "FOOD#PRICES", "sentiment": "positive", "implicit": false, "score": 0.9017031229897867, "model": "transformer"}
+{"sentence_id": "test-0116", "span": [1, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.805754555211692, "model": "transformer"}
+{"sentence_id": "test-0116", "span": [1, 5], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.6903916362043105, "model": "transformer"}
+{"sentence_id": "test-0117", "span": [1, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9975541228906337, "model": "transformer"}
+{"sentence_id": "test-0117", "span": [12, 17], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9974969365735546, "model": "transformer"}
+{"sentence_id": "test-0118", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9935566465333885, "model": "transformer"}
+{"sentence_id": "test-0118", "span": [15, 17], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8090873239768115, "model": "transformer"}
+{"sentence_id": "test-0119", "span": [6, 7], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9794203258660872, "model": "transformer"}
+{"sentence_id": "test-0119", "span": [6, 7], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8400759830079707, "model": "transformer"}
+{"sentence_id": "test-0119", "span": [10, 11], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9915860886538184, "model": "transformer"}
+{"sentence_id": "test-0120", "span": [3, 4], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9695261753474327, "model": "transformer"}
+{"sentence_id": "test-0120", "span": [3, 4], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8678367586376368, "model": "transformer"}
+{"sentence_id": "test-0121", "span": [1, 2], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9529388733772066, "model": "transformer"}
+{"sentence_id": "test-0122", "span": [8, 9], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.5429173704182908, "model": "transformer"}
+{"sentence_id": "test-0123", "span": [8, 9], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": 0.6918926334415865, "model": "transformer"}
+{"sentence_id": "test-0123", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9949064841263322, "model": "transformer"}
+{"sentence_id": "test-0124", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9932294712364751, "model": "transformer"}
+{"sentence_id": "test-0124", "span": [7, 8], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9990455267075582, "model": "transformer"}
+{"sentence_id": "test-0125", "span": [6, 8], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.8472014936421459, "model": "transformer"}
+{"sentence_id": "test-0125", "span": [6, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6375640211809923, "model": "transformer"}
+{"sentence_id": "test-0125", "span": [11, 14], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9922607679198627, "model": "transformer"}
+{"sentence_id": "test-0125", "span": [15, 18], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9930320254971221, "model": "transformer"}
+{"sentence_id": "test-0125", "span": [19, 21], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9950360910474387, "model": "transformer"}
+{"sentence_id": "test-0125", "span": [22, 26], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9912901570451176, "model": "transformer"}
+{"sentence_id": "test-0126", "span": [4, 5], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.3424562366683137, "model": "transformer"}
+{"sentence_id": "test-0127", "span": [16, 18], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.9704815733100212, "model": "transformer"}
+{"sentence_id": "test-0128", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5583106904920996, "model": "transformer"}
+{"sentence_id": "test-0129", "span": [6, 7], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.40415516909094507, "model": "transformer"}
+{"sentence_id": "test-0129", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9479296803474426, "model": "transformer"}
+{"sentence_id": "test-0130", "span": [2, 3], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9553652129749679, "model": "transformer"}
+{"sentence_id": "test-0132", "span": [7, 8], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.784230589161865, "model": "transformer"}
+{"sentence_id": "test-0132", "span": [7, 8], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6607987833158973, "model": "transformer"}
+{"sentence_id": "test-0132", "span": [29, 30], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "negative", "implicit": false, "score": 0.4689346864118704, "model": "transformer"}
+{"sentence_id": "test-0132", "span": [29, 30], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.45632562415121924, "model": "transformer"}
+{"sentence_id": "test-0133", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8409791130749014, "model": "transformer"}
+{"sentence_id": "test-0133", "span": [22, 23], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9510297185371144, "model": "transformer"}
+{"sentence_id": "test-0133", "span": [22, 23], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.6033350514590801, "model": "transformer"}
+{"sentence_id": "test-0134", "span": [9, 12], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.4792616341299194, "model": "transformer"}
+{"sentence_id": "test-0135", "span": [1, 2], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9074089579457691, "model": "transformer"}
+{"sentence_id": "test-0135", "span": [1, 2], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "negative", "implicit": false, "score": 0.7049701280233442, "model": "transformer"}
+{"sentence_id": "test-0135", "span": [18, 21], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.021445963457112693, "model": "transformer"}
+{"sentence_id": "test-0135", "span": [22, 23], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.1470543606436312, "model": "transformer"}
+{"sentence_id": "test-0135", "span": [24, 27], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.31804644992348585, "model": "transformer"}
+{"sentence_id": "test-0135", "span": [29, 30], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.16491673256888895, "model": "transformer"}
+{"sentence_id": "test-0136", "span": [3, 4], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.994596295630771, "model": "transformer"}
+{"sentence_id": "test-0136", "span": [3, 4], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.5415442209481256, "model": "transformer"}
+{"sentence_id": "test-0136", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9883739520377617, "model": "transformer"}
+{"sentence_id": "test-0136", "span": [9, 10], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8801403107839967, "model": "transformer"}
+{"sentence_id": "test-0137", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8245651390070741, "model": "transformer"}
+{"sentence_id": "test-0137", "span": [8, 10], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9663256448200812, "model": "transformer"}
+{"sentence_id": "test-0137", "span": [8, 10], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.8235892647317016, "model": "transformer"}
+{"sentence_id": "test-0138", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9982045779219497, "model": "transformer"}
+{"sentence_id": "test-0139", "span": [4, 5], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9991058446508418, "model": "transformer"}
+{"sentence_id": "test-0140", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9989761000631461, "model": "transformer"}
+{"sentence_id": "test-0141", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.996666668046231, "model": "transformer"}
+{"sentence_id": "test-0142", "span": [5, 6], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.9468284156416686, "model": "transformer"}
+{"sentence_id": "test-0142", "span": [5, 6], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.914581722873816, "model": "transformer"}
+{"sentence_id": "test-0143", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9980340570403996, "model": "transformer"}
+{"sentence_id": "test-0143", "span": [4, 5], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.922971768507729, "model": "transformer"}
+{"sentence_id": "test-0143", "span": [4, 5], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8771440254599341, "model": "transformer"}
+{"sentence_id": "test-0143", "span": [8, 9], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9916492454533525, "model": "transformer"}
+{"sentence_id": "test-0144", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9984138358900907, "model": "transformer"}
+{"sentence_id": "test-0145", "span": [0, 1], "category": "FOOD#PRICES", "sentiment": "positive", "implicit": false, "score": 0.9909339413082208, "model": "transformer"}
+{"sentence_id": "test-0145", "span": [0, 1], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9879090102911263, "model": "transformer"}
+{"sentence_id": "test-0145", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "neutral", "implicit": true, "score": 0.9537441730499268, "model": "transformer"}
+{"sentence_id": "test-0145", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "positive", "implicit": true, "score": 0.9045076966285706, "model": "transformer"}
+{"sentence_id": "test-0145", "span": null, "category": "FOOD#PRICES", "sentiment": "positive", "implicit": true, "score": 0.7925511598587036, "model": "transformer"}
+{"sentence_id": "test-0146", "span": [3, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.942182843587247, "model": "transformer"}
+{"sentence_id": "test-0146", "span": [3, 5], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.5823918680451357, "model": "transformer"}
+{"sentence_id": "test-0147", "span": [0, 1], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9996129438282821, "model": "transformer"}
+{"sentence_id": "test-0148", "span": [0, 1], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9919026958133159, "model": "transformer"}
+{"sentence_id": "test-0148", "span": [7, 8], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.995745062198786, "model": "transformer"}
+{"sentence_id": "test-0149", "span": [5, 6], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9856053161528919, "model": "transformer"}
+{"sentence_id": "test-0150", "span": [8, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9981227326514386, "model": "transformer"}
+{"sentence_id": "test-0151", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9978764026806282, "model": "transformer"}
+{"sentence_id": "test-0151", "span": [5, 6], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9989086934471061, "model": "transformer"}
+{"sentence_id": "test-0152", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9795445757902144, "model": "transformer"}
+{"sentence_id": "test-0152", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9944100723454028, "model": "transformer"}
+{"sentence_id": "test-0152", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9741160422029438, "model": "transformer"}
+{"sentence_id": "test-0152", "span": [8, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.880006040028654, "model": "transformer"}
+{"sentence_id": "test-0152", "span": [10, 11], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.5699484562610522, "model": "transformer"}
+{"sentence_id": "test-0153", "span": [2, 3], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.9804407066817333, "model": "transformer"}
+{"sentence_id": "test-0153", "span": [2, 3], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8512144321318971, "model": "transformer"}
+{"sentence_id": "test-0153", "span": [18, 22], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.7917860726796988, "model": "transformer"}
+{"sentence_id": "test-0153", "span": [18, 22], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7075462859933879, "model": "transformer"}
+{"sentence_id": "test-0153", "span": [18, 22], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6537907636762874, "model": "transformer"}
+{"sentence_id": "test-0154", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9925298603571377, "model": "transformer"}
+{"sentence_id": "test-0154", "span": [4, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.98273783465498, "model": "transformer"}
+{"sentence_id": "test-0154", "span": [24, 25], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.5507161123278159, "model": "transformer"}
+{"sentence_id": "test-0154", "span": [24, 25], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.4086217436720929, "model": "transformer"}
+{"sentence_id": "test-0154", "span": [28, 29], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9971638789863846, "model": "transformer"}
+{"sentence_id": "test-0155", "span": [10, 11], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9992705446966248, "model": "transformer"}
+{"sentence_id": "test-0156", "span": [2, 3], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9618863580044348, "model": "transformer"}
+{"sentence_id": "test-0156", "span": [6, 7], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9870465498510974, "model": "transformer"}
+{"sentence_id": "test-0156", "span": [6, 7], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.7405600596670645, "model": "transformer"}
+{"sentence_id": "test-0157", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.99878203214503, "model": "transformer"}
+{"sentence_id": "test-0158", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9951157430018185, "model": "transformer"}
+{"sentence_id": "test-0158", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.979869312529047, "model": "transformer"}
+{"sentence_id": "test-0158", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9989321469540613, "model": "transformer"}
+{"sentence_id": "test-0159", "span": [5, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9982979943634405, "model": "transformer"}
+{"sentence_id": "test-0160", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9991888926539332, "model": "transformer"}
+{"sentence_id": "test-0160", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.8671730756759644, "model": "transformer"}
+{"sentence_id": "test-0161", "span": [10, 11], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.997378009496316, "model": "transformer"}
+{"sentence_id": "test-0162", "span": [2, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9978911167057802, "model": "transformer"}
+{"sentence_id": "test-0163", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9919544279972925, "model": "transformer"}
+{"sentence_id": "test-0163", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "neutral", "implicit": true, "score": 0.9370595812797546, "model": "transformer"}
+{"sentence_id": "test-0164", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9826985001564026, "model": "transformer"}
+{"sentence_id": "test-0165", "span": [1, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9968639467970029, "model": "transformer"}
+{"sentence_id": "test-0166", "span": [0, 1], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9548097612022808, "model": "transformer"}
+{"sentence_id": "test-0166", "span": [2, 5], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.4628051103502173, "model": "transformer"}
+{"sentence_id": "test-0166", "span": [15, 18], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9556982314330824, "model": "transformer"}
+{"sentence_id": "test-0166", "span": [20, 21], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8951037959960289, "model": "transformer"}
+{"sentence_id": "test-0167", "span": [5, 6], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.9890589540614769, "model": "transformer"}
+{"sentence_id": "test-0167", "span": [5, 6], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8046263309651636, "model": "transformer"}
+{"sentence_id": "test-0168", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9909339042140104, "model": "transformer"}
+{"sentence_id": "test-0169", "span": [5, 7], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.9849863656910287, "model": "transformer"}
+{"sentence_id": "test-0169", "span": [5, 7], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6876195837149623, "model": "transformer"}
+{"sentence_id": "test-0169", "span": [9, 10], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9991034288491107, "model": "transformer"}
+{"sentence_id": "test-0170", "span": [3, 4], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7343679319313452, "model": "transformer"}
+{"sentence_id": "test-0170", "span": [3, 4], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.6771685338829414, "model": "transformer"}
+{"sentence_id": "test-0171", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9967854286455093, "model": "transformer"}
+{"sentence_id": "test-0171", "span": [4, 6], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9961877434215438, "model": "transformer"}
+{"sentence_id": "test-0171", "span": [14, 15], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.952188039739859, "model": "transformer"}
+{"sentence_id": "test-0173", "span": [13, 14], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9899379776826436, "model": "transformer"}
+{"sentence_id": "test-0173", "span": [13, 14], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.6325453912102574, "model": "transformer"}
+{"sentence_id": "test-0173", "span": null, "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": true, "score": 0.7670528888702393, "model": "transformer"}
+{"sentence_id": "test-0174", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9979346702929526, "model": "transformer"}
+{"sentence_id": "test-0174", "span": [6, 8], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.99484030823632, "model": "transformer"}
+{"sentence_id": "test-0175", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9491125694041642, "model": "transformer"}
+{"sentence_id": "test-0175", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9351778057090385, "model": "transformer"}
+{"sentence_id": "test-0176", "span": [0, 1], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9700735538315826, "model": "transformer"}
+{"sentence_id": "test-0176", "span": [0, 1], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7609451137916778, "model": "transformer"}
+{"sentence_id": "test-0176", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.915022115027142, "model": "transformer"}
+{"sentence_id": "test-0177", "span": [7, 8], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9943187466797099, "model": "transformer"}
+{"sentence_id": "test-0178", "span": [14, 15], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.8163872565810948, "model": "transformer"}
+{"sentence_id": "test-0178", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.825423002243042, "model": "transformer"}
+{"sentence_id": "test-0179", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9216070968605976, "model": "transformer"}
+{"sentence_id": "test-0179", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6605046925927169, "model": "transformer"}
+{"sentence_id": "test-0180", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9988524699920731, "model": "transformer"}
+{"sentence_id": "test-0180", "span": [4, 5], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9839929161444516, "model": "transformer"}
+{"sentence_id": "test-0181", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6972465430925752, "model": "transformer"}
+{"sentence_id": "test-0181", "span": [11, 12], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.6449253890117959, "model": "transformer"}
+{"sentence_id": "test-0181", "span": [14, 15], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9983268708483415, "model": "transformer"}
+{"sentence_id": "test-0181", "span": [17, 18], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9927392252912597, "model": "transformer"}
+{"sentence_id": "test-0182", "span": [31, 32], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.920021775949003, "model": "transformer"}
+{"sentence_id": "test-0182", "span": [31, 32], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8929327220506522, "model": "transformer"}
+{"sentence_id": "test-0184", "span": [3, 4], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9741237469734543, "model": "transformer"}
+{"sentence_id": "test-0185", "span": [20, 21], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.5323193770802845, "model": "transformer"}
+{"sentence_id": "test-0186", "span": [4, 5], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8752764987769979, "model": "transformer"}
+{"sentence_id": "test-0186", "span": [11, 13], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9339939215251363, "model": "transformer"}
+{"sentence_id": "test-0187", "span": [1, 3], "category": "FOOD#PRICES", "sentiment": "positive", "implicit": false, "score": 0.9768597958154395, "model": "transformer"}
+{"sentence_id": "test-0187", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8849705676393498, "model": "transformer"}
+{"sentence_id": "test-0187", "span": [1, 3], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.6838860758334881, "model": "transformer"}
+{"sentence_id": "test-0188", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9962154502187239, "model": "transformer"}
+{"sentence_id": "test-0189", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.99939504164211, "model": "transformer"}
+{"sentence_id": "test-0190", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9991531899036659, "model": "transformer"}
+{"sentence_id": "test-0190", "span": [4, 5], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9508533733808875, "model": "transformer"}
+{"sentence_id": "test-0191", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8804341942226017, "model": "transformer"}
+{"sentence_id": "test-0191", "span": [12, 13], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.899553269101915, "model": "transformer"}
+{"sentence_id": "test-0191", "span": [18, 19], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9893090536401665, "model": "transformer"}
+{"sentence_id": "test-0191", "span": [24, 25], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9442562670430448, "model": "transformer"}
+{"sentence_id": "test-0192", "span": [4, 5], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.6849872708421856, "model": "transformer"}
+{"sentence_id": "test-0192", "span": [15, 16], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.21303552981942886, "model": "transformer"}
+{"sentence_id": "test-0192", "span": [16, 18], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.32988433648650783, "model": "transformer"}
+{"sentence_id": "test-0193", "span": [2, 3], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9967776413724678, "model": "transformer"}
+{"sentence_id": "test-0194", "span": [2, 3], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9560168564778735, "model": "transformer"}
+{"sentence_id": "test-0195", "span": [15, 17], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6817301008552334, "model": "transformer"}
+{"sentence_id": "test-0195", "span": [22, 25], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.3940933568927889, "model": "transformer"}
+{"sentence_id": "test-0196", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.7673137413492093, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9874272260755674, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [12, 13], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.987984166674174, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [23, 24], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8894127126489835, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [25, 26], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8578637444057335, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [29, 31], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8256671235877988, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [32, 33], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.7866307820371645, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [36, 37], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.5603993842672175, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [38, 40], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8792590962785951, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [41, 42], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6416030865195239, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [43, 44], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8800874126731628, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [45, 47], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9061651912628577, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [48, 49], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6435670391915949, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [50, 52], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.921176987578999, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [53, 56], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9322585318265055, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [59, 60], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.798623361173938, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [61, 62], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6791330794774808, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [63, 65], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9652197313087072, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [66, 67], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8335930131112228, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [68, 69], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8757538204946798, "model": "transformer"}
+{"sentence_id": "test-0197", "span": [70, 71], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.7940654402947018, "model": "transformer"}
+{"sentence_id": "test-0199", "span": [21, 24], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.2547837075443553, "model": "transformer"}
+{"sentence_id": "test-0200", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.998697761011762, "model": "transformer"}
+{"sentence_id": "test-0201", "span": [0, 2], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9611070562183883, "model": "transformer"}
+{"sentence_id": "test-0202", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9968476778878994, "model": "transformer"}
+{"sentence_id": "test-0202", "span": [2, 3], "category": "FOOD#PRICES", "sentiment": "positive", "implicit": false, "score": 0.6728033530474136, "model": "transformer"}
+{"sentence_id": "test-0202", "span": [8, 9], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9985857932129925, "model": "transformer"}
+{"sentence_id": "test-0202", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "positive", "implicit": true, "score": 0.7839413285255432, "model": "transformer"}
+{"sentence_id": "test-0203", "span": [2, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9611878419661224, "model": "transformer"}
+{"sentence_id": "test-0203", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.44514164779840826, "model": "transformer"}
+{"sentence_id": "test-0203", "span": [10, 12], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9994009362505487, "model": "transformer"}
+{"sentence_id": "test-0203", "span": [16, 17], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9981151838712101, "model": "transformer"}
+{"sentence_id": "test-0204", "span": [1, 3], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9810453932891221, "model": "transformer"}
+{"sentence_id": "test-0204", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9024948364599368, "model": "transformer"}
+{"sentence_id": "test-0205", "span": [8, 9], "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": false, "score": 0.8517626557375024, "model": "transformer"}
+{"sentence_id": "test-0205", "span": [8, 9], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.4922124347654844, "model": "transformer"}
+{"sentence_id": "test-0205", "span": [8, 9], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.4385624896988105, "model": "transformer"}
+{"sentence_id": "test-0205", "span": [11, 12], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9595638103746325, "model": "transformer"}
+{"sentence_id": "test-0205", "span": [11, 12], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.7121873826247835, "model": "transformer"}
+{"sentence_id": "test-0205", "span": [16, 17], "category": "FOOD#PRICES", "sentiment": "negative", "implicit": false, "score": 0.9635681386581076, "model": "transformer"}
+{"sentence_id": "test-0205", "span": [16, 17], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.8853121009948772, "model": "transformer"}
+{"sentence_id": "test-0206", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.927052540407324, "model": "transformer"}
+{"sentence_id": "test-0206", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.7419038958831692, "model": "transformer"}
+{"sentence_id": "test-0206", "span": [15, 17], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.03225821849884225, "model": "transformer"}
+{"sentence_id": "test-0206", "span": [18, 19], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9053273513584337, "model": "transformer"}
+{"sentence_id": "test-0206", "span": [18, 19], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.7550911999211607, "model": "transformer"}
+{"sentence_id": "test-0207", "span": [9, 11], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9103062586964974, "model": "transformer"}
+{"sentence_id": "test-0208", "span": [5, 6], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.987617798376192, "model": "transformer"}
+{"sentence_id": "test-0208", "span": [9, 10], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8116910032962394, "model": "transformer"}
+{"sentence_id": "test-0209", "span": [12, 13], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8755531285991403, "model": "transformer"}
+{"sentence_id": "test-0209", "span": [12, 13], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5804450676484585, "model": "transformer"}
+{"sentence_id": "test-0210", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9964197894907478, "model": "transformer"}
+{"sentence_id": "test-0210", "span": [7, 9], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.955516547815396, "model": "transformer"}
+{"sentence_id": "test-0211", "span": [6, 7], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9824484663046888, "model": "transformer"}
+{"sentence_id": "test-0211", "span": [6, 7], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.604732105295966, "model": "transformer"}
+{"sentence_id": "test-0212", "span": [0, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9820260897493256, "model": "transformer"}
+{"sentence_id": "test-0213", "span": [0, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9963399596390765, "model": "transformer"}
+{"sentence_id": "test-0214", "span": [1, 4], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.871245108507388, "model": "transformer"}
+{"sentence_id": "test-0214", "span": [1, 4], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.6333244117637093, "model": "transformer"}
+{"sentence_id": "test-0215", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9585173244743714, "model": "transformer"}
+{"sentence_id": "test-0216", "span": [8, 9], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.888164375214302, "model": "transformer"}
+{"sentence_id": "test-0216", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.8937092423439026, "model": "transformer"}
+{"sentence_id": "test-0217", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.7994390295442955, "model": "transformer"}
+{"sentence_id": "test-0217", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.5831485505279943, "model": "transformer"}
+{"sentence_id": "test-0217", "span": [7, 8], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9963140056905111, "model": "transformer"}
+{"sentence_id": "test-0217", "span": [13, 14], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.8551345561981627, "model": "transformer"}
+{"sentence_id": "test-0218", "span": [2, 3], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9864519292208733, "model": "transformer"}
+{"sentence_id": "test-0219", "span": [10, 11], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9917002073208074, "model": "transformer"}
+{"sentence_id": "test-0219", "span": [10, 11], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.8498998667918478, "model": "transformer"}
+{"sentence_id": "test-0219", "span": [15, 16], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9812431425546286, "model": "transformer"}
+{"sentence_id": "test-0220", "span": [5, 6], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9975360100632713, "model": "transformer"}
+{"sentence_id": "test-0221", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9953189777259297, "model": "transformer"}
+{"sentence_id": "test-0223", "span": [7, 8], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5709331038746086, "model": "transformer"}
+{"sentence_id": "test-0224", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.7222926464507395, "model": "transformer"}
+{"sentence_id": "test-0224", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9636414569330789, "model": "transformer"}
+{"sentence_id": "test-0224", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9636141738492938, "model": "transformer"}
+{"sentence_id": "test-0224", "span": [9, 11], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9886147499123865, "model": "transformer"}
+{"sentence_id": "test-0225", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9565152307392424, "model": "transformer"}
+{"sentence_id": "test-0225", "span": [4, 5], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9518389281852144, "model": "transformer"}
+{"sentence_id": "test-0226", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9982448120310998, "model": "transformer"}
+{"sentence_id": "test-0226", "span": [7, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9972237706403462, "model": "transformer"}
+{"sentence_id": "test-0227", "span": [3, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9979976136661719, "model": "transformer"}
+{"sentence_id": "test-0228", "span": [17, 18], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.990721169622617, "model": "transformer"}
+{"sentence_id": "test-0229", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9946235570966273, "model": "transformer"}
+{"sentence_id": "test-0230", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.8947071708367957, "model": "transformer"}
+{"sentence_id": "test-0230", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.5934198360671132, "model": "transformer"}
+{"sentence_id": "test-0230", "span": [9, 10], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9988952738690031, "model": "transformer"}
+{"sentence_id": "test-0230", "span": [9, 10], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.5160224094960455, "model": "transformer"}
+{"sentence_id": "test-0230", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.7694304585456848, "model": "transformer"}
+{"sentence_id": "test-0231", "span": [6, 7], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9785296192557098, "model": "transformer"}
+{"sentence_id": "test-0231", "span": [6, 7], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.6945558109651273, "model": "transformer"}
+{"sentence_id": "test-0231", "span": [18, 19], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.3205679921749116, "model": "transformer"}
+{"sentence_id": "test-0232", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9982254546009273, "model": "transformer"}
+{"sentence_id": "test-0233", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9979275923448228, "model": "transformer"}
+{"sentence_id": "test-0234", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9954706144269956, "model": "transformer"}
+{"sentence_id": "test-0235", "span": [1, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9948887991500044, "model": "transformer"}
+{"sentence_id": "test-0236", "span": [2, 4], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.9601395003160889, "model": "transformer"}
+{"sentence_id": "test-0236", "span": [2, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8085586021060891, "model": "transformer"}
+{"sentence_id": "test-0236", "span": [11, 12], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.731873028713494, "model": "transformer"}
+{"sentence_id": "test-0236", "span": [11, 12], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.5616330835663916, "model": "transformer"}
+{"sentence_id": "test-0237", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9960081185090139, "model": "transformer"}
+{"sentence_id": "test-0238", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9976467504982907, "model": "transformer"}
+{"sentence_id": "test-0239", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9993665120118536, "model": "transformer"}
+{"sentence_id": "test-0240", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.995167553202144, "model": "transformer"}
+{"sentence_id": "test-0240", "span": [25, 26], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9909596565368446, "model": "transformer"}
+{"sentence_id": "test-0241", "span": [1, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9972339030636554, "model": "transformer"}
+{"sentence_id": "test-0242", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9988735756543292, "model": "transformer"}
+{"sentence_id": "test-0243", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.7957504472846644, "model": "transformer"}
+{"sentence_id": "test-0243", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.7507006101664082, "model": "transformer"}
+{"sentence_id": "test-0243", "span": [33, 34], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9431196714840091, "model": "transformer"}
+{"sentence_id": "test-0243", "span": [35, 36], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9398094248082636, "model": "transformer"}
+{"sentence_id": "test-0243", "span": [35, 36], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.5906673416046324, "model": "transformer"}
+{"sentence_id": "test-0244", "span": [1, 2], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.743135923935796, "model": "transformer"}
+{"sentence_id": "test-0244", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.7201288120488698, "model": "transformer"}
+{"sentence_id": "test-0245", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9808177056480076, "model": "transformer"}
+{"sentence_id": "test-0245", "span": [17, 18], "category": "FOOD#PRICES", "sentiment": "negative", "implicit": false, "score": 0.709128251738278, "model": "transformer"}
+{"sentence_id": "test-0245", "span": [19, 20], "category": "FOOD#PRICES", "sentiment": "negative", "implicit": false, "score": 0.3353736112366974, "model": "transformer"}
+{"sentence_id": "test-0245", "span": [19, 20], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.19632957518685146, "model": "transformer"}
+{"sentence_id": "test-0246", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9565606163074634, "model": "transformer"}
+{"sentence_id": "test-0246", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.8817283367946871, "model": "transformer"}
+{"sentence_id": "test-0246", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": 0.7560026977612893, "model": "transformer"}
+{"sentence_id": "test-0246", "span": [3, 4], "category": "FOOD#PRICES", "sentiment": "negative", "implicit": false, "score": 0.6266651516990009, "model": "transformer"}
+{"sentence_id": "test-0247", "span": [15, 16], "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": false, "score": 0.8108745908441648, "model": "transformer"}
+{"sentence_id": "test-0247", "span": [15, 16], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.8035837061837299, "model": "transformer"}
+{"sentence_id": "test-0247", "span": [15, 16], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "neutral", "implicit": false, "score": 0.541103488392892, "model": "transformer"}
+{"sentence_id": "test-0247", "span": [15, 16], "category": "AMBIENCE#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.5408704310839738, "model": "transformer"}
+{"sentence_id": "test-0248", "span": [13, 14], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7211274185046435, "model": "transformer"}
+{"sentence_id": "test-0248", "span": [13, 14], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6828864607886302, "model": "transformer"}
+{"sentence_id": "test-0248", "span": [15, 18], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8980494888938679, "model": "transformer"}
+{"sentence_id": "test-0248", "span": [15, 18], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7711484006524962, "model": "transformer"}
+{"sentence_id": "test-0249", "span": [8, 9], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6976141681805323, "model": "transformer"}
+{"sentence_id": "test-0249", "span": [8, 9], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.4273279636348768, "model": "transformer"}
+{"sentence_id": "test-0249", "span": [8, 9], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.3875892738278104, "model": "transformer"}
+{"sentence_id": "test-0249", "span": [10, 12], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9278642225389788, "model": "transformer"}
+{"sentence_id": "test-0249", "span": [10, 12], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6374771005015845, "model": "transformer"}
+{"sentence_id": "test-0250", "span": [1, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9942102684855669, "model": "transformer"}
+{"sentence_id": "test-0250", "span": [7, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9933271810665474, "model": "transformer"}
+{"sentence_id": "test-0250", "span": [11, 14], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.48467963830988836, "model": "transformer"}
+{"sentence_id": "test-0251", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.20780610933915966, "model": "transformer"}
+{"sentence_id": "test-0252", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.7234036048952746, "model": "transformer"}
+{"sentence_id": "test-0252", "span": [1, 3], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.509874823430799, "model": "transformer"}
+{"sentence_id": "test-0253", "span": [0, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9928718281854287, "model": "transformer"}
+{"sentence_id": "test-0254", "span": [2, 3], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.357125327955373, "model": "transformer"}
+{"sentence_id": "test-0254", "span": [3, 4], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.2774862371414777, "model": "transformer"}
+{"sentence_id": "test-0255", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9716074570760256, "model": "transformer"}
+{"sentence_id": "test-0255", "span": [7, 8], "category": "FOOD#PRICES", "sentiment": "positive", "implicit": false, "score": 0.6920872047465636, "model": "transformer"}
+{"sentence_id": "test-0256", "span": [2, 4], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9890028160395161, "model": "transformer"}
+{"sentence_id": "test-0257", "span": [16, 17], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.8456600100792855, "model": "transformer"}
+{"sentence_id": "test-0257", "span": [16, 17], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.5681950255369372, "model": "transformer"}
+{"sentence_id": "test-0257", "span": [27, 29], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.6517138401027012, "model": "transformer"}
+{"sentence_id": "test-0258", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9645974268221522, "model": "transformer"}
+{"sentence_id": "test-0258", "span": [9, 11], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9689036276709473, "model": "transformer"}
+{"sentence_id": "test-0258", "span": [27, 28], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9949231869916275, "model": "transformer"}
+{"sentence_id": "test-0259", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9386349600974633, "model": "transformer"}
+{"sentence_id": "test-0259", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6587468273208437, "model": "transformer"}
+{"sentence_id": "test-0260", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9926778653259483, "model": "transformer"}
+{"sentence_id": "test-0261", "span": [1, 3], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.9854913204838596, "model": "transformer"}
+{"sentence_id": "test-0262", "span": [0, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9130201633621837, "model": "transformer"}
+{"sentence_id": "test-0263", "span": [1, 4], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7070425172648243, "model": "transformer"}
+{"sentence_id": "test-0263", "span": [12, 14], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9918118983697468, "model": "transformer"}
+{"sentence_id": "test-0264", "span": [2, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9876735101597092, "model": "transformer"}
+{"sentence_id": "test-0264", "span": [6, 9], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.20831613021253403, "model": "transformer"}
+{"sentence_id": "test-0265", "span": [3, 5], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.553096863398217, "model": "transformer"}
+{"sentence_id": "test-0265", "span": [10, 15], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9300051491798627, "model": "transformer"}
+{"sentence_id": "test-0266", "span": [7, 14], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.7231820809795337, "model": "transformer"}
+{"sentence_id": "test-0267", "span": [2, 3], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9114448990449091, "model": "transformer"}
+{"sentence_id": "test-0268", "span": [2, 3], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9938115449440126, "model": "transformer"}
+{"sentence_id": "test-0268", "span": [2, 3], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.564160987303346, "model": "transformer"}
+{"sentence_id": "test-0268", "span": [4, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9948120703704575, "model": "transformer"}
+{"sentence_id": "test-0268", "span": [8, 9], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9036494296664443, "model": "transformer"}
+{"sentence_id": "test-0268", "span": [10, 13], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9903985787359204, "model": "transformer"}
+{"sentence_id": "test-0268", "span": [16, 17], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.9742683656958491, "model": "transformer"}
+{"sentence_id": "test-0269", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.996809066723273, "model": "transformer"}
+{"sentence_id": "test-0269", "span": [7, 8], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.4414818282306392, "model": "transformer"}
+{"sentence_id": "test-0269", "span": [7, 8], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.41075589808309587, "model": "transformer"}
+{"sentence_id": "test-0271", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.8039801120758057, "model": "transformer"}
+{"sentence_id": "test-0272", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.8361905217170715, "model": "transformer"}
+{"sentence_id": "test-0273", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9937143035831575, "model": "transformer"}
+{"sentence_id": "test-0273", "span": [12, 14], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.4057172660411439, "model": "transformer"}
+{"sentence_id": "test-0273", "span": [23, 24], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9992829045438469, "model": "transformer"}
+{"sentence_id": "test-0274", "span": [4, 6], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9985652444558113, "model": "transformer"}
+{"sentence_id": "test-0275", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.996330861662539, "model": "transformer"}
+{"sentence_id": "test-0275", "span": [1, 2], "category": "FOOD#PRICES", "sentiment": "positive", "implicit": false, "score": 0.9319062745009212, "model": "transformer"}
+{"sentence_id": "test-0275", "span": [4, 5], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.975389864720114, "model": "transformer"}
+{"sentence_id": "test-0275", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "neutral", "implicit": true, "score": 0.968549907207489, "model": "transformer"}
+{"sentence_id": "test-0275", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "positive", "implicit": true, "score": 0.9452009201049805, "model": "transformer"}
+{"sentence_id": "test-0276", "span": [12, 14], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9969965008369712, "model": "transformer"}
+{"sentence_id": "test-0277", "span": [1, 3], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8705629685833003, "model": "transformer"}
+{"sentence_id": "test-0277", "span": [1, 3], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.8208413662863165, "model": "transformer"}
+{"sentence_id": "test-0277", "span": [16, 17], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.8460882770173583, "model": "transformer"}
+{"sentence_id": "test-0277", "span": [16, 17], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5427652750114618, "model": "transformer"}
+{"sentence_id": "test-0278", "span": [3, 7], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": 0.8801468315763366, "model": "transformer"}
+{"sentence_id": "test-0278", "span": [3, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8198943504509835, "model": "transformer"}
+{"sentence_id": "test-0278", "span": [3, 7], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.5309752354401986, "model": "transformer"}
+{"sentence_id": "test-0279", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.978441064327825, "model": "transformer"}
+{"sentence_id": "test-0279", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8059589793514945, "model": "transformer"}
+{"sentence_id": "test-0280", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9944462585083862, "model": "transformer"}
+{"sentence_id": "test-0281", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.22936127917899896, "model": "transformer"}
+{"sentence_id": "test-0281", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.5069192140736511, "model": "transformer"}
+{"sentence_id": "test-0282", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9969896103973213, "model": "transformer"}
+{"sentence_id": "test-0283", "span": [8, 9], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.8869715670746103, "model": "transformer"}
+{"sentence_id": "test-0283", "span": [8, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8667020152631011, "model": "transformer"}
+{"sentence_id": "test-0283", "span": [8, 9], "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": 0.777553456429203, "model": "transformer"}
+{"sentence_id": "test-0283", "span": [10, 13], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.7766414306192502, "model": "transformer"}
+{"sentence_id": "test-0283", "span": [10, 13], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.7376368559346531, "model": "transformer"}
+{"sentence_id": "test-0283", "span": [10, 13], "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": 0.5693006741064437, "model": "transformer"}
+{"sentence_id": "test-0283", "span": null, "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": true, "score": 0.7004154920578003, "model": "transformer"}
+{"sentence_id": "test-0284", "span": [17, 18], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.5422339794772881, "model": "transformer"}
+{"sentence_id": "test-0285", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9952732419617405, "model": "transformer"}
+{"sentence_id": "test-0286", "span": [10, 11], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8704155703091132, "model": "transformer"}
+{"sentence_id": "test-0287", "span": [2, 3], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9993733418174315, "model": "transformer"}
+{"sentence_id": "test-0288", "span": [1, 2], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8274177653099208, "model": "transformer"}
+{"sentence_id": "test-0288", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9937659003134982, "model": "transformer"}
+{"sentence_id": "test-0288", "span": [15, 17], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9072649826714994, "model": "transformer"}
+{"sentence_id": "test-0289", "span": [3, 5], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.8891081225384063, "model": "transformer"}
+{"sentence_id": "test-0289", "span": [3, 5], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6322892140474536, "model": "transformer"}
+{"sentence_id": "test-0290", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.7789841095443251, "model": "transformer"}
+{"sentence_id": "test-0290", "span": [8, 10], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8805828557912818, "model": "transformer"}
+{"sentence_id": "test-0291", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9815640417080118, "model": "transformer"}
+{"sentence_id": "test-0291", "span": [11, 12], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.8368134953339208, "model": "transformer"}
+{"sentence_id": "test-0291", "span": [11, 12], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5712754477293558, "model": "transformer"}
+{"sentence_id": "test-0291", "span": [11, 12], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.48903330544920465, "model": "transformer"}
+{"sentence_id": "test-0292", "span": [6, 8], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.8053260184934317, "model": "transformer"}
+{"sentence_id": "test-0292", "span": [6, 8], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7450603285907249, "model": "transformer"}
+{"sentence_id": "test-0293", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.994238797299289, "model": "transformer"}
+{"sentence_id": "test-0293", "span": [15, 16], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.906676573747653, "model": "transformer"}
+{"sentence_id": "test-0293", "span": [15, 16], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8434688749241133, "model": "transformer"}
+{"sentence_id": "test-0294", "span": [4, 5], "category": "FOOD#PRICES", "sentiment": "negative", "implicit": false, "score": 0.9000626449767921, "model": "transformer"}
+{"sentence_id": "test-0294", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8079468758313055, "model": "transformer"}
+{"sentence_id": "test-0294", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.5987501459589168, "model": "transformer"}
+{"sentence_id": "test-0295", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "neutral", "implicit": true, "score": 0.9633718132972717, "model": "transformer"}
+{"sentence_id": "test-0295", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": true, "score": 0.9262319803237915, "model": "transformer"}
+{"sentence_id": "test-0296", "span": [2, 4], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9607385538580502, "model": "transformer"}
+{"sentence_id": "test-0297", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.966225802898407, "model": "transformer"}
+{"sentence_id": "test-0298", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9990774266069877, "model": "transformer"}
+{"sentence_id": "test-0298", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9987339586090513, "model": "transformer"}
+{"sentence_id": "test-0299", "span": [6, 8], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9918470620565287, "model": "transformer"}
+{"sentence_id": "test-0299", "span": [18, 19], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9781674085434453, "model": "transformer"}
+{"sentence_id": "test-0300", "span": [8, 9], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9982274838346896, "model": "transformer"}
+{"sentence_id": "test-0301", "span": [8, 10], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9923525875891066, "model": "transformer"}
+{"sentence_id": "test-0302", "span": [12, 16], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9493977816983801, "model": "transformer"}
+{"sentence_id": "test-0303", "span": [8, 9], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.9025003104990077, "model": "transformer"}
+{"sentence_id": "test-0303", "span": [8, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.5436299945313507, "model": "transformer"}
+{"sentence_id": "test-0304", "span": [1, 4], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.776161576597211, "model": "transformer"}
+{"sentence_id": "test-0304", "span": [1, 4], "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": 0.5837944225403149, "model": "transformer"}
+{"sentence_id": "test-0304", "span": [9, 10], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.9897381258977944, "model": "transformer"}
+{"sentence_id": "test-0304", "span": [9, 10], "category": "FOOD#STYLE_OPTIONS", "sentiment": "neutral", "implicit": false, "score": 0.8356785539856233, "model": "transformer"}
+{"sentence_id": "test-0305", "span": [2, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9957066717602636, "model": "transformer"}
+{"sentence_id": "test-0306", "span": [1, 4], "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": 0.9735487797387954, "model": "transformer"}
+{"sentence_id": "test-0306", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9675564957602916, "model": "transformer"}
+{"sentence_id": "test-0307", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9920119017985272, "model": "transformer"}
+{"sentence_id": "test-0308", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9988820338931035, "model": "transformer"}
+{"sentence_id": "test-0309", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9994492861842446, "model": "transformer"}
+{"sentence_id": "test-0310", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.961409245973794, "model": "transformer"}
+{"sentence_id": "test-0311", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.7951897574827527, "model": "transformer"}
+{"sentence_id": "test-0312", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.999285694462813, "model": "transformer"}
+{"sentence_id": "test-0313", "span": [5, 6], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9930991291945475, "model": "transformer"}
+{"sentence_id": "test-0314", "span": [19, 20], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9227598531293353, "model": "transformer"}
+{"sentence_id": "test-0314", "span": [19, 20], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.7702335941339484, "model": "transformer"}
+{"sentence_id": "test-0315", "span": [11, 14], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.24447590325962665, "model": "transformer"}
+{"sentence_id": "test-0316", "span": [2, 3], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9988332830409874, "model": "transformer"}
+{"sentence_id": "test-0317", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9311093858978836, "model": "transformer"}
+{"sentence_id": "test-0317", "span": [5, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9963061672799007, "model": "transformer"}
+{"sentence_id": "test-0318", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.8029377104283988, "model": "transformer"}
+{"sentence_id": "test-0318", "span": [4, 5], "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": 0.7392437722049792, "model": "transformer"}
+{"sentence_id": "test-0318", "span": [4, 5], "category": "FOOD#PRICES", "sentiment": "negative", "implicit": false, "score": 0.7176005084464592, "model": "transformer"}
+{"sentence_id": "test-0319", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9993264546128735, "model": "transformer"}
+{"sentence_id": "test-0320", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9925172186684499, "model": "transformer"}
+{"sentence_id": "test-0320", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.7983850523948774, "model": "transformer"}
+{"sentence_id": "test-0320", "span": [6, 7], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.5212424101320394, "model": "transformer"}
+{"sentence_id": "test-0320", "span": [15, 16], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.99821773286628, "model": "transformer"}
+{"sentence_id": "test-0321", "span": [11, 12], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8683288221523071, "model": "transformer"}
+{"sentence_id": "test-0321", "span": [11, 12], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5106770739488695, "model": "transformer"}
+{"sentence_id": "test-0322", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9934368191354679, "model": "transformer"}
+{"sentence_id": "test-0322", "span": [1, 2], "category": "FOOD#PRICES", "sentiment": "positive", "implicit": false, "score": 0.9918395141793326, "model": "transformer"}
+{"sentence_id": "test-0322", "span": null, "category": "FOOD#PRICES", "sentiment": "positive", "implicit": true, "score": 0.9383298754692078, "model": "transformer"}
+{"sentence_id": "test-0322", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "positive", "implicit": true, "score": 0.9374512434005737, "model": "transformer"}
+{"sentence_id": "test-0322", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "neutral", "implicit": true, "score": 0.7231531143188477, "model": "transformer"}
+{"sentence_id": "test-0323", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9991524899761117, "model": "transformer"}
+{"sentence_id": "test-0324", "span": [5, 6], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7996914024137425, "model": "transformer"}
+{"sentence_id": "test-0324", "span": [13, 14], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9946638032091144, "model": "transformer"}
+{"sentence_id": "test-0324", "span": [15, 16], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9987935047323901, "model": "transformer"}
+{"sentence_id": "test-0324", "span": [19, 20], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9624089671577458, "model": "transformer"}
+{"sentence_id": "test-0324", "span": [19, 20], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5876187068222016, "model": "transformer"}
+{"sentence_id": "test-0325", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9983485740248454, "model": "transformer"}
+{"sentence_id": "test-0326", "span": [4, 6], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9808716578442009, "model": "transformer"}
+{"sentence_id": "test-0327", "span": [5, 6], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.9362213237584278, "model": "transformer"}
+{"sentence_id": "test-0327", "span": [5, 6], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8057565811760163, "model": "transformer"}
+{"sentence_id": "test-0327", "span": [5, 6], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "negative", "implicit": false, "score": 0.6716301104165368, "model": "transformer"}
+{"sentence_id": "test-0327", "span": [5, 6], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.6082099194117383, "model": "transformer"}
+{"sentence_id": "test-0328", "span": [8, 9], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.9429647422469429, "model": "transformer"}
+{"sentence_id": "test-0328", "span": [8, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8369232812157463, "model": "transformer"}
+{"sentence_id": "test-0329", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9987785812902814, "model": "transformer"}
+{"sentence_id": "test-0330", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.998761017485613, "model": "transformer"}
+{"sentence_id": "test-0331", "span": [18, 19], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9711819079608262, "model": "transformer"}
+{"sentence_id": "test-0331", "span": [18, 19], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.5037402947973, "model": "transformer"}
+{"sentence_id": "test-0331", "span": [21, 23], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9949351441563081, "model": "transformer"}
+{"sentence_id": "test-0332", "span": [2, 3], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.7394783897229757, "model": "transformer"}
+{"sentence_id": "test-0332", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6891797551666912, "model": "transformer"}
+{"sentence_id": "test-0333", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9739881804456019, "model": "transformer"}
+{"sentence_id": "test-0333", "span": [2, 3], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.5948581003872562, "model": "transformer"}
+{"sentence_id": "test-0334", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9590071764188579, "model": "transformer"}
+{"sentence_id": "test-0334", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": 0.6982233652222192, "model": "transformer"}
+{"sentence_id": "test-0335", "span": [0, 1], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9938983272194903, "model": "transformer"}
+{"sentence_id": "test-0336", "span": [0, 1], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.8656336327475742, "model": "transformer"}
+{"sentence_id": "test-0336", "span": [0, 1], "category": "FOOD#STYLE_OPTIONS", "sentiment": "neutral", "implicit": false, "score": 0.6514304208492945, "model": "transformer"}
+{"sentence_id": "test-0336", "span": [0, 1], "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": 0.5345514299312981, "model": "transformer"}
+{"sentence_id": "test-0337", "span": [1, 3], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.34734269288399844, "model": "transformer"}
+{"sentence_id": "test-0338", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.996644394301768, "model": "transformer"}
+{"sentence_id": "test-0338", "span": [7, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9960510041781561, "model": "transformer"}
+{"sentence_id": "test-0339", "span": [0, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9978098650233136, "model": "transformer"}
+{"sentence_id": "test-0340", "span": [11, 14], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7086167183612879, "model": "transformer"}
+{"sentence_id": "test-0340", "span": [11, 14], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7071359841870795, "model": "transformer"}
+{"sentence_id": "test-0340", "span": [11, 14], "category": "LOCATION#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.5859259708631548, "model": "transformer"}
+{"sentence_id": "test-0341", "span": [5, 6], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9797888638292562, "model": "transformer"}
+{"sentence_id": "test-0341", "span": [5, 6], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.8243632401993395, "model": "transformer"}
+{"sentence_id": "test-0342", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9865278612896162, "model": "transformer"}
+{"sentence_id": "test-0342", "span": [5, 6], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.7592142173598191, "model": "transformer"}
+{"sentence_id": "test-0343", "span": [7, 8], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9854589498296775, "model": "transformer"}
+{"sentence_id": "test-0344", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9970472072455401, "model": "transformer"}
+{"sentence_id": "test-0344", "span": [19, 20], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9992757681320654, "model": "transformer"}
+{"sentence_id": "test-0345", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9965546335507582, "model": "transformer"}
+{"sentence_id": "test-0345", "span": [6, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9977328188437653, "model": "transformer"}
+{"sentence_id": "test-0346", "span": [1, 2], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.9569680188051777, "model": "transformer"}
+{"sentence_id": "test-0346", "span": [1, 2], "category": "FOOD#STYLE_OPTIONS", "sentiment": "neutral", "implicit": false, "score": 0.9492761850687259, "model": "transformer"}
+{"sentence_id": "test-0346", "span": [1, 2], "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": 0.8080977615085416, "model": "transformer"}
+{"sentence_id": "test-0347", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9207332602231943, "model": "transformer"}
+{"sentence_id": "test-0347", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.24750556885345532, "model": "transformer"}
+{"sentence_id": "test-0348", "span": [9, 11], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.7169111964877573, "model": "transformer"}
+{"sentence_id": "test-0349", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9670949498299244, "model": "transformer"}
+{"sentence_id": "test-0349", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9278508229040412, "model": "transformer"}
+{"sentence_id": "test-0350", "span": [1, 3], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9021807790729852, "model": "transformer"}
+{"sentence_id": "test-0350", "span": [1, 3], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7715423001476722, "model": "transformer"}
+{"sentence_id": "test-0350", "span": [8, 9], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9828283654989249, "model": "transformer"}
+{"sentence_id": "test-0351", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9279653578040268, "model": "transformer"}
+{"sentence_id": "test-0351", "span": [9, 13], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9937320624484158, "model": "transformer"}
+{"sentence_id": "test-0352", "span": [0, 1], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9585078558650473, "model": "transformer"}
+{"sentence_id": "test-0352", "span": [0, 1], "category": "DRINKS#QUALITY", "sentiment": "neutral", "implicit": false, "score": 0.5329885264169327, "model": "transformer"}
+{"sentence_id": "test-0353", "span": [3, 4], "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": false, "score": 0.8749951872722406, "model": "transformer"}
+{"sentence_id": "test-0353", "span": [3, 4], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.6694985899923722, "model": "transformer"}
+{"sentence_id": "test-0353", "span": [38, 39], "category": "FOOD#PRICES", "sentiment": "negative", "implicit": false, "score": 0.4679032797538909, "model": "transformer"}
+{"sentence_id": "test-0354", "span": [10, 12], "category": "DRINKS#PRICES", "sentiment": "negative", "implicit": false, "score": 0.8017047873076422, "model": "transformer"}
+{"sentence_id": "test-0354", "span": [10, 12], "category": "FOOD#PRICES", "sentiment": "negative", "implicit": false, "score": 0.7499254981190973, "model": "transformer"}
+{"sentence_id": "test-0355", "span": [8, 11], "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": 0.4218135683294122, "model": "transformer"}
+{"sentence_id": "test-0355", "span": [8, 11], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.3944640027535229, "model": "transformer"}
+{"sentence_id": "test-0356", "span": [15, 16], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.49923826645277103, "model": "transformer"}
+{"sentence_id": "test-0357", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.7886207525243627, "model": "transformer"}
+{"sentence_id": "test-0357", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.5205010737816735, "model": "transformer"}
+{"sentence_id": "test-0357", "span": [16, 17], "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": 0.4843615496650173, "model": "transformer"}
+{"sentence_id": "test-0357", "span": [16, 17], "category": "FOOD#PRICES", "sentiment": "negative", "implicit": false, "score": 0.3906335549354907, "model": "transformer"}
+{"sentence_id": "test-0357", "span": [16, 17], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.2924561453689982, "model": "transformer"}
+{"sentence_id": "test-0358", "span": [1, 2], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.8359953576030783, "model": "transformer"}
+{"sentence_id": "test-0358", "span": [1, 2], "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": 0.6727975646429982, "model": "transformer"}
+{"sentence_id": "test-0358", "span": [1, 2], "category": "FOOD#STYLE_OPTIONS", "sentiment": "neutral", "implicit": false, "score": 0.6005422925259083, "model": "transformer"}
+{"sentence_id": "test-0358", "span": [20, 21], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.37591750173268323, "model": "transformer"}
+{"sentence_id": "test-0359", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.8268473744392395, "model": "transformer"}
+{"sentence_id": "test-0360", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.815099835395813, "model": "transformer"}
+{"sentence_id": "test-0361", "span": [12, 13], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6946714589776661, "model": "transformer"}
+{"sentence_id": "test-0361", "span": [15, 17], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9475866269734468, "model": "transformer"}
+{"sentence_id": "test-0361", "span": [15, 17], "category": "FOOD#PRICES", "sentiment": "positive", "implicit": false, "score": 0.5466716277668269, "model": "transformer"}
+{"sentence_id": "test-0361", "span": [19, 21], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.7764819481390361, "model": "transformer"}
+{"sentence_id": "test-0361", "span": [23, 25], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.4451643443027322, "model": "transformer"}
+{"sentence_id": "test-0362", "span": [6, 7], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9301166521207165, "model": "transformer"}
+{"sentence_id": "test-0362", "span": [6, 7], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8664614563213391, "model": "transformer"}
+{"sentence_id": "test-0362", "span": [6, 7], "category": "LOCATION#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.6437925177737718, "model": "transformer"}
+{"sentence_id": "test-0363", "span": [11, 15], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8985722926689448, "model": "transformer"}
+{"sentence_id": "test-0364", "span": [0, 3], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6688603635174246, "model": "transformer"}
+{"sentence_id": "test-0364", "span": [14, 16], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7349450016161079, "model": "transformer"}
+{"sentence_id": "test-0364", "span": [14, 16], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6395369202596584, "model": "transformer"}
+{"sentence_id": "test-0364", "span": [28, 29], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8647504540944091, "model": "transformer"}
+{"sentence_id": "test-0364", "span": [28, 29], "category": "LOCATION#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.520894930609785, "model": "transformer"}
+{"sentence_id": "test-0364", "span": [32, 33], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9535605435088641, "model": "transformer"}
+{"sentence_id": "test-0364", "span": [34, 35], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5593731655797178, "model": "transformer"}
+{"sentence_id": "test-0365", "span": [8, 9], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7563613552183526, "model": "transformer"}
+{"sentence_id": "test-0365", "span": [8, 9], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7281935076152166, "model": "transformer"}
+{"sentence_id": "test-0365", "span": [17, 20], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7134492300678517, "model": "transformer"}
+{"sentence_id": "test-0365", "span": [17, 20], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5351231406705708, "model": "transformer"}
+{"sentence_id": "test-0366", "span": [7, 9], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9856405976941218, "model": "transformer"}
+{"sentence_id": "test-0367", "span": [14, 16], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.945684752507443, "model": "transformer"}
+{"sentence_id": "test-0367", "span": [24, 27], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9670753542614428, "model": "transformer"}
+{"sentence_id": "test-0367", "span": [28, 31], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9842540738591232, "model": "transformer"}
+{"sentence_id": "test-0367", "span": [32, 35], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6585100705211744, "model": "transformer"}
+{"sentence_id": "test-0367", "span": [36, 38], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9866736699599876, "model": "transformer"}
+{"sentence_id": "test-0367", "span": [42, 44], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6968736657878196, "model": "transformer"}
+{"sentence_id": "test-0367", "span": [46, 48], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.48063519203310534, "model": "transformer"}
+{"sentence_id": "test-0367", "span": [54, 56], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.7723349332580085, "model": "transformer"}
+{"sentence_id": "test-0367", "span": [59, 61], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8252719595727456, "model": "transformer"}
+{"sentence_id": "test-0368", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.490450810962173, "model": "transformer"}
+{"sentence_id": "test-0368", "span": [12, 16], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9883071098010987, "model": "transformer"}
+{"sentence_id": "test-0368", "span": [18, 19], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9566794291301761, "model": "transformer"}
+{"sentence_id": "test-0368", "span": [20, 22], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.994988725840237, "model": "transformer"}
+{"sentence_id": "test-0368", "span": [23, 24], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9160216429101098, "model": "transformer"}
+{"sentence_id": "test-0368", "span": [26, 28], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9775653313275825, "model": "transformer"}
+{"sentence_id": "test-0369", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9965118991029094, "model": "transformer"}
+{"sentence_id": "test-0369", "span": [1, 2], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.6461549448543202, "model": "transformer"}
+{"sentence_id": "test-0370", "span": [4, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9960773261923208, "model": "transformer"}
+{"sentence_id": "test-0370", "span": [10, 14], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9853200731758562, "model": "transformer"}
+{"sentence_id": "test-0370", "span": [16, 18], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9581856054432478, "model": "transformer"}
+{"sentence_id": "test-0372", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8543514273332811, "model": "transformer"}
+{"sentence_id": "test-0372", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.8390182604470553, "model": "transformer"}
+{"sentence_id": "test-0372", "span": [22, 25], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.5729912818669121, "model": "transformer"}
+{"sentence_id": "test-0373", "span": [17, 18], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9886147462774488, "model": "transformer"}
+{"sentence_id": "test-0373", "span": [19, 20], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9844312010384328, "model": "transformer"}
+{"sentence_id": "test-0374", "span": [6, 7], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9075014249908904, "model": "transformer"}
+{"sentence_id": "test-0374", "span": [6, 7], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.807205738742578, "model": "transformer"}
+{"sentence_id": "test-0376", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9627451803245961, "model": "transformer"}
+{"sentence_id": "test-0376", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7528316479780912, "model": "transformer"}
+{"sentence_id": "test-0377", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9870953559875488, "model": "transformer"}
+{"sentence_id": "test-0378", "span": [10, 11], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9554589232243771, "model": "transformer"}
+{"sentence_id": "test-0380", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9797561168670654, "model": "transformer"}
+{"sentence_id": "test-0381", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.8109655976295471, "model": "transformer"}
+{"sentence_id": "test-0382", "span": null, "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": true, "score": 0.7072600722312927, "model": "transformer"}
+{"sentence_id": "test-0383", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9758495688438416, "model": "transformer"}
+{"sentence_id": "test-0384", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9813150168927045, "model": "transformer"}
+{"sentence_id": "test-0384", "span": [9, 10], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.580202034085584, "model": "transformer"}
+{"sentence_id": "test-0385", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9862469434738159, "model": "transformer"}
+{"sentence_id": "test-0386", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9880436062812805, "model": "transformer"}
+{"sentence_id": "test-0387", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.8174315094947815, "model": "transformer"}
+{"sentence_id": "test-0388", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.9297813177108765, "model": "transformer"}
+{"sentence_id": "test-0389", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9779312014579773, "model": "transformer"}
+{"sentence_id": "test-0390", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.8827863931655884, "model": "transformer"}
+{"sentence_id": "test-0391", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9940953254699707, "model": "transformer"}
+{"sentence_id": "test-0392", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9860251496343437, "model": "transformer"}
+{"sentence_id": "test-0393", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9342228174209595, "model": "transformer"}
+{"sentence_id": "test-0394", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.8770583868026733, "model": "transformer"}
+{"sentence_id": "test-0396", "span": null, "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": true, "score": 0.7223478555679321, "model": "transformer"}
+{"sentence_id": "test-0396", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.7123138308525085, "model": "transformer"}
+{"sentence_id": "test-0397", "span": [8, 9], "category": "DRINKS#PRICES", "sentiment": "negative", "implicit": false, "score": 0.9412677001616601, "model": "transformer"}
+{"sentence_id": "test-0397", "span": [8, 9], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": 0.6178117851304137, "model": "transformer"}
+{"sentence_id": "test-0397", "span": [8, 9], "category": "DRINKS#PRICES", "sentiment": "positive", "implicit": false, "score": 0.5559019039870279, "model": "transformer"}
+{"sentence_id": "test-0397", "span": [8, 9], "category": "DRINKS#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.5157178487394596, "model": "transformer"}
+{"sentence_id": "test-0398", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9936210513114929, "model": "transformer"}
+{"sentence_id": "test-0399", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9759913682937622, "model": "transformer"}
+{"sentence_id": "test-0400", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9978041052818298, "model": "transformer"}
+{"sentence_id": "test-0400", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": true, "score": 0.8952683210372925, "model": "transformer"}
+{"sentence_id": "test-0401", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "neutral", "implicit": true, "score": 0.9634888768196106, "model": "transformer"}
+{"sentence_id": "test-0401", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "positive", "implicit": true, "score": 0.9227176308631897, "model": "transformer"}
+{"sentence_id": "test-0402", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9959787130355835, "model": "transformer"}
+{"sentence_id": "test-0403", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.768965482711792, "model": "transformer"}
+{"sentence_id": "test-0404", "span": [8, 10], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.48406071619684354, "model": "transformer"}
+{"sentence_id": "test-0404", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9861940741539001, "model": "transformer"}
+{"sentence_id": "test-0405", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9869404435157776, "model": "transformer"}
+{"sentence_id": "test-0406", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.984733521938324, "model": "transformer"}
+{"sentence_id": "test-0408", "span": [14, 16], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7977858234829789, "model": "transformer"}
+{"sentence_id": "test-0409", "span": [12, 13], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.747477843122045, "model": "transformer"}
+{"sentence_id": "test-0409", "span": [12, 13], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.46007172404533137, "model": "transformer"}
+{"sentence_id": "test-0410", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.994761049747467, "model": "transformer"}
+{"sentence_id": "test-0412", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9897302389144897, "model": "transformer"}
+{"sentence_id": "test-0413", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.7452912330627441, "model": "transformer"}
+{"sentence_id": "test-0414", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9572558403015137, "model": "transformer"}
+{"sentence_id": "test-0417", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9323908686637878, "model": "transformer"}
+{"sentence_id": "test-0418", "span": [19, 20], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9942836208466588, "model": "transformer"}
+{"sentence_id": "test-0418", "span": [21, 22], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9445699630849091, "model": "transformer"}
+{"sentence_id": "test-0418", "span": null, "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9528747200965881, "model": "transformer"}
+{"sentence_id": "test-0419", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": true, "score": 0.9711582660675049, "model": "transformer"}
+{"sentence_id": "test-0419", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "neutral", "implicit": true, "score": 0.939279317855835, "model": "transformer"}
+{"sentence_id": "test-0420", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "neutral", "implicit": true, "score": 0.9861331582069397, "model": "transformer"}
+{"sentence_id": "test-0420", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "positive", "implicit": true, "score": 0.94760662317276, "model": "transformer"}
+{"sentence_id": "test-0421", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.1895509169371863, "model": "transformer"}
+{"sentence_id": "test-0422", "span": [6, 8], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8888010429650315, "model": "transformer"}
+{"sentence_id": "test-0422", "span": [6, 8], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8572042668046187, "model": "transformer"}
+{"sentence_id": "test-0422", "span": [6, 8], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.5107879370812256, "model": "transformer"}
+{"sentence_id": "test-0422", "span": null, "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.7745755910873413, "model": "transformer"}
+{"sentence_id": "test-0423", "span": null, "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": true, "score": 0.7792909145355225, "model": "transformer"}
+{"sentence_id": "test-0425", "span": [12, 13], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.9973959749355288, "model": "transformer"}
+{"sentence_id": "test-0426", "span": null, "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": true, "score": 0.8063390254974365, "model": "transformer"}
+{"sentence_id": "test-0427", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.988902747631073, "model": "transformer"}
+{"sentence_id": "test-0428", "span": null, "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": true, "score": 0.794237494468689, "model": "transformer"}
+{"sentence_id": "test-0429", "span": [0, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.998489579342408, "model": "transformer"}
+{"sentence_id": "test-0430", "span": [7, 8], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6857792647897618, "model": "transformer"}
+{"sentence_id": "test-0430", "span": [7, 8], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.5324596366526286, "model": "transformer"}
+{"sentence_id": "test-0432", "span": [13, 15], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.5812533991599764, "model": "transformer"}
+{"sentence_id": "test-0433", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9481862783432007, "model": "transformer"}
+{"sentence_id": "test-0434", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.8092023730278015, "model": "transformer"}
+{"sentence_id": "test-0436", "span": [14, 15], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.4986117855645773, "model": "transformer"}
+{"sentence_id": "test-0436", "span": [20, 21], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9738094476331511, "model": "transformer"}
+{"sentence_id": "test-0436", "span": [20, 21], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.8522630041353949, "model": "transformer"}
+{"sentence_id": "test-0437", "span": [5, 6], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9043695867088815, "model": "transformer"}
+{"sentence_id": "test-0437", "span": [13, 14], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.8975371508620711, "model": "transformer"}
+{"sentence_id": "test-0439", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9843580722808838, "model": "transformer"}
+{"sentence_id": "test-0441", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.8032427430152893, "model": "transformer"}
+{"sentence_id": "test-0443", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.7067057490348816, "model": "transformer"}
+{"sentence_id": "test-0444", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9853480458259583, "model": "transformer"}
+{"sentence_id": "test-0445", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9952488541603088, "model": "transformer"}
+{"sentence_id": "test-0446", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.9727099537849426, "model": "transformer"}
+{"sentence_id": "test-0447", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9771974682807922, "model": "transformer"}
+{"sentence_id": "test-0448", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9925605654716492, "model": "transformer"}
+{"sentence_id": "test-0449", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.8695229887962341, "model": "transformer"}
+{"sentence_id": "test-0450", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.983007550239563, "model": "transformer"}
+{"sentence_id": "test-0451", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.9170382022857666, "model": "transformer"}
+{"sentence_id": "test-0452", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9868113398551941, "model": "transformer"}
+{"sentence_id": "test-0453", "span": null, "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": true, "score": 0.773963987827301, "model": "transformer"}
+{"sentence_id": "test-0454", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": true, "score": 0.9890995621681213, "model": "transformer"}
+{"sentence_id": "test-0454", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "neutral", "implicit": true, "score": 0.7564314007759094, "model": "transformer"}
+{"sentence_id": "test-0455", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.7231854200363159, "model": "transformer"}
+{"sentence_id": "test-0456", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.971941351890564, "model": "transformer"}
+{"sentence_id": "test-0457", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.8333918452262878, "model": "transformer"}
+{"sentence_id": "test-0457", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.8018967509269714, "model": "transformer"}
+{"sentence_id": "test-0458", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.7744559645652771, "model": "transformer"}
+{"sentence_id": "test-0458", "span": null, "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": true, "score": 0.7141880393028259, "model": "transformer"}
+{"sentence_id": "test-0459", "span": [14, 16], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.983785298113844, "model": "transformer"}
+{"sentence_id": "test-0460", "span": [2, 4], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8237444800117544, "model": "transformer"}
+{"sentence_id": "test-0461", "span": [7, 10], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.7894269423591993, "model": "transformer"}
+{"sentence_id": "test-0461", "span": [7, 10], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.6020755756760963, "model": "transformer"}
+{"sentence_id": "test-0462", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.7765097618103027, "model": "transformer"}
+{"sentence_id": "test-0463", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9940884113311768, "model": "transformer"}
+{"sentence_id": "test-0464", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "neutral", "implicit": true, "score": 0.9837520122528076, "model": "transformer"}
+{"sentence_id": "test-0464", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "positive", "implicit": true, "score": 0.8886892795562744, "model": "transformer"}
+{"sentence_id": "test-0465", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9942092895507812, "model": "transformer"}
+{"sentence_id": "test-0466", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.8097009658813477, "model": "transformer"}
+{"sentence_id": "test-0466", "span": null, "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "negative", "implicit": true, "score": 0.7234457731246948, "model": "transformer"}
+{"sentence_id": "test-0467", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.8608156442642212, "model": "transformer"}
+{"sentence_id": "test-0469", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": true, "score": 0.8815962672233582, "model": "transformer"}
+{"sentence_id": "test-0470", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9717138986012195, "model": "transformer"}
+{"sentence_id": "test-0470", "span": [1, 2], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5562097960646248, "model": "transformer"}
+{"sentence_id": "test-0471", "span": null, "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": true, "score": 0.7409226298332214, "model": "transformer"}
+{"sentence_id": "test-0472", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.991945207118988, "model": "transformer"}
+{"sentence_id": "test-0473", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9056203961372375, "model": "transformer"}
+{"sentence_id": "test-0474", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": true, "score": 0.824804961681366, "model": "transformer"}
+{"sentence_id": "test-0475", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.9761088490486145, "model": "transformer"}
+{"sentence_id": "test-0475", "span": null, "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": true, "score": 0.8184264898300171, "model": "transformer"}
+{"sentence_id": "test-0476", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9975583553314209, "model": "transformer"}
+{"sentence_id": "test-0477", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9903568625450134, "model": "transformer"}
+{"sentence_id": "test-0478", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9982130527496338, "model": "transformer"}
+{"sentence_id": "test-0479", "span": null, "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": true, "score": 0.9681753516197205, "model": "transformer"}
+{"sentence_id": "test-0479", "span": null, "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "negative", "implicit": true, "score": 0.7004228234291077, "model": "transformer"}
+{"sentence_id": "test-0480", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9915915727615356, "model": "transformer"}
+{"sentence_id": "test-0481", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9685806632041931, "model": "transformer"}
+{"sentence_id": "test-0482", "span": [0, 1], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9948972154324984, "model": "transformer"}
+{"sentence_id": "test-0483", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9978256821632385, "model": "transformer"}
+{"sentence_id": "test-0486", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9406104683876038, "model": "transformer"}
+{"sentence_id": "test-0488", "span": [5, 6], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9940973369122652, "model": "transformer"}
+{"sentence_id": "test-0489", "span": [12, 13], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.6441697120379608, "model": "transformer"}
+{"sentence_id": "test-0489", "span": [16, 17], "category": "DRINKS#PRICES", "sentiment": "negative", "implicit": false, "score": 0.5869570364422572, "model": "transformer"}
+{"sentence_id": "test-0489", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.8761287927627563, "model": "transformer"}
+{"sentence_id": "test-0490", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.7231012582778931, "model": "transformer"}
+{"sentence_id": "test-0491", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9977972507476807, "model": "transformer"}
+{"sentence_id": "test-0492", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.8548393845558167, "model": "transformer"}
+{"sentence_id": "test-0493", "span": [34, 35], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9817945465668103, "model": "transformer"}
+{"sentence_id": "test-0494", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.8024768233299255, "model": "transformer"}
+{"sentence_id": "test-0494", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.7429532408714294, "model": "transformer"}
+{"sentence_id": "test-0495", "span": [10, 12], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9945632012030217, "model": "transformer"}
+{"sentence_id": "test-0495", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.8577210307121277, "model": "transformer"}
+{"sentence_id": "test-0497", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9941321015357971, "model": "transformer"}
+{"sentence_id": "test-0498", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9740973711013794, "model": "transformer"}
+{"sentence_id": "test-0499", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.973578691482544, "model": "transformer"}
+{"sentence_id": "test-0500", "span": [0, 1], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9809939448056326, "model": "transformer"}
+{"sentence_id": "test-0500", "span": [8, 9], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9945290388978911, "model": "transformer"}
+{"sentence_id": "test-0501", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.8212032914161682, "model": "transformer"}
+{"sentence_id": "test-0502", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9830676913261414, "model": "transformer"}
+{"sentence_id": "test-0505", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9685766962970206, "model": "transformer"}
+{"sentence_id": "test-0505", "span": [4, 5], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.509489585505392, "model": "transformer"}
+{"sentence_id": "test-0506", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.9509707689285278, "model": "transformer"}
+{"sentence_id": "test-0507", "span": null, "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": true, "score": 0.9694487452507019, "model": "transformer"}
+{"sentence_id": "test-0508", "span": [5, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9961583734675408, "model": "transformer"}
+{"sentence_id": "test-0509", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.7139154672622681, "model": "transformer"}
+{"sentence_id": "test-0510", "span": [8, 9], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9911609074317198, "model": "transformer"}
+{"sentence_id": "test-0511", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": true, "score": 0.9740287065505981, "model": "transformer"}
+{"sentence_id": "test-0512", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "neutral", "implicit": true, "score": 0.9342702627182007, "model": "transformer"}
+{"sentence_id": "test-0512", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": true, "score": 0.887722909450531, "model": "transformer"}
+{"sentence_id": "test-0513", "span": [6, 7], "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": false, "score": 0.9903411335259449, "model": "transformer"}
+{"sentence_id": "test-0513", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.909698068524321, "model": "transformer"}
+{"sentence_id": "test-0514", "span": [22, 23], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9577122900882387, "model": "transformer"}
+{"sentence_id": "test-0516", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.75436931848526, "model": "transformer"}
+{"sentence_id": "test-0517", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9223639965057373, "model": "transformer"}
+{"sentence_id": "test-0518", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.6734739439632769, "model": "transformer"}
+{"sentence_id": "test-0519", "span": [12, 14], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9056060850293086, "model": "transformer"}
+{"sentence_id": "test-0520", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.8287707567214966, "model": "transformer"}
+{"sentence_id": "test-0521", "span": [27, 28], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.5435079210883487, "model": "transformer"}
+{"sentence_id": "test-0521", "span": [27, 28], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.41066175558057694, "model": "transformer"}
+{"sentence_id": "test-0521", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": true, "score": 0.7932279706001282, "model": "transformer"}
+{"sentence_id": "test-0522", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.8528004884719849, "model": "transformer"}
+{"sentence_id": "test-0523", "span": [0, 1], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9990372586421614, "model": "transformer"}
+{"sentence_id": "test-0523", "span": [9, 10], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5146502526292878, "model": "transformer"}
+{"sentence_id": "test-0523", "span": [9, 10], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.4814892316541233, "model": "transformer"}
+{"sentence_id": "test-0523", "span": [9, 10], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.28692141949932193, "model": "transformer"}
+{"sentence_id": "test-0524", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9422325491905212, "model": "transformer"}
+{"sentence_id": "test-0525", "span": [6, 7], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.8555595757323644, "model": "transformer"}
+{"sentence_id": "test-0525", "span": [6, 7], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": 0.5950628329174421, "model": "transformer"}
+{"sentence_id": "test-0525", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.8100566267967224, "model": "transformer"}
+{"sentence_id": "test-0526", "span": [10, 11], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": 0.605788834138302, "model": "transformer"}
+{"sentence_id": "test-0526", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9771996140480042, "model": "transformer"}
+{"sentence_id": "test-0527", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9839754104614258, "model": "transformer"}
+{"sentence_id": "test-0527", "span": null, "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "negative", "implicit": true, "score": 0.8026250600814819, "model": "transformer"}
+{"sentence_id": "test-0528", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9163869619369507, "model": "transformer"}
+{"sentence_id": "test-0529", "span": [5, 6], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.8256533290850925, "model": "transformer"}
+{"sentence_id": "test-0530", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9949288472245712, "model": "transformer"}
+{"sentence_id": "test-0531", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9838430881500244, "model": "transformer"}
+{"sentence_id": "test-0534", "span": null, "category": "FOOD#PRICES", "sentiment": "positive", "implicit": true, "score": 0.9614506363868713, "model": "transformer"}
+{"sentence_id": "test-0535", "span": [16, 17], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9892324833332822, "model": "transformer"}
+{"sentence_id": "test-0536", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9944179058074951, "model": "transformer"}
+{"sentence_id": "test-0537", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9841964840888977, "model": "transformer"}
+{"sentence_id": "test-0540", "span": [7, 8], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": 0.45800080555688183, "model": "transformer"}
+{"sentence_id": "test-0540", "span": [7, 8], "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": 0.39746437800239676, "model": "transformer"}
+{"sentence_id": "test-0540", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.36338218830044866, "model": "transformer"}
+{"sentence_id": "test-0540", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.8135896325111389, "model": "transformer"}
+{"sentence_id": "test-0541", "span": [1, 2], "category": "FOOD#PRICES", "sentiment": "negative", "implicit": false, "score": 0.7381125317439299, "model": "transformer"}
+{"sentence_id": "test-0541", "span": [1, 2], "category": "RESTAURANT#PRICES", "sentiment": "neutral", "implicit": false, "score": 0.4737177178850729, "model": "transformer"}
+{"sentence_id": "test-0541", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "neutral", "implicit": true, "score": 0.8771008849143982, "model": "transformer"}
+{"sentence_id": "test-0541", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": true, "score": 0.8630589842796326, "model": "transformer"}
+{"sentence_id": "test-0541", "span": null, "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "neutral", "implicit": true, "score": 0.813247561454773, "model": "transformer"}
+{"sentence_id": "test-0543", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9368248581886292, "model": "transformer"}
+{"sentence_id": "test-0544", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": true, "score": 0.8541072010993958, "model": "transformer"}
+{"sentence_id": "test-0544", "span": null, "category": "FOOD#PRICES", "sentiment": "negative", "implicit": true, "score": 0.7788988351821899, "model": "transformer"}
+{"sentence_id": "test-0545", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9245388507843018, "model": "transformer"}
+{"sentence_id": "test-0545", "span": null, "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "negative", "implicit": true, "score": 0.8438583016395569, "model": "transformer"}
+{"sentence_id": "test-0546", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9922115802764893, "model": "transformer"}
+{"sentence_id": "test-0547", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9950150847434998, "model": "transformer"}
+{"sentence_id": "test-0548", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.8534196019172668, "model": "transformer"}
+{"sentence_id": "test-0549", "span": null, "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": true, "score": 0.8350067138671875, "model": "transformer"}
+{"sentence_id": "test-0550", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9849896430969238, "model": "transformer"}
+{"sentence_id": "test-0552", "span": [1, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9122227323540244, "model": "transformer"}
+{"sentence_id": "test-0553", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9722785949707031, "model": "transformer"}
+{"sentence_id": "test-0554", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9623128175735474, "model": "transformer"}
+{"sentence_id": "test-0556", "span": [17, 18], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9713160707428727, "model": "transformer"}
+{"sentence_id": "test-0557", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.995333731174469, "model": "transformer"}
+{"sentence_id": "test-0558", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.7873497009277344, "model": "transformer"}
+{"sentence_id": "test-0559", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9941419959068298, "model": "transformer"}
+{"sentence_id": "test-0560", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9968810081481934, "model": "transformer"}
+{"sentence_id": "test-0561", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9681634902954102, "model": "transformer"}
+{"sentence_id": "test-0562", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9972700476646423, "model": "transformer"}
+{"sentence_id": "test-0563", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.9555945992469788, "model": "transformer"}
+{"sentence_id": "test-0564", "span": null, "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": true, "score": 0.7074676156044006, "model": "transformer"}
+{"sentence_id": "test-0565", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9685262441635132, "model": "transformer"}
+{"sentence_id": "test-0566", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9948457479476929, "model": "transformer"}
+{"sentence_id": "test-0567", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9456529021263123, "model": "transformer"}
+{"sentence_id": "test-0568", "span": [3, 4], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9576600076639714, "model": "transformer"}
+{"sentence_id": "test-0568", "span": [3, 4], "category": "LOCATION#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.8678177620178644, "model": "transformer"}
+{"sentence_id": "test-0568", "span": [3, 4], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6286815660990541, "model": "transformer"}
+{"sentence_id": "test-0569", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": true, "score": 0.7724375128746033, "model": "transformer"}
+{"sentence_id": "test-0570", "span": [2, 3], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.983472900549426, "model": "transformer"}
+{"sentence_id": "test-0570", "span": [2, 3], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": 0.592721903083028, "model": "transformer"}
+{"sentence_id": "test-0570", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "negative", "implicit": true, "score": 0.9421611428260803, "model": "transformer"}
+{"sentence_id": "test-0571", "span": [6, 7], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9084139514616183, "model": "transformer"}
+{"sentence_id": "test-0572", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.9877744317054749, "model": "transformer"}
+{"sentence_id": "test-0573", "span": [6, 7], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.14990658113698885, "model": "transformer"}
+{"sentence_id": "test-0573", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": 0.796286940574646, "model": "transformer"}
+{"sentence_id": "test-0574", "span": [9, 11], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.6364566953366086, "model": "transformer"}
+{"sentence_id": "test-0575", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9000141662427374, "model": "transformer"}
+{"sentence_id": "test-0575", "span": [1, 2], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.5759554501088715, "model": "transformer"}
+{"sentence_id": "test-0576", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.9965598749737339, "model": "transformer"}
+{"sentence_id": "test-0576", "span": [1, 2], "category": "FOOD#PRICES", "sentiment": "positive", "implicit": false, "score": 0.9676222958315428, "model": "transformer"}
+{"sentence_id": "test-0576", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": 0.8461112432785605, "model": "transformer"}
+{"sentence_id": "test-0576", "span": [3, 4], "category": "FOOD#PRICES", "sentiment": "positive", "implicit": false, "score": 0.8082855271516678, "model": "transformer"}
+{"sentence_id": "test-0576", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "positive", "implicit": true, "score": 0.9051579236984253, "model": "transformer"}
+{"sentence_id": "test-0576", "span": null, "category": "RESTAURANT#PRICES", "sentiment": "neutral", "implicit": true, "score": 0.8534678220748901, "model": "transformer"}
+{"sentence_id": "test-0576", "span": null, "category": "FOOD#PRICES", "sentiment": "positive", "implicit": true, "score": 0.7921936511993408, "model": "transformer"}
+{"sentence_id": "test-0577", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.999621284898609, "model": "transformer"}
+{"sentence_id": "test-0577", "span": [7, 8], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.9987263430333826, "model": "transformer"}
+{"sentence_id": "test-0578", "span": null, "category": "FOOD#PRICES", "sentiment": "negative", "implicit": true, "score": 0.8438470959663391, "model": "transformer"}
+{"sentence_id": "test-0579", "span": [2, 3], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9553614892308815, "model": "transformer"}
+{"sentence_id": "test-0580", "span": [13, 14], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": 0.9118624789771417, "model": "transformer"}
+{"sentence_id": "test-0581", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": 0.9241175651550293, "model": "transformer"}
+{"sentence_id": "test-0582", "span": [8, 12], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": 0.922380092323948, "model": "transformer"}

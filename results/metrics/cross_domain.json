@@ -1,0 +1,293 @@
+{
+  "description": "Does a model trained on one domain work on the other one without retraining?",
+  "bootstrap": {
+    "Rule-based | test laptop | aspect": {
+      "in_domain": {
+        "f1": 0.7145443572721787,
+        "low": 0.6864161220043573,
+        "high": 0.7416154799515714
+      },
+      "transferred": {
+        "f1": 0.021251475796930343,
+        "low": 0.009111358164822834,
+        "high": 0.03558718861209965
+      },
+      "in_domain - transferred": {
+        "diff": 0.6932928814752484,
+        "low": 0.6622422640409987,
+        "high": 0.7233614152420553,
+        "p_not_better": 0.0
+      },
+      "transferred - in_domain": {
+        "diff": -0.6932928814752484,
+        "low": -0.7233614152420553,
+        "high": -0.6622422640409987,
+        "p_not_better": 1.0
+      }
+    },
+    "Rule-based | test laptop | aspect_sentiment": {
+      "in_domain": {
+        "f1": 0.5565388397246804,
+        "low": 0.5262600948358894,
+        "high": 0.5874955875565616
+      },
+      "transferred": {
+        "f1": 0.16267942583732056,
+        "low": 0.13906565997961445,
+        "high": 0.187539038692106
+      },
+      "in_domain - transferred": {
+        "diff": 0.3938594138873599,
+        "low": 0.35425650088003713,
+        "high": 0.4312112862573199,
+        "p_not_better": 0.0
+      },
+      "transferred - in_domain": {
+        "diff": -0.3938594138873599,
+        "low": -0.4312112862573199,
+        "high": -0.35425650088003713,
+        "p_not_better": 1.0
+      }
+    },
+    "Rule-based | test restaurant | aspect": {
+      "in_domain": {
+        "f1": 0.6208053691275168,
+        "low": 0.5774272920341557,
+        "high": 0.662012853952756
+      },
+      "transferred": {
+        "f1": 0.016129032258064516,
+        "low": 0.0032571965784804428,
+        "high": 0.03164556962025317
+      },
+      "in_domain - transferred": {
+        "diff": 0.6046763368694523,
+        "low": 0.5597267789376621,
+        "high": 0.6452751568594723,
+        "p_not_better": 0.0
+      },
+      "transferred - in_domain": {
+        "diff": -0.6046763368694523,
+        "low": -0.6452751568594723,
+        "high": -0.5597267789376621,
+        "p_not_better": 1.0
+      }
+    },
+    "Rule-based | test restaurant | aspect_sentiment": {
+      "in_domain": {
+        "f1": 0.4619289340101523,
+        "low": 0.42277282905302194,
+        "high": 0.5
+      },
+      "transferred": {
+        "f1": 0.17701863354037267,
+        "low": 0.14610730686419765,
+        "high": 0.2090496069962511
+      },
+      "in_domain - transferred": {
+        "diff": 0.2849103004697796,
+        "low": 0.23922467701885453,
+        "high": 0.32916650980393675,
+        "p_not_better": 0.0
+      },
+      "transferred - in_domain": {
+        "diff": -0.2849103004697796,
+        "low": -0.3291665098039368,
+        "high": -0.23922467701885455,
+        "p_not_better": 1.0
+      }
+    },
+    "CRF + LogReg | test laptop | aspect": {
+      "in_domain": {
+        "f1": 0.7491940683430045,
+        "low": 0.7219211693854485,
+        "high": 0.7737808525295293
+      },
+      "transferred": {
+        "f1": 0.205607476635514,
+        "low": 0.1703022366151701,
+        "high": 0.2416729666319082
+      },
+      "in_domain - transferred": {
+        "diff": 0.5435865917074905,
+        "low": 0.5035362973044537,
+        "high": 0.5820702600205135,
+        "p_not_better": 0.0
+      },
+      "transferred - in_domain": {
+        "diff": -0.5435865917074905,
+        "low": -0.5820702600205135,
+        "high": -0.5035362973044537,
+        "p_not_better": 1.0
+      }
+    },
+    "CRF + LogReg | test laptop | aspect_sentiment": {
+      "in_domain": {
+        "f1": 0.5574771108850458,
+        "low": 0.52876874083227,
+        "high": 0.5851277798832248
+      },
+      "transferred": {
+        "f1": 0.14946070878274267,
+        "low": 0.12307632398753894,
+        "high": 0.17554400355574787
+      },
+      "in_domain - transferred": {
+        "diff": 0.40801640210230317,
+        "low": 0.37335529189597877,
+        "high": 0.44132871066713786,
+        "p_not_better": 0.0
+      },
+      "transferred - in_domain": {
+        "diff": -0.40801640210230317,
+        "low": -0.44132871066713786,
+        "high": -0.37335529189597877,
+        "p_not_better": 1.0
+      }
+    },
+    "CRF + LogReg | test restaurant | aspect": {
+      "in_domain": {
+        "f1": 0.6833797585886723,
+        "low": 0.6399113016838779,
+        "high": 0.7231017707227078
+      },
+      "transferred": {
+        "f1": 0.16715542521994134,
+        "low": 0.12738301240749605,
+        "high": 0.20833626760563378
+      },
+      "in_domain - transferred": {
+        "diff": 0.516224333368731,
+        "low": 0.4705955460856187,
+        "high": 0.5611691229169224,
+        "p_not_better": 0.0
+      },
+      "transferred - in_domain": {
+        "diff": -0.516224333368731,
+        "low": -0.5611691229169224,
+        "high": -0.4705955460856187,
+        "p_not_better": 1.0
+      }
+    },
+    "CRF + LogReg | test restaurant | aspect_sentiment": {
+      "in_domain": {
+        "f1": 0.5287994448299792,
+        "low": 0.4934507896074597,
+        "high": 0.5639923575688439
+      },
+      "transferred": {
+        "f1": 0.15461847389558234,
+        "low": 0.12312851587518157,
+        "high": 0.18822071931683595
+      },
+      "in_domain - transferred": {
+        "diff": 0.37418097093439684,
+        "low": 0.3325511532555698,
+        "high": 0.4157859123444857,
+        "p_not_better": 0.0
+      },
+      "transferred - in_domain": {
+        "diff": -0.37418097093439684,
+        "low": -0.41578591234448575,
+        "high": -0.3325511532555698,
+        "p_not_better": 1.0
+      }
+    },
+    "Transformer | test laptop | aspect": {
+      "in_domain": {
+        "f1": 0.8155940594059405,
+        "low": 0.7910245277269957,
+        "high": 0.8398010884632686
+      },
+      "transferred": {
+        "f1": 0.6885465505693235,
+        "low": 0.6596156009618765,
+        "high": 0.7198507935564994
+      },
+      "in_domain - transferred": {
+        "diff": 0.12704750883661708,
+        "low": 0.09700878806206505,
+        "high": 0.15560696265229804,
+        "p_not_better": 0.0
+      },
+      "transferred - in_domain": {
+        "diff": -0.12704750883661708,
+        "low": -0.15560696265229804,
+        "high": -0.09700878806206507,
+        "p_not_better": 1.0
+      }
+    },
+    "Transformer | test laptop | aspect_sentiment": {
+      "in_domain": {
+        "f1": 0.7091469681397738,
+        "low": 0.6819070891210972,
+        "high": 0.7364103605891315
+      },
+      "transferred": {
+        "f1": 0.5577023498694517,
+        "low": 0.5278014528339028,
+        "high": 0.5882368307824697
+      },
+      "in_domain - transferred": {
+        "diff": 0.15144461827032218,
+        "low": 0.12210502788406484,
+        "high": 0.18011062434182407,
+        "p_not_better": 0.0
+      },
+      "transferred - in_domain": {
+        "diff": -0.15144461827032218,
+        "low": -0.18011062434182407,
+        "high": -0.12210502788406484,
+        "p_not_better": 1.0
+      }
+    },
+    "Transformer | test restaurant | aspect": {
+      "in_domain": {
+        "f1": 0.829736211031175,
+        "low": 0.8016497381868651,
+        "high": 0.855653904391088
+      },
+      "transferred": {
+        "f1": 0.6530612244897959,
+        "low": 0.5982264735350977,
+        "high": 0.6986415872090602
+      },
+      "in_domain - transferred": {
+        "diff": 0.17667498654137914,
+        "low": 0.13017089282773298,
+        "high": 0.2299317005647669,
+        "p_not_better": 0.0
+      },
+      "transferred - in_domain": {
+        "diff": -0.17667498654137914,
+        "low": -0.2299317005647669,
+        "high": -0.130170892827733,
+        "p_not_better": 1.0
+      }
+    },
+    "Transformer | test restaurant | aspect_sentiment": {
+      "in_domain": {
+        "f1": 0.7023878858474083,
+        "low": 0.6714321983490258,
+        "high": 0.7348958584885701
+      },
+      "transferred": {
+        "f1": 0.5534124629080118,
+        "low": 0.5111106860494772,
+        "high": 0.5925361766945926
+      },
+      "in_domain - transferred": {
+        "diff": 0.14897542293939647,
+        "low": 0.10685837255241104,
+        "high": 0.19580962859712203,
+        "p_not_better": 0.0
+      },
+      "transferred - in_domain": {
+        "diff": -0.14897542293939647,
+        "low": -0.19580962859712214,
+        "high": -0.10685837255241105,
+        "p_not_better": 1.0
+      }
+    }
+  }
+}

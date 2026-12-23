@@ -1,0 +1,15 @@
+system,trained_on,tested_on,aspect_f1,aspect_sentiment_f1,gold_aspect_sentiment_macro_f1,implicit_sentence_f1
+Rule-based,laptop,laptop,0.7145,0.5565,0.601,0.6374
+Rule-based,laptop,restaurant,0.0161,0.177,0.5189,0.422
+Rule-based,restaurant,laptop,0.0213,0.1627,0.572,0.3571
+Rule-based,restaurant,restaurant,0.6208,0.4619,0.5018,0.5946
+CRF + LogReg,laptop,laptop,0.7492,0.5575,0.5548,0.5371
+CRF + LogReg,laptop,restaurant,0.1672,0.1546,0.4935,0.277
+CRF + LogReg,restaurant,laptop,0.2056,0.1495,0.4457,0.3187
+CRF + LogReg,restaurant,restaurant,0.6834,0.5288,0.5077,0.5217
+Transformer,laptop,laptop,0.8156,0.7091,0.6651,0.7157
+Transformer,laptop,restaurant,0.6531,0.5534,0.5753,0.5461
+Transformer,restaurant,laptop,0.6885,0.5577,0.6059,0.5616
+Transformer,restaurant,restaurant,0.8297,0.7024,0.6672,0.7556
+Transformer (laptop 6-epoch reference),laptop,laptop,0.8099,0.6799,0.6178,0.6212
+Transformer (laptop 6-epoch reference),laptop,restaurant,0.6698,0.5592,0.5721,0.5223

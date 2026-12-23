@@ -16,7 +16,7 @@ what was done with AI assistance, what was verified and how.
 |---|---|---|
 | Requirements analysis | Read the assignment (gist) and the STRATOS specification; built `docs/requirements_traceability.md` | Student must re-read the official rubric and confirm the mapping |
 | Data validation | Wrote the parser and audits; verified span convention against the official ACOS code and README | Assertions in `tests/test_preprocessing.py`; all statistics computed from the raw files |
-| Code | Generated all modules (`src/`, `models/`, `app.py`, CLIs); no external implementation was copied | 43 pytest tests; smoke tests; inspection of dashboard screenshots |
+| Code | Generated all modules (`src/`, `models/`, `app.py`, CLIs); no external implementation was copied | 49 pytest tests; smoke tests; inspection of dashboard screenshots |
 | Architecture | Proposed the shared-encoder BIO + span-pooled multi-label design, citing Hu et al. (2019) and Cai et al. (2021) for the underlying ideas | Student should be able to explain every component (see `docs/defence_notes.md`) |
 | Experiments | Launched every training / evaluation run; all numbers in `results/` come from these runs | Logs in `checkpoints/*/train_log.json`; no number was typed by hand |
 | Error analysis | Deterministic matching + taxonomy implemented in code. The qualitative notes on 46 sampled Transformer errors were **written by the AI agent** from the gold and predicted tuples; they are labelled *AI-assisted qualitative analysis (human verification pending)* in `results/error_analysis.csv` and in the report | **No human has verified these notes yet**; the student must check them before calling them reviewed |
@@ -52,6 +52,12 @@ what was done with AI assistance, what was verified and how.
   (test ACS F1 0.401 vs 0.343). It is reported as supplementary; the reference was not replaced.
 * While checking, one figure in the report was corrected: sentences with a contrastive connective contain at
   least one Transformer error in 88% of cases (113 sentences), not 89%.
+
+## Second domain (December 2026)
+
+The restaurant extension (code, training runs, analysis, report section 4.5) was also produced with AI assistance at the
+student's request. Laptop results were not re-run or changed. The main ACS F1 (0.600) was recomputed with a separate
+script that does not use the project's metric code, and matched.
 
 ## Unsuccessful / constrained attempts (not hidden)
 

@@ -1,0 +1,11 @@
+{
+  "model": "transformer",
+  "device": "cpu",
+  "latency_ms_median": 42.28508550022525,
+  "latency_ms_p95": 57.18897999995529,
+  "n_sentences": 200,
+  "size_mb": 255.422494,
+  "parameters": 125266213,
+  "training_seconds": 1154.9198458194733,
+  "final_fit_seconds": 1154.9198458194733
+}

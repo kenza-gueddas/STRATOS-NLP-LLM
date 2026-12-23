@@ -32,9 +32,21 @@ best epoch 10, 2,458 s) reaches on test: explicit aspect F1 0.816, implicit-cate
 detection F1 0.716, aspect-sentiment F1 0.709, ACS F1 0.401, gold-aspect macro-F1 0.665. It is **not** the
 reference checkpoint: all other analyses use the 6-epoch model. Single seed; decided after the audit.
 
+## Restaurant model (`checkpoints/restaurant/transformer`)
+
+Same architecture and hyper-parameters, no new tuning, trained on Restaurant-ACOS (1,530 sentences) for up to 12
+epochs with early stopping. Seed 13 (fixed in advance): best epoch 7, 1,155 s, τe = 0.5, τi = 0.7. Test (583
+sentences): explicit aspect F1 0.830, implicit-category F1 0.582, aspect-sentiment F1 0.702, ACS F1 0.600,
+gold-aspect macro-F1 0.667, sentence accuracy 0.413. Three seeds: ACS F1 0.642 ± 0.037 (seed 13 is the lowest; it was
+not replaced after seeing the test scores). All five bootstrapped margins over CRF + LogReg are supported. ECE 0.293
+on test. With τe = 0.5 some spans receive several labels, sometimes with opposite polarities.
+
+Without retraining, explicit aspect F1 falls from 0.830 to 0.653 on restaurants (12-epoch laptop model) and from
+0.816 to 0.689 on laptops (restaurant model): do not use a model outside its own domain without re-evaluation.
+
 ## Intended use
 
-Exploratory analysis of English laptop-review sentences, with a human reviewing the supporting evidence.
+Exploratory analysis of English laptop- or restaurant-review sentences (with the matching model), with a human reviewing the supporting evidence.
 **Not** for autonomous product or business decisions, not a representative market measurement, other domains or languages without re-evaluation, nor for assessing
 individual reviewers.
 

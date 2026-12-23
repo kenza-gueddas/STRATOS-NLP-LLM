@@ -161,6 +161,16 @@ print(f"{ds['n_overlapping_test_sentences']} of {ds['n_test_sentences']} test se
 pd.read_csv(R / "duplicate_sensitivity.csv")""")
 md("## 10. Experiment log (completed and incomplete runs)")
 code("""pd.read_csv(R / "experiment_log.csv")""")
+md("""## 11. Second domain: restaurants
+
+Restaurant-ACOS, same code and same Transformer settings (no new tuning), up to 12 epochs with early stopping.
+Produced by `experiments/run_analysis.py --domain restaurant` and `experiments/cross_domain.py`.""")
+code("""RR = R / "restaurant"; pd.read_csv(RR / "model_comparison.csv")""")
+code("""rs = json.loads((RR / "metrics/significance.json").read_text(encoding="utf-8"))
+pd.DataFrame([{"metric": v, "comparison": k, **r} for v, res in rs["bootstrap"].items() for k, r in res.items() if " - " in k]).round(4)""")
+code("""pd.DataFrame(rs["seeds"]["table"]).round(4)""")
+md("Transfer without retraining. The category labels differ between domains, so only category-free metrics are shown.")
+code("""pd.read_csv(R / "cross_domain.csv")""")
 nb["cells"] = C
 nb.metadata["kernelspec"] = {"name": "python3", "display_name": "Python 3", "language": "python"}
 nbf.write(nb, Path(__file__).resolve().parents[1] / "notebooks" / "analysis.ipynb")

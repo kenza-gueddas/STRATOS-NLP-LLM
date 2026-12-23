@@ -1,0 +1,37 @@
+\subsection{Second domain: restaurants}
+\label{sec:rest}
+To test whether the findings hold outside laptops, the three systems were trained and evaluated on
+Restaurant-ACOS (same repository and commit; 1{,}530 / 171 / 583 sentences, 24.5\% implicit aspects on test, only 12
+categories in training). The Transformer keeps the laptop hyper-parameters with \emph{no new tuning}, for up to 12 epochs with
+early stopping; the baselines re-run their dev grids. One training row has an empty opinion span; its aspect
+triple is valid and is kept.
+
+\begin{table}[t]
+\centering\small
+\caption{Restaurants. Left: official test split (seed 13; ACS over three seeds: $.642\pm.037$). Right: explicit aspect F1 when a system trained on one
+domain is applied to the other without retraining (L = laptop, R = restaurant; laptop Transformer = 12-epoch run).}
+\label{tab:rest}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{lccccc@{\hspace{1.6em}}cccc}
+\toprule
+ & Aspect & Impl.\ cat. & AS & ACS & Gold-asp. & \multicolumn{4}{c}{Transfer, aspect F1 (train$\to$test)} \\
+System & F1 & F1 & F1 & F1 & macro-F1 & L$\to$L & R$\to$L & R$\to$R & L$\to$R \\
+\midrule
+Rule-based & .621 & .383 & .462 & .380 & .502 & .715 & .021 & .621 & .016 \\
+CRF + LogReg & .683 & .423 & .529 & .457 & .508 & .749 & .206 & .683 & .167 \\
+Transformer & \textbf{.830} & \textbf{.582} & \textbf{.702} & \textbf{.600} & \textbf{.667} & \textbf{.816} & \textbf{.689} & \textbf{.830} & \textbf{.653} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{In-domain.} Here all five margins of the Transformer over CRF+LR in the left part of Table~\ref{tab:rest} are supported, including ACS F1 (+0.143,
+[0.103, 0.183]) and implicit-category F1 (+0.159, [0.091, 0.230]). Restaurant scores are higher than laptop
+scores, but the label space is about ten times smaller, so they are not directly comparable. Seed variance is larger than on
+laptops (ACS 0.600, 0.659, 0.667): thresholds are chosen on only 171 dev sentences, and the seed-13 choice
+($\tau_e=0.5$) lets some spans carry several labels. Neutral remains the weak class (6 of 35 recovered). The
+predicted top-3 priorities contain the same three categories as the gold ones ($\rho=0.94$ over 12 categories).
+
+\textbf{Transfer.} Category labels differ between domains, so only category-free metrics are meaningful.
+The baselines depend on domain vocabulary and collapse, while the
+Transformer keeps 79--84\% of its in-domain aspect F1. The loss is still large and supported ($-0.127$ on laptops, $-0.177$ on
+restaurants): a new domain needs its own training data.

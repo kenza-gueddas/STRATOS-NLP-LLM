@@ -1,0 +1,757 @@
+{"sentence_id": "test-0000", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0001", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0002", "span": [3, 4], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0003", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0004", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0004", "span": [7, 8], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0005", "span": [2, 3], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0006", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0007", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0008", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0009", "span": [4, 5], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0009", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0010", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0011", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0012", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0013", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0013", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0014", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0015", "span": [13, 14], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0016", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0016", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0016", "span": null, "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0017", "span": [4, 5], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0018", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0019", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0020", "span": [9, 10], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0020", "span": [12, 13], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0021", "span": [1, 3], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0021", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0022", "span": [3, 4], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0023", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0023", "span": [9, 10], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0023", "span": [12, 13], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0023", "span": [17, 18], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0024", "span": [1, 3], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0024", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0024", "span": [17, 18], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0025", "span": [10, 11], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0026", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0027", "span": [15, 16], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0028", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0029", "span": [16, 17], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0029", "span": [28, 29], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0029", "span": [31, 32], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0030", "span": [3, 4], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0030", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0031", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0031", "span": [6, 7], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0032", "span": [3, 4], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0032", "span": [8, 9], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0033", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0033", "span": [14, 15], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0034", "span": [0, 1], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0034", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0035", "span": [15, 16], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0036", "span": [5, 6], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0037", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0037", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0038", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0039", "span": [6, 7], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0039", "span": [16, 17], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0039", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0040", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0040", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0041", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0042", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0043", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0044", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0044", "span": [12, 13], "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0045", "span": [2, 3], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0045", "span": [10, 11], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0046", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0046", "span": [8, 9], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0047", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0048", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0049", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0050", "span": [0, 1], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0051", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0051", "span": [6, 7], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0051", "span": [10, 11], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0052", "span": [7, 8], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0052", "span": [17, 19], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0053", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0054", "span": [20, 21], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0055", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0056", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0058", "span": [2, 3], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0059", "span": [4, 5], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0059", "span": [7, 8], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0060", "span": [5, 6], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0061", "span": [3, 4], "category": "DRINKS#PRICES", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0061", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0062", "span": [6, 7], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0063", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0064", "span": [7, 8], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0065", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0066", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0067", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0068", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0069", "span": [12, 13], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0069", "span": [15, 16], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0070", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0071", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0072", "span": [1, 2], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0073", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0074", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0075", "span": [2, 3], "category": "AMBIENCE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0075", "span": [7, 8], "category": "FOOD#STYLE_OPTIONS", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0076", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0077", "span": [12, 13], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0077", "span": [17, 18], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0078", "span": [0, 1], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0079", "span": [0, 1], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0080", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0080", "span": [4, 5], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0081", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0081", "span": [10, 11], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0081", "span": [31, 32], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0081", "span": [36, 37], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0082", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0083", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0084", "span": [10, 12], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0085", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0086", "span": [16, 17], "category": "LOCATION#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0086", "span": [20, 21], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0087", "span": [6, 7], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0088", "span": [10, 11], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0089", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0090", "span": [3, 4], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0091", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0091", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0092", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0093", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0094", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0095", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0096", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0097", "span": [14, 15], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0097", "span": [23, 24], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0098", "span": [6, 7], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0099", "span": [9, 10], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0100", "span": [1, 2], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0100", "span": [7, 8], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0100", "span": [10, 12], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0100", "span": [14, 15], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0101", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0102", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0103", "span": [2, 3], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0104", "span": [5, 6], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0105", "span": [8, 9], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0105", "span": [14, 15], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0106", "span": [10, 11], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0106", "span": [18, 19], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0107", "span": [3, 4], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0108", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0109", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0110", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0111", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0111", "span": [6, 7], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0113", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0114", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0115", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0116", "span": [12, 13], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0117", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0118", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0119", "span": [6, 7], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0119", "span": [10, 11], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0120", "span": [3, 4], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0121", "span": [1, 2], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0122", "span": [8, 9], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0123", "span": [8, 9], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0123", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0124", "span": [7, 8], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0125", "span": [13, 14], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0125", "span": [17, 18], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0125", "span": [20, 21], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0125", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0126", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0127", "span": [16, 18], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0128", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0129", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0130", "span": [2, 3], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0132", "span": [7, 8], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0132", "span": [16, 17], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0132", "span": [29, 30], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0133", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0133", "span": [22, 23], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0134", "span": [18, 19], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0135", "span": [1, 2], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0135", "span": [18, 19], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0136", "span": [3, 4], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0136", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0136", "span": [9, 10], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0137", "span": [8, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0137", "span": [9, 10], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0138", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0139", "span": [4, 5], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0140", "span": [1, 2], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0141", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0142", "span": [5, 6], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0142", "span": [8, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0143", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0143", "span": [4, 5], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0143", "span": [8, 9], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0144", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0145", "span": [0, 1], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0146", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0147", "span": [0, 1], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0148", "span": [0, 1], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0148", "span": [7, 8], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0149", "span": [5, 6], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0150", "span": [6, 7], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0150", "span": [8, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0151", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0151", "span": [5, 6], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0152", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0153", "span": [2, 3], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0154", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0154", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0154", "span": [24, 25], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0154", "span": [28, 29], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0155", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0155", "span": [10, 11], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0156", "span": [2, 3], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0156", "span": [6, 7], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0157", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0158", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0158", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0159", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0160", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0161", "span": [10, 11], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0162", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0163", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0164", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0164", "span": [5, 6], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0165", "span": [2, 4], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0166", "span": [20, 21], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0167", "span": [5, 6], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0168", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0169", "span": [1, 2], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0169", "span": [5, 7], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0169", "span": [9, 10], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0170", "span": [3, 4], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0171", "span": [14, 15], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0172", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0173", "span": [13, 14], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0173", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0174", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0174", "span": [6, 8], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0175", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0176", "span": [0, 1], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0176", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0177", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0178", "span": [14, 15], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0178", "span": null, "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0179", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0180", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0180", "span": [4, 5], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0181", "span": [11, 12], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0181", "span": [14, 15], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0181", "span": [17, 18], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0182", "span": [31, 32], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0184", "span": [3, 4], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0185", "span": [7, 8], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0185", "span": [20, 21], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0186", "span": [4, 5], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0186", "span": [12, 13], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0187", "span": [2, 3], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0188", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0189", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0190", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0190", "span": [4, 5], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0191", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0191", "span": [18, 19], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0191", "span": [24, 25], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0192", "span": [17, 18], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0193", "span": [2, 3], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0194", "span": [2, 3], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0195", "span": [16, 17], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0195", "span": null, "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0196", "span": [2, 3], "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0197", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0197", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0197", "span": [12, 13], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0197", "span": [17, 18], "category": "LOCATION#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0197", "span": [23, 24], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0197", "span": [25, 26], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0197", "span": [51, 52], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0197", "span": [55, 56], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0197", "span": [64, 65], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0197", "span": [70, 71], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0198", "span": [4, 5], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0199", "span": [15, 16], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0199", "span": [16, 17], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0199", "span": [23, 24], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0200", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0201", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0202", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0202", "span": [8, 9], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0203", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0203", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0203", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0203", "span": [16, 17], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0204", "span": [1, 3], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0204", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0205", "span": [11, 12], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0205", "span": [16, 17], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0206", "span": [3, 4], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0206", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0206", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0206", "span": [18, 19], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0207", "span": [10, 11], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0208", "span": [9, 10], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0209", "span": [12, 13], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0210", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0210", "span": [8, 9], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0211", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0212", "span": [0, 1], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0212", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0213", "span": [0, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0214", "span": [1, 4], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0215", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0216", "span": [8, 9], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0216", "span": [11, 12], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0216", "span": null, "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0217", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0217", "span": [7, 8], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0217", "span": [13, 14], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0218", "span": [2, 3], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0219", "span": [10, 11], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0219", "span": [15, 16], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0220", "span": [5, 6], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0221", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0222", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0223", "span": [7, 8], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0224", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0224", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0224", "span": [10, 11], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0225", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0225", "span": [4, 5], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0226", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0226", "span": [7, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0227", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0228", "span": [17, 18], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0229", "span": [2, 3], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0230", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0230", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0230", "span": [9, 10], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0231", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0231", "span": [14, 15], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0231", "span": [15, 16], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0231", "span": [18, 19], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0232", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0233", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0234", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0235", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0236", "span": [2, 3], "category": "FOOD#STYLE_OPTIONS", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0237", "span": [1, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0238", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0238", "span": [4, 5], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0239", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0240", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0241", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0242", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0243", "span": [13, 14], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0243", "span": [33, 34], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0244", "span": [1, 2], "category": "FOOD#STYLE_OPTIONS", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0245", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0245", "span": [19, 20], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0245", "span": [36, 37], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0246", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0246", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0247", "span": [0, 1], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0247", "span": [15, 16], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0247", "span": [22, 23], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0248", "span": [10, 11], "category": "LOCATION#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0249", "span": [8, 9], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0250", "span": [8, 9], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0251", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0252", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0253", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0254", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0255", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0256", "span": [2, 4], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0257", "span": [7, 8], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0257", "span": [16, 17], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0257", "span": [27, 29], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0258", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0258", "span": [9, 10], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0258", "span": [10, 11], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0258", "span": [27, 28], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0259", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0260", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0261", "span": [1, 2], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0263", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0263", "span": [12, 13], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0264", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0265", "span": [13, 14], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0266", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0266", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0267", "span": [2, 3], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0268", "span": [2, 3], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0268", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0268", "span": [8, 9], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0268", "span": [16, 17], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0269", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0269", "span": [7, 8], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0270", "span": [15, 16], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0271", "span": [1, 2], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0272", "span": [15, 16], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0273", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0273", "span": [12, 13], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0273", "span": [23, 24], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0274", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0275", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0275", "span": [4, 5], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0276", "span": [13, 14], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0277", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0277", "span": [12, 13], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0278", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0279", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0280", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0281", "span": [3, 4], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0282", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0283", "span": [8, 9], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0284", "span": [11, 12], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0284", "span": [21, 22], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0285", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0286", "span": [10, 11], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0287", "span": [2, 3], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0288", "span": [1, 2], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0288", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0288", "span": [15, 17], "category": "FOOD#PRICES", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0289", "span": [0, 1], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0289", "span": [3, 4], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0290", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0291", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0291", "span": [11, 12], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0292", "span": [6, 7], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0293", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0293", "span": [15, 16], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0294", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0295", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0296", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0296", "span": [3, 4], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0297", "span": [15, 16], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0298", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0298", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0299", "span": [6, 8], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0299", "span": [15, 16], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0300", "span": [8, 9], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0300", "span": [15, 16], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0301", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0302", "span": [13, 14], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0303", "span": [8, 9], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0304", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0304", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0304", "span": [9, 10], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0304", "span": [15, 16], "category": "FOOD#PRICES", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0305", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0306", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0306", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0307", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0308", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0309", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0310", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0311", "span": [3, 4], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0312", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0313", "span": [5, 6], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0314", "span": [19, 20], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0315", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0316", "span": [2, 3], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0316", "span": null, "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0317", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0318", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0319", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0320", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0320", "span": [6, 7], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0320", "span": [15, 16], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0321", "span": [11, 12], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0322", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0323", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0324", "span": [5, 6], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0324", "span": [8, 9], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0324", "span": [13, 14], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0324", "span": [15, 16], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0324", "span": [19, 20], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0325", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0326", "span": [26, 27], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0327", "span": [5, 6], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0327", "span": [35, 36], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0327", "span": [36, 37], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0328", "span": [8, 9], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0329", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0329", "span": [14, 15], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0330", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0331", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0331", "span": [18, 19], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0331", "span": [21, 22], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0331", "span": [22, 23], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0331", "span": [26, 27], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0332", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0333", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0334", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0335", "span": [0, 1], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0336", "span": [0, 1], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0337", "span": [1, 2], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0338", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0339", "span": [0, 1], "category": "AMBIENCE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0339", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0340", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0341", "span": [5, 6], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0341", "span": [7, 8], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0342", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0343", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0344", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0344", "span": [19, 20], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0345", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0345", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0346", "span": [1, 2], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0347", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0348", "span": [9, 10], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0349", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0349", "span": [15, 16], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0350", "span": [2, 3], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0350", "span": [8, 9], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0352", "span": [0, 1], "category": "DRINKS#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0353", "span": [38, 39], "category": "FOOD#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0355", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0356", "span": [15, 16], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0357", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0358", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0359", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0359", "span": [9, 10], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0359", "span": [38, 39], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0360", "span": [12, 13], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0360", "span": [19, 20], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0361", "span": [23, 25], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0362", "span": [6, 7], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0363", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0364", "span": [15, 16], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0364", "span": [32, 33], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0364", "span": [34, 35], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0365", "span": [8, 9], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0366", "span": [7, 8], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0366", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0367", "span": [30, 31], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0367", "span": [42, 43], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0367", "span": [60, 61], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0368", "span": [15, 16], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0369", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0370", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0371", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0372", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0372", "span": [28, 29], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0373", "span": [17, 18], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0373", "span": [19, 20], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0374", "span": [6, 7], "category": "LOCATION#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0375", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0376", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0377", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0378", "span": [10, 11], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0380", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0381", "span": null, "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0382", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0383", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0384", "span": [7, 8], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0387", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0388", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0390", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0392", "span": [2, 3], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0393", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0394", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0395", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0396", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0397", "span": [8, 9], "category": "DRINKS#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0397", "span": [22, 23], "category": "DRINKS#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0398", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0400", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0401", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0402", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0403", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0404", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0406", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0407", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0408", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0409", "span": [12, 13], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0409", "span": [15, 16], "category": "DRINKS#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0409", "span": null, "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0410", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0414", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0416", "span": [9, 10], "category": "DRINKS#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0417", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0418", "span": [21, 22], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0419", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0420", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0423", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0425", "span": [12, 13], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0426", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0427", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0429", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0431", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0432", "span": [13, 15], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0433", "span": [7, 8], "category": "DRINKS#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0433", "span": [17, 18], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0433", "span": null, "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0434", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0435", "span": [8, 9], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0436", "span": [20, 21], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0436", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0437", "span": [5, 6], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0437", "span": [13, 14], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0438", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0439", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0440", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0441", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0443", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0444", "span": [12, 13], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0445", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0446", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0447", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0448", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0449", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0452", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0455", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0456", "span": null, "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0458", "span": [11, 12], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0459", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0460", "span": [2, 3], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0461", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0463", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0466", "span": [16, 17], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0466", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0467", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0467", "span": null, "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0468", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0469", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0470", "span": [1, 2], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0473", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0475", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0476", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0478", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0479", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0480", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0481", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0482", "span": [0, 1], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0483", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0484", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0487", "span": [8, 9], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0487", "span": [24, 25], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0488", "span": [5, 6], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0488", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0489", "span": [12, 13], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0489", "span": [16, 17], "category": "DRINKS#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0490", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0491", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0492", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0493", "span": [29, 30], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0493", "span": [34, 35], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0495", "span": [4, 5], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0495", "span": [10, 11], "category": "DRINKS#STYLE_OPTIONS", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0495", "span": [16, 17], "category": "DRINKS#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0495", "span": null, "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0497", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0498", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0499", "span": [7, 8], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0499", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0500", "span": [0, 1], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0500", "span": [8, 9], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0501", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0502", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0503", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0504", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0505", "span": [4, 5], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0506", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0508", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0510", "span": [8, 9], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0511", "span": [7, 8], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0512", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0513", "span": [6, 7], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0514", "span": [10, 11], "category": "AMBIENCE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0515", "span": [5, 6], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0515", "span": [18, 19], "category": "AMBIENCE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0515", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0517", "span": [10, 11], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0517", "span": [13, 14], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0517", "span": [28, 30], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0517", "span": null, "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0518", "span": [5, 6], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0519", "span": [12, 13], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0519", "span": [13, 14], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0520", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0521", "span": [27, 28], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0522", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0523", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0524", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0525", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0526", "span": [10, 11], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0528", "span": [23, 24], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0529", "span": [5, 6], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0529", "span": [11, 12], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0530", "span": [1, 2], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0530", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0531", "span": [6, 7], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0531", "span": [35, 36], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0531", "span": null, "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0532", "span": [18, 19], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0533", "span": [14, 15], "category": "FOOD#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0533", "span": [23, 24], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0533", "span": null, "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0534", "span": [4, 5], "category": "FOOD#STYLE_OPTIONS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0535", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0536", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0537", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0538", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0539", "span": [23, 24], "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0540", "span": [12, 13], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0541", "span": null, "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0542", "span": [19, 20], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0543", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0544", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0545", "span": [15, 16], "category": "RESTAURANT#MISCELLANEOUS", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0545", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0546", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0548", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0549", "span": [9, 10], "category": "FOOD#STYLE_OPTIONS", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0550", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0552", "span": [1, 2], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0553", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0554", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0555", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0556", "span": [17, 18], "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0558", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0559", "span": null, "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0560", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0561", "span": null, "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0562", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0563", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0564", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0565", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0566", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0567", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0569", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0570", "span": [2, 3], "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0571", "span": [1, 2], "category": "DRINKS#QUALITY", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0571", "span": [6, 7], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0573", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0574", "span": [10, 11], "category": "AMBIENCE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0575", "span": [1, 2], "category": "RESTAURANT#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0576", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0577", "span": [1, 2], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0577", "span": [7, 8], "category": "AMBIENCE#GENERAL", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0578", "span": null, "category": "RESTAURANT#GENERAL", "sentiment": "negative", "implicit": true, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0579", "span": [2, 3], "category": "SERVICE#GENERAL", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0580", "span": [6, 7], "category": "FOOD#QUALITY", "sentiment": "positive", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0580", "span": [13, 14], "category": "SERVICE#GENERAL", "sentiment": "neutral", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0581", "span": [30, 31], "category": "FOOD#QUALITY", "sentiment": "negative", "implicit": false, "score": null, "model": "rule_based"}
+{"sentence_id": "test-0581", "span": null, "category": "SERVICE#GENERAL", "sentiment": "positive", "implicit": true, "score": null, "model": "rule_based"}

@@ -26,17 +26,25 @@ from pathlib import Path
 from typing import Dict, List, Optional
 
 import numpy as np
-import yaml
 
 from models.utils import save_predictions, triples_of
+from src.domains import DOMAINS, domain_config
 from src.evaluation import end_to_end_report, gold_aspect_sentiment_items, sentiment_classification_report
 from src.inference import load_model, model_size_mb
 from src.preprocessing import load_dataset
 
 ROOT = Path(__file__).resolve().parent
-GCFG = yaml.safe_load((ROOT / "configs" / "config.yaml").read_text(encoding="utf-8"))
+GCFG = domain_config("laptop")
 RESULTS = ROOT / GCFG["paths"]["results"]
 CKPT = ROOT / GCFG["paths"]["checkpoints"]
+
+
+def use_domain(domain: str) -> None:
+    """Point the module (dataset files, checkpoints, results) to another domain."""
+    global GCFG, RESULTS, CKPT
+    GCFG = domain_config(domain)
+    RESULTS = ROOT / GCFG["paths"]["results"]
+    CKPT = ROOT / GCFG["paths"]["checkpoints"]
 
 
 def evaluate_model(name: str, split: str, data: Dict, use_implicit: bool = True, tag: Optional[str] = None) -> dict:
@@ -115,6 +123,11 @@ def measure_efficiency(name: str, data: Dict, n: int = 200, warmup: int = 10) ->
             out["final_fit_seconds"] = meta["train_seconds"]
         elif isinstance(meta.get("selected"), dict) and "fit_seconds" in meta["selected"]:
             out["final_fit_seconds"] = meta["selected"]["fit_seconds"]
+        if "search_seconds" in meta:
+            out["tuning_seconds"] = meta["search_seconds"]
+            grid = CKPT / name / "selection.json"
+            if grid.exists():
+                out["tuning_configurations"] = len(json.loads(grid.read_text(encoding="utf-8")))
     path = RESULTS / "metrics" / f"{name}_efficiency.json"
     if path.exists():  # keep the tuning summary recorded by experiments/build_experiment_log.py
         old = json.loads(path.read_text(encoding="utf-8"))
@@ -177,7 +190,9 @@ def main() -> None:
     ap.add_argument("--tag", default=None)
     ap.add_argument("--efficiency", action="store_true")
     ap.add_argument("--compare", action="store_true")
+    ap.add_argument("--domain", choices=DOMAINS, default="laptop")
     args = ap.parse_args()
+    use_domain(args.domain)
     if args.compare:
         compare(args.models, args.split)
         return

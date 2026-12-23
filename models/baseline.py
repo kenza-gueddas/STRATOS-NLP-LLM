@@ -10,8 +10,8 @@
      restricted to the aspect's clause, with negation flipping (3-word scope)
      and intensifier / diminisher scaling.
    * Implicit aspects: category trigger words mined from training sentences
-     with implicit aspects; otherwise a default implicit ``LAPTOP#GENERAL``
-     opinion when no explicit aspect is found but the sentence is polar.
+     with implicit aspects; otherwise a default implicit opinion on the
+     most frequent implicit category (``LAPTOP#GENERAL``) when no explicit aspect is found but the sentence is polar.
 
 2. :class:`TraditionalMLABSA` -- supervised, non-neural pipeline.
    * Linear-chain CRF (sklearn-crfsuite) with lexical/orthographic window
@@ -223,13 +223,13 @@ class RuleBasedABSA:
                 word_n[w] += 1
                 for c in imp:
                     word_cat[w][c] += 1
+        imp_cats = Counter(c for s in train for a, _, c, _ in s.triples if a < 0)
+        self.default_category = imp_cats.most_common(1)[0][0]  # LAPTOP#GENERAL, RESTAURANT#GENERAL
         self.triggers = {}
         for w, cats in word_cat.items():
             c, n = cats.most_common(1)[0]
-            if n >= self.trigger_min_count and n / word_n[w] >= self.trigger_precision and c != "LAPTOP#GENERAL":
+            if n >= self.trigger_min_count and n / word_n[w] >= self.trigger_precision and c != self.default_category:
                 self.triggers[w] = c
-        imp_cats = Counter(c for s in train for a, _, c, _ in s.triples if a < 0)
-        self.default_category = imp_cats.most_common(1)[0][0]
         return self
 
     def _lexicon(self) -> Dict[Tuple[str, ...], str]:

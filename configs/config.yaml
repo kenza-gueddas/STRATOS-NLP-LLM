@@ -6,6 +6,7 @@ data:
   # Pinned revision of https://github.com/NUSTM/ACOS (Cai, Xia & Yu, ACL 2021)
   repo: https://github.com/NUSTM/ACOS
   revision: 45d179a3dcc6a3dedd848d81b16f2552454805fe
+  folder: Laptop-ACOS
   raw_dir: data/raw
   processed_dir: data/processed
   files:
@@ -19,6 +20,23 @@ paths:
   predictions: results/predictions
   checkpoints: checkpoints
   figures: results/figures
+
+# Second domain (same repository and revision). Overrides the `data` and `paths` sections above
+# when a script is run with --domain restaurant. See src/domains.py.
+domains:
+  restaurant:
+    data:
+      folder: Restaurant-ACOS
+      files:
+        train: rest16_quad_train.tsv
+        dev: rest16_quad_dev.tsv
+        test: rest16_quad_test.tsv
+      expected_sizes: {train: 1530, dev: 171, test: 583}
+    paths:
+      results: results/restaurant
+      predictions: results/restaurant/predictions
+      checkpoints: checkpoints/restaurant
+      figures: results/restaurant/figures
 
 evaluation:
   bootstrap_resamples: 2000

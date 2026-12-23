@@ -32,7 +32,7 @@ Option 7, rubric, guidelines) and the STRATOS specification. Refreshed after the
 | Technical report 5–10 pages, required sections, ≥ 10 papers, ≥ 3 ablations, significance tests, ≥ 2 pages error analysis, 100+ errors | `report.pdf` (sources in `report/`) | ✅ |
 | Code structure `data/ models/ src/ notebooks/ configs/ tests/ app.py Dockerfile requirements.txt README.md report.pdf` | repository root (+ `.github/`, `.streamlit/`, `deploy/`, `tools/`, `experiments/`, `docs/`, `results/`) | ✅ |
 | Docstrings, comments, type hints | all modules | ✅ |
-| Unit tests: preprocessing, forward pass, metrics | `tests/` | ✅ (43 passed, see `docs/project_status.md`) |
+| Unit tests: preprocessing, forward pass, metrics | `tests/` | ✅ (49 passed, see `docs/project_status.md`) |
 
 ## C. Rubric (100 points) — evidence
 
@@ -63,6 +63,8 @@ Option 7, rubric, guidelines) and the STRATOS specification. Refreshed after the
 | Confidence threshold analysis (frozen on dev, applied to test) | `src/reliability.py`, `experiments/run_analysis.py` | `results/confidence_analysis.csv`, `results/metrics/operational_threshold.json` |
 | Calibration (optional) | reliability diagram + ECE | `results/metrics/calibration.json` |
 | Business impact of NLP errors (gold vs. predicted ranking) | `reliability.business_impact` | `results/business_impact.csv` |
+
+| Second domain and transfer without retraining | `src/domains.py`, `--domain restaurant`, `experiments/cross_domain.py` | `results/restaurant/`, `results/cross_domain.csv` |
 
 ## E. Audit corrections (December 2026)
 

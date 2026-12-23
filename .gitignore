@@ -16,6 +16,7 @@ checkpoints/
 # Shareable, text-free versions are committed instead:
 #   results/error_analysis_public.csv, results/error_review_index.csv
 results/error_analysis.csv
+results/restaurant/error_analysis.csv
 results/error_review.json
 # predictions are committed: they hold only sentence IDs, word offsets, labels and scores
 # (text is rebuilt from the local dataset at load time, see models/utils.py)

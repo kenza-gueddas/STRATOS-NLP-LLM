@@ -10,18 +10,19 @@ Run: ``python experiments/duplicate_sensitivity.py``
 
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from pathlib import Path
 
 import numpy as np
 import pandas as pd
-import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from models.utils import load_predictions, triples_of  # noqa: E402
+from src.domains import DOMAINS, domain_config  # noqa: E402
 from src.evaluation import bootstrap_ci, end_to_end_report, per_sentence_counts  # noqa: E402
 from src.preprocessing import load_dataset  # noqa: E402
 
@@ -42,7 +43,10 @@ def overlap_mask(train, test) -> np.ndarray:
 
 
 def main() -> None:
-    cfg = yaml.safe_load((ROOT / "configs" / "config.yaml").read_text(encoding="utf-8"))
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--domain", choices=DOMAINS, default="laptop")
+    cfg = domain_config(ap.parse_args().domain)
+    results = ROOT / cfg["paths"]["results"]
     data = load_dataset(ROOT / cfg["data"]["raw_dir"], cfg["data"]["files"])
     train, test = data["train"], data["test"]
     dup = overlap_mask(train, test)
@@ -50,7 +54,7 @@ def main() -> None:
     gold = [s.triples for s in test]
     rows, counts_keep = [], {}
     for name, label in MODELS.items():
-        path = ROOT / "results" / "predictions" / f"{name}_test.jsonl"
+        path = results / "predictions" / f"{name}_test.jsonl"
         if not path.exists():
             continue
         pred = triples_of(load_predictions(path, test))
@@ -72,7 +76,7 @@ def main() -> None:
                 }
             )
     df = pd.DataFrame(rows)
-    df.to_csv(ROOT / "results" / "duplicate_sensitivity.csv", index=False)
+    df.to_csv(results / "duplicate_sensitivity.csv", index=False)
     ci = bootstrap_ci(counts_keep, n_resamples=2000, seed=2024) if counts_keep else {}
     out = {
         "description": "Test sentences whose exact text occurs in train are removed; predictions are re-scored, "
@@ -84,7 +88,7 @@ def main() -> None:
         "n_filtered_test_sentences": int(keep.sum()),
         "acs_f1_bootstrap_on_filtered_subset": ci,
     }
-    (ROOT / "results" / "metrics" / "duplicate_sensitivity.json").write_text(
+    (results / "metrics" / "duplicate_sensitivity.json").write_text(
         json.dumps(out, indent=2), encoding="utf-8"
     )
     print(f"{dup.sum()} of {len(test)} test sentences also occur verbatim in train")

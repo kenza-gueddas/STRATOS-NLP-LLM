@@ -10,7 +10,7 @@ sentence. For category ``a``::
 
 The priority score is the contribution of ``a`` to all aspect mentions that are
 negative in the analysed sample. It is **not** a measure of financial impact,
-causal importance or return on investment, and the sample (Laptop-ACOS review
+causal importance or return on investment, and the sample (ACOS review
 sentences) is not a representative market survey.
 """
 

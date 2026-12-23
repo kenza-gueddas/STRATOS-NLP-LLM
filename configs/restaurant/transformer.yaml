@@ -1,0 +1,4 @@
+# Restaurant domain: exactly the laptop hyper-parameters, no new tuning. Only the maximum number of
+# epochs is higher (12, early stopping on dev), as in the laptop run "long_es12".
+base: configs/transformer.yaml
+epochs: 12

@@ -8,8 +8,10 @@ an explicit-aspect F1 of 0.81, an aspect-sentiment F1 of 0.68 (+0.12 over both b
 bootstrap intervals) and an aspect-category-sentiment (ACS) F1 of $0.351\pm0.008$ over three seeds. Its ACS and
 implicit-category margins over the CRF are not supported, and the rules detect implicit-aspect sentences slightly
 better; a supplementary 10-epoch run reaches an ACS F1 of 0.40 with a supported margin, showing that the reference
-was under-trained. Removing class weighting, aspect conditioning or implicit detection lowers ACS F1. Category
+was under-trained. All three ablated components matter. Category
 attribution and neutral polarity are the main failure modes among 2,874 errors. Priority rankings computed from
 predictions correlate with annotation-based rankings at $\rho=0.75$ for categories but above 0.92 for product
-groups, and better F1 does not imply better rankings.
+groups, and better F1 does not imply better rankings. On a second domain (Restaurant-ACOS), the same recipe reaches an ACS
+F1 of $0.642\pm0.037$ and all five main margins over the CRF are supported; without retraining, the Transformer keeps 79--84\% of its
+aspect F1 across domains while the baselines collapse.
 \end{abstract}

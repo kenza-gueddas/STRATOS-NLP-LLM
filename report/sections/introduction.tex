@@ -9,7 +9,7 @@ individual predictions than in their aggregation: which aspects concentrate nega
 reliable is that picture when it is produced by an imperfect model?
 
 This project implements Option~7 of the course (aspect-based sentiment analysis for product reviews) on the
-Laptop-ACOS benchmark \citep{cai2021acos} and extends it with a transparent decision-support layer,
+Laptop-ACOS benchmark \citep{cai2021acos}, repeats it on restaurant reviews and extends it with a transparent decision-support layer,
 \textsc{Stratos}. Laptop-ACOS is well suited to the five objectives of the option because it annotates
 fine-grained \texttt{ENTITY\#ATTRIBUTE} categories, explicit and \emph{implicit} aspects (about a fifth of
 all opinions have no aspect term, e.g.\ \emph{``way too expensive for what you get''}) and sentences that
@@ -27,7 +27,7 @@ aspect extraction and aspect-level sentiment classification?
 
 \paragraph{Contributions.} (i) A reproducible pipeline with a verified data parser, an explicit metric
 specification and unit tests; (ii) two honest baselines and a Transformer evaluated with paired bootstrap
-confidence intervals, three training seeds and four ablations; (iii) a systematic analysis of
+confidence intervals, three training seeds, four ablations and a second domain; (iii) a systematic analysis of
 \nerrorsall{} genuine test errors; (iv) a \emph{business-impact} analysis that compares priority rankings
 computed from gold annotations and from predictions; (v) a CPU-only Streamlit dashboard with evidence
 traceability. All numbers in this report are produced by the released code (\texttt{results/}).

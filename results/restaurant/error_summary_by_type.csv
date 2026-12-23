@@ -1,0 +1,10 @@
+error_type,rule_based,traditional_ml,transformer
+False-positive aspect,137,75,262
+False-positive implicit aspect,63,56,50
+Incorrect aspect boundary,77,39,30
+Incorrect category,77,59,67
+Incorrect sentiment polarity,89,56,41
+Missed additional label,34,24,20
+Missed explicit aspect,174,214,63
+Missed implicit aspect,88,121,63
+Wrong aspect-sentiment association,8,2,7

@@ -156,6 +156,8 @@ ENTITY_NAMES = {
 ATTRIBUTE_NAMES = {
     "GENERAL": "general",
     "PRICE": "price",
+    "PRICES": "prices",
+    "STYLE_OPTIONS": "style & options",
     "QUALITY": "quality",
     "OPERATION_PERFORMANCE": "performance",
     "DESIGN_FEATURES": "design",

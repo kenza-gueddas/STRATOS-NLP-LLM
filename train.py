@@ -9,6 +9,7 @@ Examples::
     python train.py --config configs/ablations/no_conditioning.yaml
     python train.py --config configs/transformer.yaml --set lr=5e-5 --run-name hp_lr5e-5
     python train.py --config configs/transformer.yaml --smoke              # 10 steps, 1 epoch
+    python train.py --domain restaurant --config configs/restaurant/transformer.yaml
 """
 
 from __future__ import annotations
@@ -19,6 +20,7 @@ from pathlib import Path
 
 import yaml
 
+from src.domains import DOMAINS, domain_config
 from src.preprocessing import load_dataset
 
 ROOT = Path(__file__).resolve().parent
@@ -51,6 +53,7 @@ def main() -> None:
     """Parse arguments and dispatch to the right trainer."""
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--config", required=True)
+    ap.add_argument("--domain", choices=DOMAINS, default="laptop")
     ap.add_argument("--run-name", default=None, help="checkpoint sub-directory (default: model_name)")
     ap.add_argument("--seed", type=int, default=None)
     ap.add_argument("--encoder", default=None, help="override the pretrained encoder id or local path")
@@ -58,10 +61,11 @@ def main() -> None:
     ap.add_argument("--smoke", action="store_true", help="tiny run to check the pipeline end to end")
     args = ap.parse_args()
 
-    gcfg = yaml.safe_load((ROOT / "configs" / "config.yaml").read_text(encoding="utf-8"))
+    gcfg = domain_config(args.domain)
     cfg = load_config(args.config, args.set)
     if args.seed is not None:
         cfg["seed"] = args.seed
+    cfg["domain"] = args.domain
     if args.smoke:
         cfg.update({"epochs": 1, "max_steps": 10, "patience": 1})
     run_name = args.run_name or cfg["model_name"] + ("_smoke" if args.smoke else "")

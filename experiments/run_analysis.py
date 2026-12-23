@@ -11,7 +11,8 @@ Produces, from saved checkpoints and predictions only:
 * ``results/error_analysis.csv`` (+ summary tables);
 * ``results/model_comparison.csv``.
 
-Usage: ``python experiments/run_analysis.py`` (add ``--skip-predict`` to reuse saved predictions).
+Usage: ``python experiments/run_analysis.py`` (add ``--skip-predict`` to reuse saved
+predictions, ``--domain restaurant`` for the second domain; missing ablations are skipped).
 """
 
 from __future__ import annotations
@@ -28,8 +29,10 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
+import evaluate  # noqa: E402
 from evaluate import CKPT, GCFG, RESULTS, compare, evaluate_model  # noqa: E402
 from models.utils import gold_predictions, load_predictions, triples_of  # noqa: E402
+from src.domains import DOMAINS  # noqa: E402
 from src.error_analysis import apply_review, public_error_table, error_table, summarise  # noqa: E402
 from src.evaluation import (  # noqa: E402
     bootstrap_ci,
@@ -59,6 +62,13 @@ ABLATIONS = {
     "Ablation 4: frozen encoder (supplementary)": ("abl_frozen_encoder", None),
 }
 PRECISION_TARGET = 0.70
+
+
+def use_domain(domain: str) -> None:
+    """Run the whole analysis on another domain (its own checkpoints and results directory)."""
+    global CKPT, GCFG, RESULTS
+    evaluate.use_domain(domain)
+    CKPT, GCFG, RESULTS = evaluate.CKPT, evaluate.GCFG, evaluate.RESULTS
 
 
 def preds_path(name: str, split: str, tag: str | None = None) -> Path:
@@ -96,7 +106,7 @@ def run_error_analysis(test, train, P) -> None:
         [error_table(test, P[n], n, train_cats) for n in ["transformer", "traditional_ml", "rule_based"]],
         ignore_index=True,
     )
-    review_path = ROOT / "results" / "error_review.json"
+    review_path = RESULTS / "error_review.json"
     if review_path.exists():  # AI-assisted qualitative notes, keyed by (model, error_id)
         err = apply_review(err, json.loads(review_path.read_text(encoding="utf-8"))["notes"])
     # full table with sentences, spans and notes: kept locally (git-ignored, dataset licence unresolved)
@@ -115,7 +125,13 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--skip-predict", action="store_true")
     ap.add_argument("--resamples", type=int, default=GCFG["evaluation"]["bootstrap_resamples"])
+    ap.add_argument("--domain", choices=DOMAINS, default="laptop")
+    ap.add_argument("--errors-only", action="store_true", help="regenerate only the error analysis")
     args = ap.parse_args()
+    use_domain(args.domain)
+    if args.errors_only:
+        main_errors_only()
+        return
     data = load_dataset(ROOT / GCFG["data"]["raw_dir"], GCFG["data"]["files"])
     test, dev, train = data["test"], data["dev"], data["train"]
     available = {d.name for d in CKPT.iterdir() if (d / "stratos_meta.json").exists()}
@@ -355,7 +371,4 @@ def main_errors_only() -> None:
 
 
 if __name__ == "__main__":
-    if "--errors-only" in sys.argv:
-        main_errors_only()
-    else:
-        main()
+    main()

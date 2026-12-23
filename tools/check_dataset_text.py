@@ -1,4 +1,4 @@
-"""Fail if a shareable file quotes a Laptop-ACOS sentence verbatim.
+"""Fail if a shareable file quotes a Laptop-ACOS or Restaurant-ACOS sentence verbatim.
 
 The ACOS licence is unresolved, so dataset text must not be committed (see docs/data_card.md).
 The check compares every file (or, with ``--tracked-only``, every Git-tracked file) with the
@@ -16,16 +16,20 @@ import subprocess
 import sys
 from pathlib import Path
 
-import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
+from src.domains import DOMAINS, domain_config  # noqa: E402
 from src.preprocessing import load_dataset  # noqa: E402
 
 BINARY = {".png", ".jpg", ".pdf", ".pt", ".woff2", ".pyc", ".zip", ".gif", ".ico"}
 #: local-only by design (git-ignored); see .gitignore
-LOCAL_ONLY = {"results/error_analysis.csv", "results/error_review.json"}
+LOCAL_ONLY = {
+    "results/error_analysis.csv",
+    "results/error_review.json",
+    "results/restaurant/error_analysis.csv",
+}
 SKIP_DIRS = ("data/raw/", "data/processed/", "checkpoints/", ".git/", "logs/", ".venv/", "venv/")
 
 
@@ -48,13 +52,13 @@ def main() -> int:
     ap.add_argument("--tracked-only", action="store_true", help="scan only files tracked by Git")
     ap.add_argument("--min-words", type=int, default=6)
     args = ap.parse_args()
-    cfg = yaml.safe_load((ROOT / "configs" / "config.yaml").read_text(encoding="utf-8"))
     try:
-        data = load_dataset(ROOT / cfg["data"]["raw_dir"], cfg["data"]["files"])
+        cfgs = [domain_config(d) for d in DOMAINS]
+        data = [load_dataset(ROOT / c["data"]["raw_dir"], c["data"]["files"]) for c in cfgs]
     except FileNotFoundError:
         print("Dataset not found: run python data/scripts/download_data.py first.")
         return 2
-    sentences = {s.text for split in data.values() for s in split if len(s.tokens) >= args.min_words}
+    sentences = {s.text for d in data for split in d.values() for s in split if len(s.tokens) >= args.min_words}
     leaks = []
     for name in candidate_files(args.tracked_only):
         text = (ROOT / name).read_text(encoding="utf-8", errors="ignore")

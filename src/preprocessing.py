@@ -1,4 +1,4 @@
-"""Parsing and projection of the Laptop-ACOS dataset.
+"""Parsing and projection of the ACOS datasets (Laptop-ACOS and Restaurant-ACOS).
 
 The official ACOS files contain one sentence per line followed by tab-separated
 quadruples ``"a_start,a_end CATEGORY sentiment o_start,o_end"`` where:
@@ -102,6 +102,8 @@ def parse_line(line: str, sid: str) -> Sentence:
             raise ValueError(f"{sid}: malformed quadruple {raw!r}")
         aspect, category, senti, opinion = fields
         a_span, o_span = _parse_span(aspect), _parse_span(opinion)
+        if o_span[0] == o_span[1]:  # empty opinion span (one Restaurant-ACOS training row): no opinion words
+            o_span = IMPLICIT_SPAN
         for span in (a_span, o_span):
             if span != IMPLICIT_SPAN and not 0 <= span[0] < span[1] <= len(tokens):
                 raise ValueError(f"{sid}: span {span} out of bounds ({len(tokens)} tokens)")

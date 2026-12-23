@@ -115,8 +115,27 @@ collapse in train / dev / test), distinct categories or polarities on the same s
 (55 / 9 / 13 aspect candidates carry more than one polarity). The same rules are applied to gold
 annotations and predictions. Opinion spans are only used for analysis and for the rule-based lexicon.
 
+## Second domain: Restaurant-ACOS
+
+Same repository, pinned revision, format and unresolved licence as Laptop-ACOS; files
+`data/Restaurant-ACOS/rest16_quad_{train,dev,test}.tsv`, official splits unchanged.
+
+| Split | Sentences | Quadruples | Projected triples | Implicit-aspect triples | Neg / Neu / Pos |
+|---|---:|---:|---:|---:|---:|
+| Train | 1,530 | 2,484 | 2,240 | 570 (25.4%) | 673 / 84 / 1,483 |
+| Dev | 171 | 261 | 242 | 58 (24.0%) | 64 / 11 / 167 |
+| Test | 583 | 916 | 853 | 209 (24.5%) | 204 / 41 / 608 |
+
+* 12 categories and 34 joint `CATEGORY|sentiment` labels in train; the dev split has one unseen category
+  (`FOOD#GENERAL`), the test split none.
+* One training row (`train-0450`) has an **empty opinion span** (`3,3`). Its aspect, category and sentiment are valid,
+  so the row is kept and the opinion is treated as not lexicalised. Empty *aspect* spans still raise an error.
+* 3 of 583 test sentences also occur verbatim in train; removing them changes every main metric by at most 0.004
+  (`results/restaurant/duplicate_sensitivity.csv`).
+* `results/restaurant/error_analysis.csv` quotes sentences and is git-ignored, like its laptop counterpart.
+
 ## Known limitations
 
-Single domain (laptops, Amazon), English only, sentence level (no review-level or product metadata: no
+Two domains (laptops, restaurants), English only, sentence level (no review-level or product metadata: no
 brand, product id, date or rating), class imbalance (neutral, rare categories), annotation subjectivity for
 category and implicit aspects.

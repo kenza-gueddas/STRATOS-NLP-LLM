@@ -35,7 +35,7 @@ _SENT_SPLIT = re.compile(r"(?<=[.!?])\s+|\n+")
 
 
 def normalise_text(text: str) -> List[str]:
-    """Tokenise like Laptop-ACOS: lower-case, every punctuation mark is a token.
+    """Tokenise like the ACOS files: lower-case, every punctuation mark is a token.
 
     ``"I don't like it!"`` -> ``["i", "don", "'", "t", "like", "it", "!"]``.
     """
