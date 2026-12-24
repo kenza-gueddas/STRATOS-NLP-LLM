@@ -51,7 +51,7 @@ Option 7, rubric, guidelines) and the STRATOS specification. Refreshed after the
 | Demo (functionality / UI) | 6 | `app.py`, screenshots |
 | Presentation | 4 | to be prepared by the student |
 | README / comments | 5 | `README.md`, docstrings |
-| Docker / ease of use | 5 | `Dockerfile`, `.dockerignore`, `deploy/docker-compose.yml`, CI Docker job (not built yet, see status) |
+| Docker / ease of use | 5 | `Dockerfile`, `.dockerignore`, `deploy/docker-compose.yml`, CI Docker job (builds and starts on every push), online demo |
 
 ## D. STRATOS extensions
 
@@ -74,7 +74,7 @@ Option 7, rubric, guidelines) and the STRATOS specification. Refreshed after the
 | A2 | Qualitative notes called "manually reviewed" | relabelled *AI-assisted qualitative analysis (human verification pending)* in code, report, docs | grep: no "manually reviewed" left | ✅ (human check pending) |
 | A3 | "Best on every quality metric" | reworded in report (results, abstract, conclusion), README, model card, dashboard caption | rule-based leads implicit sentence detection (0.637 vs 0.621); 2 Transformer–CRF gaps unsupported | ✅ |
 | A4 | Text-bearing artefacts not excluded | text-free prediction files; full error table and notes git-ignored; public text-free copies; leak check in CI; EDA notebook hides text | `tools/check_dataset_text.py`: no leak in shareable files | ✅ (licence itself unresolved) |
-| A5 | `import resource` breaks Windows | `src/platform_utils.py` (resource → psutil → None) | `tests/test_platform.py` (simulated Windows); CI on `windows-latest` not yet run | ⚠️ |
+| A5 | `import resource` breaks Windows | `src/platform_utils.py` (resource → psutil → None) | `tests/test_platform.py` (simulated Windows); CI on `windows-latest` passes | ✅ |
 | A6 | Tuning transparency | `results/experiment_log.csv`; final-run vs tuning time in table and report; one supplementary 12-epoch early-stopping run | `results/metrics/longer_training.json` (test ACS F1 0.401, supported +0.078 over CRF) | ✅ |
 | A7 | Train/test duplicates | `experiments/duplicate_sensitivity.py` (6 sentences; max change 0.009) | `results/duplicate_sensitivity.csv` | ✅ |
 | A8 | Consistency (encoder, calibration, no market/decision claims) | README, cards, report, app | manual pass | ✅ |

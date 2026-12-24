@@ -47,8 +47,8 @@ and, locally only, `results/error_analysis.csv`, `results/error_review.json`.
 
 ## Still blocked or pending
 
-* Docker image never built (Docker Hub unreachable in the development sandbox); the CI job will build it.
-* CI never run (needs a push to GitHub); Windows behaviour is tested only by simulation until then.
+* Resolved after the first push: the Docker image is built and started by CI.
+* Resolved after the first push: CI passes on Ubuntu and Windows.
 * Dataset licence unresolved; the ~10 test sentences quoted in the report need the instructor's or authors' OK.
 * The 46 AI-assisted error notes have not been verified by a human.
 * The longer training schedule has one seed only, and the ablations, reliability and business analyses were not

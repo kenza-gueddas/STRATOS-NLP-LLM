@@ -49,7 +49,7 @@ what was done with AI assistance, what was verified and how.
 * **Transparency.** Final-run training time and tuning time are reported separately; an experiment log lists
   completed and incomplete runs; a duplicate-split sensitivity analysis was added. One longer training run
   (12 epochs max, early stopping on dev) was executed: it showed the 6-epoch reference was under-trained
-  (test ACS F1 0.401 vs 0.343). It is reported as supplementary; the reference was not replaced.
+  (test ACS F1 0.401 vs 0.342). It is reported as supplementary; the reference was not replaced.
 * While checking, one figure in the report was corrected: sentences with a contrastive connective contain at
   least one Transformer error in 88% of cases (113 sentences), not 89%.
 

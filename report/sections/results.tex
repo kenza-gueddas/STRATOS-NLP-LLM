@@ -31,8 +31,8 @@ Implicit aspect (category) F1 & .206 & .343 & \textbf{.406} \\
 Implicit sentence detection F1 & \textbf{.637} & .537 & .621 \\
 Gold-aspect sentiment accuracy & .753 & .753 & \textbf{.863} \\
 Gold-aspect sentiment macro-F1 & .601 & .555 & \textbf{.618} \\
-End-to-end aspect-sentiment F1 & .557 & .558 & \textbf{.680} \\
-End-to-end aspect-category-sentiment (ACS) F1 & .242 & .323 & \textbf{.343} \\
+End-to-end aspect-sentiment F1 & .557 & .557 & \textbf{.680} \\
+End-to-end aspect-category-sentiment (ACS) F1 & .242 & .323 & \textbf{.342} \\
 \quad explicit / implicit ACS F1 & .257 / .174 & .324 / .319 & \textbf{.337} / \textbf{.370} \\
 End-to-end sentence accuracy & .185 & .200 & \textbf{.262} \\
 \midrule
@@ -60,7 +60,7 @@ failure of every model.
 
 \textbf{Training variance.} Three seeds of the reference configuration give a test ACS F1 of
 $0.351\pm0.008$ (mean $\pm$ s.d.), explicit aspect F1 $0.809\pm0.006$ and aspect-sentiment F1 $0.687\pm0.008$.
-The seed-13 model used everywhere else (0.343) is the weakest of the three, so the comparison above is, if
+The seed-13 model used everywhere else (0.342) is the weakest of the three, so the comparison above is, if
 anything, conservative. Seed variance is of the same order as the Transformer--CRF gap on ACS F1, which
 confirms that this particular gap should not be over-interpreted.
 
@@ -74,7 +74,7 @@ uses the 6-epoch reference.
 
 \textbf{Train--test duplicates (supplementary).} Six test sentences also occur verbatim in training. Re-scoring
 without them (no retraining) changes every main metric of every system by at most 0.009 and leaves the ordering
-unchanged (Transformer ACS F1 0.343 $\rightarrow$ 0.341). Near-duplicates were not checked.
+unchanged (Transformer ACS F1 0.342 $\rightarrow$ 0.341). Near-duplicates were not checked.
 
 \textbf{RQ2 --- implicit aspects and multiple opinions.} The Transformer has the highest implicit-category F1
 (0.41; supported against the rules, not against the CRF) and its ACS F1 on implicit triples (0.37) is even slightly higher than
@@ -98,7 +98,7 @@ Multi-asp.: ACS F1 on the 137 sentences with $>1$ aspect. Spearman: gold vs.\ pr
 \toprule
 Configuration & Dev ACS & Test ACS & $\Delta$ [95\% CI] & AS F1 & Multi-asp. & Spearman \\
 \midrule
-Full model & .373 & .343 & -- & .680 & .344 & .747 \\
+Full model & .373 & .342 & -- & .680 & .344 & .747 \\
 1: no aspect conditioning & .312 & .281 & $-.061$ [$-.086$, $-.037$] & .692 & .195 & .576 \\
 2: no implicit detection & .325 & .301 & $-.042$ [$-.055$, $-.030$] & .630 & .342 & .747 \\
 3: no class weighting & .271 & .237 & $-.106$ [$-.131$, $-.081$] & .536 & .226 & .496 \\

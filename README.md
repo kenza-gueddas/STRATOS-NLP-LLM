@@ -1,6 +1,8 @@
 # STRATOS: aspect-based sentiment analysis
 
-My NLP course project. The goal: take laptop reviews, find **what** people talk about (battery, screen,
+**Try the app:** https://stratos-nlp.streamlit.app/
+
+My NLP course project. The goal: take product reviews, find **what** people talk about (battery, screen,
 price...), whether they are happy or not, and which problems come up the most.
 
 It also handles **implicit aspects**: "it died after two hours" is about the battery, even if the word is never
@@ -22,8 +24,8 @@ I built it on laptop reviews first, then tested it on restaurant reviews to see 
 |---|---:|---:|---:|
 | Finding explicit aspects | 0.715 | 0.749 | **0.810** |
 | Implicit aspects (category) | 0.206 | 0.343 | **0.406** |
-| Aspect + sentiment | 0.557 | 0.558 | **0.680** |
-| Aspect + category + sentiment | 0.242 | 0.323 | **0.343** |
+| Aspect + sentiment | 0.557 | 0.557 | **0.680** |
+| Aspect + category + sentiment | 0.242 | 0.323 | **0.342** |
 
 ### Restaurants (583 test sentences)
 

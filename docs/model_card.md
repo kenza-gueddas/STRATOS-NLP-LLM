@@ -15,7 +15,7 @@
 ## Test performance (816 sentences)
 
 Explicit aspect F1 0.810 · implicit category F1 0.406 · implicit sentence detection F1 0.621 (rule-based: 0.637) · gold-aspect sentiment accuracy 0.863 / macro-F1 0.618 ·
-aspect-sentiment F1 0.680 · ACS F1 0.343 (3 seeds: 0.351 ± 0.008) · sentence accuracy 0.262.
+aspect-sentiment F1 0.680 · ACS F1 0.342 (3 seeds: 0.351 ± 0.008) · sentence accuracy 0.262.
 Neutral gold aspects: 3/60 recovered. Against CRF + LogReg the margin is supported by the paired bootstrap for
 explicit aspect F1, aspect-sentiment F1 and gold-aspect macro-F1, but **not** for ACS F1 (+0.020, 95% CI
 [−0.010, 0.050]) nor implicit-category F1 (+0.063, [−0.004, 0.129]).
