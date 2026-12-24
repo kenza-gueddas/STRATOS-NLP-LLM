@@ -5,6 +5,7 @@ Environment variables:
     STRATOS_CHECKPOINT   laptop model used by the Review Analyzer (default: checkpoints/transformer)
     STRATOS_CHECKPOINT_RESTAURANT   restaurant model (default: checkpoints/restaurant/transformer)
     STRATOS_DATA_DIR     directory with the ACOS TSV files (default: data/raw)
+    STRATOS_HIDE_TEXT    "1" to never display dataset sentences (used by the online demo)
 
 Every number displayed is read from saved experimental artefacts (``results/``)
 or computed live from saved predictions and gold annotations. Nothing is hardcoded.
@@ -12,9 +13,11 @@ or computed live from saved predictions and gold annotations. Nothing is hardcod
 
 from __future__ import annotations
 
+import gc
 import html
 import json
 import os
+import threading
 from pathlib import Path
 from typing import Dict, Optional
 
@@ -47,6 +50,7 @@ QUAD_COLORS = {
     "Low support": "#c4c4c4",
 }
 MAX_CHARS = 5000
+HIDE_TEXT = os.environ.get("STRATOS_HIDE_TEXT") == "1"
 
 st.set_page_config(page_title="STRATOS — Decision Intelligence", page_icon="◆", layout="wide")
 st.markdown(
@@ -128,12 +132,25 @@ def read_csv(rel: str) -> Optional[pd.DataFrame]:
     return _read_csv(str(RESULTS / rel))
 
 
-@st.cache_resource(show_spinner="Loading model checkpoint…")
+@st.cache_resource(show_spinner=False)
+def _model_slot() -> dict:
+    """Holds the only model kept in memory (shared by all sessions)."""
+    return {"lock": threading.Lock(), "path": None, "model": None}
+
+
 def load_predictor(checkpoint: str):
-    """The Transformer predictor used for live analysis (CPU)."""
+    """The Transformer predictor used for live analysis (CPU). The previous one is freed first."""
     from src.inference import load_model
 
-    return load_model(checkpoint)
+    slot = _model_slot()
+    with slot["lock"]:
+        if slot["path"] != checkpoint:
+            slot["path"] = slot["model"] = None
+            gc.collect()
+            with st.spinner("Loading model checkpoint…"):
+                slot["model"] = load_model(checkpoint)
+            slot["path"] = checkpoint
+        return slot["model"]
 
 
 def missing(what: str, how: str) -> None:
@@ -541,15 +558,19 @@ def page_decision() -> None:
                 and p.sentiment == e["sentiment"]
                 and (p.aspect or "(implicit)") == e["aspect"]
             ]
+            shown = html.escape(e["aspect"]) if HIDE_TEXT else highlight(s, p_list)
             score = "N/A" if e["score"] is None or pd.isna(e["score"]) else f"{e['score']:.2f}"
             st.markdown(
                 f"<div class='review-text' style='font-size:0.95rem;line-height:1.7'>"
-                f"<span class='badge'>{e['sentence_id']}</span>{highlight(s, p_list)}"
+                f"<span class='badge'>{e['sentence_id']}</span>{shown}"
                 f" <span class='note'>→ {e['category']} · {e['sentiment']} · score {score}"
                 f"{' · implicit aspect (no span)' if e['aspect'] == '(implicit)' else ''}</span></div>",
                 unsafe_allow_html=True,
             )
-        st.caption("Highlighting shows the extracted span; it is not an explanation of the model's internal reasoning.")
+        if HIDE_TEXT:
+            st.caption("Online demo: dataset sentences are hidden (no licence to republish them).")
+        else:
+            st.caption("Highlighting shows the extracted span; it is not an explanation of the model's reasoning.")
 
 
 def page_reliability() -> None:
@@ -789,7 +810,7 @@ def page_research() -> None:
         )
         col.plotly_chart(fig, width="stretch")
     # full table (with sentences) exists only locally; a fresh clone has the text-free public copy
-    err = read_csv("error_analysis.csv")
+    err = None if HIDE_TEXT else read_csv("error_analysis.csv")
     if err is None:
         err = read_csv("error_analysis_public.csv")
     if err is not None:

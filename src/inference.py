@@ -165,8 +165,10 @@ class TransformerPredictor:
         model = TransformerABSA(
             len(self.labels), encoder_config=enc_cfg, conditioning=self.meta["conditioning"], dropout=0.0
         )
-        state = torch.load(self.dir / "model.pt", map_location=device, weights_only=True)
-        model.load_state_dict({k: v.float() for k, v in state.items()})
+        # Weights are stored in half precision; load_state_dict converts them to float32 one tensor at a time.
+        state = torch.load(self.dir / "model.pt", map_location=device, weights_only=True, mmap=True)
+        model.load_state_dict(state)
+        del state
         self.model = model.to(device).eval()
         self.device = device
         self.tau_explicit = float(self.meta["thresholds"]["tau_explicit"])

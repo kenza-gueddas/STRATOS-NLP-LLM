@@ -1,0 +1,15 @@
+# Dependencies of the online demo only (Linux, Python 3.12). CPU build of torch: the default one is much larger.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+transformers==4.57.6
+tokenizers==0.22.2
+safetensors==0.8.0
+huggingface_hub==0.36.2
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+PyYAML==6.0.3
+streamlit==1.68.0
+plotly==7.2.0
+matplotlib==3.11.2
